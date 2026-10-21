@@ -39,11 +39,22 @@ fun OnboardingScreen(catalog: Catalog, onDone: (Car) -> Unit) {
     val brands = remember(catalog) { catalog.models.map { it.brand }.distinct() }
     var brand by remember { mutableStateOf<String?>(null) }
     var modelId by remember { mutableStateOf<String?>(null) }
+    var query by remember { mutableStateOf("") }
     var year by remember { mutableStateOf("") }
     var km by remember { mutableStateOf("") }
     var error by remember { mutableStateOf<String?>(null) }
 
     val models = catalog.models.filter { it.brand == brand }
+    val results = remember(catalog, query) {
+        val q = searchKey(query)
+        if (q.isBlank()) {
+            emptyList()
+        } else {
+            catalog.models
+                .filter { searchKey("${it.brand} ${it.name}").contains(q) }
+                .take(8)
+        }
+    }
 
     ScreenColumn {
         Spacer(Modifier.height(24.dp))
@@ -53,19 +64,64 @@ fun OnboardingScreen(catalog: Catalog, onDone: (Car) -> Unit) {
 
         Spacer(Modifier.height(24.dp))
 
+        SearchField(
+            value = query,
+            onValueChange = { query = it },
+            label = "جست‌وجوی خودرو",
+            placeholder = "مثلاً تارا، ۲۰۶ یا هایما",
+        )
+        if (query.isNotBlank()) {
+            Spacer(Modifier.height(8.dp))
+            CarchiCard(border = true) {
+                if (results.isEmpty()) {
+                    Text(
+                        "مدلی با این نام پیدا نشد.",
+                        fontSize = 13.sp,
+                        color = Muted,
+                        modifier = Modifier.padding(16.dp),
+                    )
+                } else {
+                    results.forEachIndexed { index, model ->
+                        Row(
+                            Modifier
+                                .fillMaxWidth()
+                                .clickable {
+                                    brand = model.brand
+                                    modelId = model.id
+                                    query = ""
+                                    error = null
+                                }
+                                .padding(horizontal = 16.dp, vertical = 12.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            Column(Modifier.weight(1f)) {
+                                Text(model.name, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, color = Ink)
+                                Text(model.brand, fontSize = 11.sp, color = Muted)
+                            }
+                            if (model.officialParts.isNotEmpty()) {
+                                Tag("رسمی", fg = OkColor, bg = OkColor.copy(alpha = 0.12f))
+                            }
+                        }
+                        if (index != results.lastIndex) HorizontalDivider(color = Line)
+                    }
+                }
+            }
+        }
+
+        Spacer(Modifier.height(14.dp))
         PickerField(
             label = "برند",
             value = brand,
             options = brands,
-            onSelect = { brand = it; modelId = null },
+            onSelect = { brand = it; modelId = null; error = null },
         )
         Spacer(Modifier.height(14.dp))
         PickerField(
             label = "مدل",
-            value = models.firstOrNull { it.id == modelId }?.let { "${it.brand} ${it.name}" },
-            options = models.map { "${it.brand} ${it.name}" },
+            value = models.firstOrNull { it.id == modelId }?.name,
+            options = models.map { it.name },
             enabled = brand != null,
-            onSelect = { label -> modelId = models.firstOrNull { "${it.brand} ${it.name}" == label }?.id },
+            onSelect = { label -> modelId = models.firstOrNull { it.name == label }?.id; error = null },
         )
         Spacer(Modifier.height(14.dp))
         NumberField(
@@ -112,8 +168,8 @@ fun OnboardingScreen(catalog: Catalog, onDone: (Car) -> Unit) {
 
         Spacer(Modifier.height(28.dp))
         Text(
-            "بازه‌های تعویض در این نسخه تخمینی‌اند و مبنای رسمی ندارند.\n" +
-                "قبل از تصمیم واقعی با دفترچه خودرو یا مکانیک تطبیق بده.",
+            "بازه‌های دارای تگ «رسمی» از دفترچه سازنده خوانده شده‌اند و منبعشان داخل همان قطعه است.\n" +
+                "بقیه بازه‌ها تخمینی‌اند؛ قبل از تصمیم واقعی با دفترچه خودرو یا مکانیک تطبیق بده.",
             fontSize = 11.sp,
             color = Muted,
             textAlign = TextAlign.Center,
@@ -286,8 +342,8 @@ private fun StatusTab(
 
     Spacer(Modifier.height(20.dp))
     Text(
-        "بازه‌ها تخمینی‌اند، نه منبع رسمی. هر بازه را می‌توانی از داخل همان قطعه اصلاح کنی.\n" +
-            "برای قطعات ایمنی (ترمز، تسمه، لاستیک) با مکانیک چک کن.",
+        "تگ «رسمی» یعنی بازه از دفترچه سازنده آمده و شماره صفحه و متن منبع داخل همان قطعه است.\n" +
+            "بازه‌های بدون تگ، تخمینی‌اند. برای قطعات ایمنی (ترمز، تسمه، لاستیک) با مکانیک چک کن.",
         fontSize = 11.sp,
         color = Muted,
         textAlign = TextAlign.Center,
@@ -328,10 +384,11 @@ private fun PartRow(row: Row, onClick: () -> Unit) {
                     Tag("ایمنی")
                 }
                 Spacer(Modifier.width(6.dp))
-                if (row.overridden) {
-                    Tag("تنظیم شخصی", fg = Brand, bg = BrandSoft)
-                } else {
-                    Tag("تخمینی")
+                when {
+                    row.overridden -> Tag("تنظیم شخصی", fg = Brand, bg = BrandSoft)
+                    row.part.confidence == "official" ->
+                        Tag("رسمی", fg = OkColor, bg = OkColor.copy(alpha = 0.12f))
+                    else -> Tag("تخمینی")
                 }
             }
             Spacer(Modifier.height(2.dp))
@@ -428,6 +485,65 @@ fun SettingsScreen(
     ) { uri -> uri?.let(onImport) }
 
     val prefs = state.reminders
+    val car = state.car
+    val model = catalog.model(car?.modelId)
+
+    SectionCard("خودروی من") {
+        if (car == null || model == null) {
+            Text("اطلاعات خودرو در دسترس نیست.", fontSize = 13.sp, color = Muted)
+        } else {
+            Text(
+                "${model.brand} ${model.name} · ${car.year.faYear()}",
+                fontSize = 15.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = Ink,
+            )
+            val specs = model.specs
+            if (specs == null) {
+                Spacer(Modifier.height(6.dp))
+                Text(
+                    "مشخصات فنی برای این مدل ثبت نشده است؛ بازه‌های تعویض تخمینی‌اند.",
+                    fontSize = 11.sp,
+                    color = Muted,
+                )
+            } else {
+                Spacer(Modifier.height(6.dp))
+                specs.engineCc?.let { InfoRow("حجم موتور", "${it.fa()} سی‌سی") }
+                specs.powerHp?.let { InfoRow("قدرت", "${it.fa()} اسب بخار") }
+                specs.torqueNm?.let { InfoRow("گشتاور", "${it.fa()} نیوتون‌متر") }
+                specs.transmission?.let { InfoRow("گیربکس", it) }
+                specs.fuel?.let { InfoRow("سوخت", it) }
+                specs.body?.let { InfoRow("بدنه", it) }
+                specs.weightKg?.let { InfoRow("وزن", "${it.fa()} کیلوگرم") }
+                model.specsNote?.let {
+                    Spacer(Modifier.height(4.dp))
+                    Text(it, fontSize = 10.5.sp, color = Muted)
+                }
+            }
+
+            Spacer(Modifier.height(10.dp))
+            val officialCount = model.officialParts.size
+            Text(
+                if (officialCount > 0) {
+                    "بازه رسمی برای ${officialCount.fa()} قطعه از دفترچه سازنده ثبت شده است."
+                } else {
+                    "برای این مدل بازه رسمی ثبت نشده؛ همه بازه‌ها تخمینی‌اند."
+                },
+                fontSize = 11.sp,
+                color = Muted,
+            )
+            model.manualTitle?.let {
+                Spacer(Modifier.height(6.dp))
+                Text("منبع: $it", fontSize = 10.5.sp, color = Muted)
+            }
+            model.manualUrl?.let { url ->
+                Spacer(Modifier.height(8.dp))
+                ActionTile("باز کردن PDF دفترچه") { openManual(ctx, url) }
+            }
+        }
+    }
+
+    Spacer(Modifier.height(10.dp))
 
     SectionCard("یادآوری") {
         Text(
@@ -472,11 +588,8 @@ fun SettingsScreen(
         InfoRow("کاتالوگ", "نسخه ${catalog.version.fa()}")
         InfoRow("مدل‌ها", catalog.models.size.fa())
         InfoRow("قطعات", catalog.parts.size.fa())
-        val manual = catalog.model(state.car?.modelId)?.manualUrl
-        if (manual != null) {
-            Spacer(Modifier.height(10.dp))
-            ActionTile("دفترچه راهنمای این خودرو (PDF)") { openManual(ctx, manual) }
-        }
+        val official = model?.officialParts?.size ?: 0
+        InfoRow("بازه رسمی این خودرو", "${official.fa()} قطعه")
         Spacer(Modifier.height(12.dp))
         TextButton(onClick = { confirmReset = true }) {
             Text("حذف خودرو و شروع دوباره", fontSize = 12.sp, color = OverColor)

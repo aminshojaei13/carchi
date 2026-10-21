@@ -8,12 +8,12 @@ enum class Level { OVER, NEAR, OK }
 data class Row(
     val part: Part,
     val remKm: Int?,
-    val remDays: Long,
+    val remDays: Long?,
     val level: Level,
     val baseKm: Int,
     val baseMs: Long,
     val dueKm: Int?,
-    val dueMs: Long,
+    val dueMs: Long?,
     val overridden: Boolean = false,
 )
 
@@ -21,24 +21,40 @@ private const val DAY_MS = 86_400_000L
 
 fun rowsFor(state: AppState, catalog: Catalog): List<Row> {
     val car = state.car ?: return emptyList()
-    val chain = catalog.model(car.modelId)?.chain == true
+    val model = catalog.model(car.modelId)
+    val chain = model?.chain == true
+    val timingKnown = model?.timingKnown != false
     val now = System.currentTimeMillis()
 
     return catalog.effectiveParts(car.modelId, state.overrides)
-        .filter { !(it.beltOnly && chain) }
+        // تسمه تایم فقط وقتی نمایش داده می‌شود که بدانیم خودرو تسمه دارد.
+        .filter { !(it.beltOnly && (chain || !timingKnown)) }
         .map { part ->
             val service = state.services[part.id]
             val baseKm = service?.km ?: car.km
             val baseMs = service?.date ?: car.startedAt
-            val baseDate = Instant.ofEpochMilli(baseMs).atZone(ZoneId.systemDefault()).toLocalDate()
-            val dueDate = baseDate.plusMonths(part.months.toLong())
-            val dueMs = dueDate.atStartOfDay(ZoneId.systemDefault()).toInstant().toEpochMilli()
+
+            // months = 0 یعنی سازنده سقف زمانی تعیین نکرده است.
+            val dueMs = if (part.months > 0) {
+                Instant.ofEpochMilli(baseMs)
+                    .atZone(ZoneId.systemDefault())
+                    .toLocalDate()
+                    .plusMonths(part.months.toLong())
+                    .atStartOfDay(ZoneId.systemDefault())
+                    .toInstant()
+                    .toEpochMilli()
+            } else {
+                null
+            }
 
             val remKm = if (part.km > 0) baseKm + part.km - car.km else null
-            val remDays = (dueMs - now) / DAY_MS
+            val remDays = dueMs?.let { (it - now) / DAY_MS }
 
-            val over = (remKm != null && remKm <= 0) || remDays <= 0
-            val near = !over && ((remKm != null && remKm <= 1000) || remDays <= 30)
+            val over = (remKm != null && remKm <= 0) || (remDays != null && remDays <= 0)
+            val near = !over && (
+                (remKm != null && remKm <= 1000) ||
+                    (remDays != null && remDays <= 30)
+                )
 
             Row(
                 part = part,
@@ -56,18 +72,29 @@ fun rowsFor(state: AppState, catalog: Catalog): List<Row> {
 }
 
 fun Row.remainingText(): String = when {
-    remKm != null && remKm > 0 && remDays > 0 -> "${remKm.fa()} کیلومتر یا ${remDays.fa()} روز مانده"
-    remKm != null && remKm <= 0 && remDays > 0 -> "${(-remKm).fa()} کیلومتر گذشته"
-    remDays <= 0 -> "${(-remDays).fa()} روز گذشته"
-    remKm != null -> "${remKm.fa()} کیلومتر مانده"
-    remDays > 0 -> "${remDays.fa()} روز مانده"
-    else -> "—"
+    remKm != null && remKm > 0 && remDays != null && remDays > 0 ->
+        "${remKm.fa()} کیلومتر یا ${remDays.fa()} روز مانده"
+    remKm != null && remKm <= 0 && (remDays == null || remDays > 0) ->
+        "${(-remKm).fa()} کیلومتر گذشته"
+    remDays != null && remDays <= 0 -> "${(-remDays).fa()} روز گذشته"
+    remKm != null && remKm > 0 -> "${remKm.fa()} کیلومتر مانده"
+    remDays != null && remDays > 0 -> "${remDays.fa()} روز مانده"
+    else -> "بدون بازه"
 }
 
 /** متن کوتاه برای اعلان. */
 fun Row.shortText(): String = when {
     remKm != null && remKm <= 0 -> "${(-remKm).fa()} کیلومتر گذشته"
-    remDays <= 0 -> "${(-remDays).fa()} روز گذشته"
+    remDays != null && remDays <= 0 -> "${(-remDays).fa()} روز گذشته"
     remKm != null -> "${remKm.fa()} کیلومتر مانده"
-    else -> "${remDays.fa()} روز مانده"
+    remDays != null -> "${remDays.fa()} روز مانده"
+    else -> "بدون بازه"
+}
+
+/** نمایش خوانا برای بازه؛ months = 0 یعنی بدون سقف زمانی. */
+fun intervalText(km: Int, months: Int): String = when {
+    km > 0 && months > 0 -> "${km.fa()} کیلومتر یا ${months.fa()} ماه"
+    km > 0 -> "${km.fa()} کیلومتر (بدون محدودیت زمانی)"
+    months > 0 -> "هر ${months.fa()} ماه"
+    else -> "بدون بازه مشخص"
 }

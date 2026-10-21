@@ -40,16 +40,51 @@ fun PreviewShell(content: @Composable () -> Unit) {
 }
 
 internal val previewCatalog = Catalog(
-    version = 2,
+    version = 3,
     models = listOf(
-        ModelSpec("tara", "تارا", "اتوماتیک", manualUrl = "https://example.com/tara.pdf"),
-        ModelSpec("s5", "هایما", "S5"),
-        ModelSpec("quick", "کوییک", "R"),
+        ModelSpec(
+            id = "tara",
+            brand = "ایران خودرو",
+            name = "تارا اتوماتیک",
+            manualUrl = "https://example.com/tara.pdf",
+            manualTitle = "دفترچه رسمی ایران خودرو تارا — دی ۱۴۰۰",
+            specs = Specs(
+                engineCc = 1587,
+                powerHp = 113,
+                torqueNm = 144,
+                transmission = "اتوماتیک",
+                fuel = "بنزین",
+                body = "سدان",
+                weightKg = 1234,
+            ),
+            specsNote = "مشخصات فنی: مطابق تارا اتوماتیک",
+            officialParts = listOf(
+                OfficialInterval(
+                    partId = "oil",
+                    km = 10000,
+                    months = 12,
+                    page = 167,
+                    quote = "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال",
+                    source = "دفترچه رسمی ایران خودرو تارا — دی ۱۴۰۰، ص ۱۶۷",
+                ),
+                OfficialInterval(
+                    partId = "timing",
+                    km = 80000,
+                    months = 36,
+                    page = 167,
+                    quote = "تعویض تسمه تایمینگ و تسمه آلترناتور — هر ۸۰٬۰۰۰ کیلومتر یا ۳ سال",
+                    source = "دفترچه رسمی ایران خودرو تارا — دی ۱۴۰۰، ص ۱۶۷",
+                ),
+            ),
+        ),
+        ModelSpec(id = "s5", brand = "هایما", name = "S5", chain = true),
+        ModelSpec(id = "quick", brand = "سایپا", name = "کوییک R"),
     ),
     parts = listOf(
-        Part("oil", "روغن موتور", 8000, 6, hint = "روغن سینتتیک", safety = false),
+        Part("oil", "روغن موتور", 8000, 6, hint = "روغن سینتتیک"),
         Part("oilfilter", "فیلتر روغن", 8000, 6),
         Part("airfilter", "فیلتر هوا", 15000, 12),
+        Part("brakefluid", "روغن ترمز", 40000, 24, safety = true, hint = "DOT4"),
         Part("brakeF", "لنت جلو", 40000, 24, safety = true),
         Part("battery", "باتری", 0, 36),
     ),
@@ -73,7 +108,7 @@ internal val previewState = AppState(
         Event("brakeF", 1000, System.currentTimeMillis() - 400 * DAY, 4_500_000),
     ),
     reminders = ReminderPrefs(enabled = true, hour = 9, minute = 30),
-    catalogVersion = 2,
+    catalogVersion = 3,
 )
 
 internal fun previewRows() = rowsFor(previewState, previewCatalog)

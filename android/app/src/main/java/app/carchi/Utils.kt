@@ -16,6 +16,22 @@ fun Level.color(): Color = when (this) {
     Level.OK -> OkColor
 }
 
+/** کلید جست‌وجوی فارسی: ی/ك عربی، نیم‌فاصله و ارقام را یکدست می‌کند. */
+fun searchKey(text: String): String {
+    val normalized = buildString {
+        for (ch in text) {
+            when {
+                ch == 'ي' -> append('ی')
+                ch == 'ك' -> append('ک')
+                ch == '\u200c' || ch == '\u200f' -> append(' ')
+                ch in '۰'..'۹' -> append('0' + (ch - '۰'))
+                else -> append(ch)
+            }
+        }
+    }
+    return normalized.lowercase().replace(Regex("[^\\p{L}\\p{N}]+"), " ").trim()
+}
+
 fun timeText(hour: Int, minute: Int): String =
     "${hour.fa()}:${minute.toString().padStart(2, '0').persianDigits()}"
 

@@ -103,18 +103,38 @@ fun KmSheet(currentKm: Int, onSave: (Int) -> Unit) {
 fun PartSheet(
     row: Row?,
     override: IntervalOverride?,
+    official: OfficialInterval?,
+    manualUrl: String?,
+    manualTitle: String?,
     onDone: () -> Unit,
     onFix: () -> Unit,
     onInterval: () -> Unit,
 ) {
     if (row == null) return
+    val ctx = LocalContext.current
+    val dueText = buildString {
+        row.dueKm?.let { append("${it.fa()} کیلومتر") }
+        row.dueMs?.let {
+            if (isNotEmpty()) append(" · ")
+            append(jalali(it).fa())
+        }
+        if (isEmpty()) append("بدون محدودیت زمانی")
+    }
     SheetColumn {
         Text(row.part.name, fontSize = 19.sp, fontWeight = FontWeight.Bold)
         Spacer(Modifier.height(4.dp))
         Text(
-            if (override != null) "بازه: تنظیم شخصی تو" else "بازه: تخمینی (پیش‌فرض اپ)",
+            when {
+                override != null -> "بازه: تنظیم شخصی تو"
+                row.part.confidence == "official" -> "بازه: رسمی سازنده"
+                else -> "بازه: تخمینی (پیش‌فرض اپ)"
+            },
             fontSize = 12.sp,
-            color = if (override != null) Brand else Muted,
+            color = when {
+                override != null -> Brand
+                row.part.confidence == "official" -> OkColor
+                else -> Muted
+            },
         )
         Spacer(Modifier.height(12.dp))
         Surface(
@@ -123,19 +143,53 @@ fun PartSheet(
             modifier = Modifier.fillMaxWidth(),
         ) {
             Column(Modifier.padding(14.dp)) {
-                InfoRow("بازه", "${row.part.km.fa()} کیلومتر / ${row.part.months.fa()} ماه")
+                InfoRow("بازه", intervalText(row.part.km, row.part.months))
                 InfoRow("آخرین سرویس", "${row.baseKm.fa()} کیلومتر · ${jalali(row.baseMs).fa()}")
-                InfoRow("موعد بعدی", "${row.dueKm?.fa() ?: "—"} کیلومتر · ${jalali(row.dueMs).fa()}")
+                InfoRow("موعد بعدی", dueText)
                 InfoRow("وضعیت", row.remainingText())
-                row.part.hint?.let { InfoRow("یادداشت", it) }
+                row.part.hint?.let { InfoRow("توضیح", it) }
             }
         }
+
+        if (official != null) {
+            Spacer(Modifier.height(10.dp))
+            Surface(
+                color = OkColor.copy(alpha = 0.07f),
+                shape = RoundedCornerShape(14.dp),
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Column(Modifier.padding(14.dp)) {
+                    Text("منبع رسمی", fontSize = 12.sp, fontWeight = FontWeight.Bold, color = OkColor)
+                    official.source?.let {
+                        Spacer(Modifier.height(4.dp))
+                        Text(it, fontSize = 11.5.sp, color = Ink)
+                    }
+                    official.quote?.let {
+                        Spacer(Modifier.height(6.dp))
+                        Text("«$it»", fontSize = 12.sp, color = Ink)
+                    }
+                    official.page?.let {
+                        Spacer(Modifier.height(4.dp))
+                        Text("صفحه ${it.fa()} از PDF", fontSize = 10.5.sp, color = Muted)
+                    }
+                }
+            }
+        }
+
         Spacer(Modifier.height(16.dp))
         PrimaryButton("انجام شد", onDone)
         Spacer(Modifier.height(8.dp))
         ActionTile("آخرین سرویس را اصلاح کن", onClick = onFix)
         Spacer(Modifier.height(8.dp))
         ActionTile("تنظیم بازه تعویض", onClick = onInterval)
+        if (manualUrl != null) {
+            Spacer(Modifier.height(8.dp))
+            ActionTile("باز کردن دفترچه رسمی (PDF)") { openManual(ctx, manualUrl) }
+            manualTitle?.let {
+                Spacer(Modifier.height(6.dp))
+                Text(it, fontSize = 10.5.sp, color = Muted)
+            }
+        }
     }
 }
 
@@ -247,10 +301,14 @@ fun IntervalSheet(
         NumberField(
             value = months,
             onValueChange = { months = it; confirmWide = false; error = null },
-            label = "هر چند ماه",
+            label = "هر چند ماه (۰ = بدون محدودیت زمانی)",
         )
         Spacer(Modifier.height(8.dp))
-        Text("پیش‌فرض اپ: ${defaultKm.fa()} کیلومتر / ${defaultMonths.fa()} ماه", fontSize = 11.sp, color = Muted)
+        Text(
+            "پیش‌فرض اپ: ${intervalText(defaultKm, defaultMonths)}",
+            fontSize = 11.sp,
+            color = Muted,
+        )
         error?.let {
             Spacer(Modifier.height(8.dp))
             Text(it, color = OverColor, fontSize = 13.sp)
@@ -263,13 +321,14 @@ fun IntervalSheet(
                 val m = parseNumber(months)
                 when {
                     k == null || k < 0 -> error = "بازه کیلومتری را درست وارد کن"
-                    m == null || m < 1 || m > 60 -> error = "بازه ماهانه بین ۱ تا ۶۰ باشد"
+                    m == null || m < 0 || m > 60 -> error = "بازه ماهانه بین ۰ تا ۶۰ باشد"
                     defaultKm > 0 && k < 500 -> error = "کمتر از ۵۰۰ کیلومتر منطقی نیست"
                     !confirmWide && defaultKm > 0 && (k < defaultKm / 2 || k > defaultKm * 2) -> {
                         confirmWide = true
                         error = "این عدد با پیش‌فرض خیلی فاصله دارد. اگر مطمئنی دوباره بزن."
                     }
-                    !confirmWide && (m < defaultMonths / 2 || m > defaultMonths * 2) -> {
+                    !confirmWide && m > 0 && defaultMonths > 0 &&
+                        (m < defaultMonths / 2 || m > defaultMonths * 2) -> {
                         confirmWide = true
                         error = "این عدد با پیش‌فرض خیلی فاصله دارد. اگر مطمئنی دوباره بزن."
                     }
@@ -486,6 +545,9 @@ private fun PreviewPartSheet() {
         PartSheet(
             row = previewRows().first(),
             override = null,
+            official = previewCatalog.model("tara")?.official("oil"),
+            manualUrl = previewCatalog.model("tara")?.manualUrl,
+            manualTitle = previewCatalog.model("tara")?.manualTitle,
             onDone = {},
             onFix = {},
             onInterval = {},

@@ -162,15 +162,21 @@ fun CarCareApp() {
                                 },
                             )
 
-                            is Sheet.Part -> PartSheet(
-                                row = rowsFor(state, catalog).firstOrNull { it.part.id == current.id },
-                                override = car?.let {
-                                    state.overrides[Catalog.key(it.modelId, current.id)]
-                                },
-                                onDone = { sheet = Sheet.Done(current.id) },
-                                onFix = { sheet = Sheet.Fix(current.id) },
-                                onInterval = { sheet = Sheet.Interval(current.id) },
-                            )
+                            is Sheet.Part -> {
+                                val model = catalog.model(car?.modelId)
+                                PartSheet(
+                                    row = rowsFor(state, catalog).firstOrNull { it.part.id == current.id },
+                                    override = car?.let {
+                                        state.overrides[Catalog.key(it.modelId, current.id)]
+                                    },
+                                    official = model?.official(current.id),
+                                    manualUrl = model?.manualUrl,
+                                    manualTitle = model?.manualTitle,
+                                    onDone = { sheet = Sheet.Done(current.id) },
+                                    onFix = { sheet = Sheet.Fix(current.id) },
+                                    onInterval = { sheet = Sheet.Interval(current.id) },
+                                )
+                            }
 
                             is Sheet.Done -> DoneSheet(
                                 currentKm = car?.km ?: 0,

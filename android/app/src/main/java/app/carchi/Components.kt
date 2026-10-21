@@ -293,6 +293,27 @@ fun NumberField(
 }
 
 @Composable
+fun SearchField(
+    value: String,
+    onValueChange: (String) -> Unit,
+    label: String,
+    modifier: Modifier = Modifier,
+    placeholder: String? = null,
+) {
+    OutlinedTextField(
+        value = value,
+        onValueChange = onValueChange,
+        label = { Text(label) },
+        colors = fieldColors(),
+        placeholder = placeholder?.let { { Text(it) } },
+        singleLine = true,
+        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Text),
+        modifier = modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(14.dp),
+    )
+}
+
+@Composable
 fun Dot(color: Color, modifier: Modifier = Modifier) {
     Box(modifier.size(9.dp).background(color, CircleShape))
 }
