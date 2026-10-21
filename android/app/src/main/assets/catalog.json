@@ -1,160 +1,3671 @@
 {
+  "version": 3,
   "models": [
     {
-      "id": "pride131",
-      "brand": "پراید",
-      "name": "۱۳۱",
-      "chain": false,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/03fb3c2b-7b87-4a08-bb64-0ab322d0e39c/saipa-pride-X100-99-12-18.pdf"
+      "id": "tara",
+      "brand": "ایران خودرو",
+      "name": "تارا اتوماتیک",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/1f965e83-ed22-4e61-afc3-076060baaf7b/ikco-tara-1400-10.pdf",
+      "manualTitle": "دفترچه رسمی ایران خودرو تارا — دی 1400",
+      "officialParts": [
+        {
+          "partId": "oil",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی ایران خودرو تارا — دی 1400، ص ۱۶۷",
+          "page": 167,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال (هر کدام زودتر)"
+        },
+        {
+          "partId": "oilfilter",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی ایران خودرو تارا — دی 1400، ص ۱۶۷",
+          "page": 167,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "timing",
+          "km": 80000,
+          "months": 36,
+          "source": "دفترچه رسمی ایران خودرو تارا — دی 1400، ص ۱۶۷",
+          "page": 167,
+          "quote": "تعویض تسمه تایمینگ و تسمه آلترناتور — هر ۸۰٬۰۰۰ کیلومتر یا ۳ سال",
+          "note": "موتور TU5P؛ تسمه تایم و تسمه آلترناتور"
+        },
+        {
+          "partId": "serp",
+          "km": 80000,
+          "months": 36,
+          "source": "دفترچه رسمی ایران خودرو تارا — دی 1400، ص ۱۶۷",
+          "page": 167,
+          "quote": "تعویض تسمه تایمینگ و تسمه آلترناتور — هر ۸۰٬۰۰۰ کیلومتر یا ۳ سال",
+          "note": "همراه تسمه تایم تعویض می‌شود"
+        },
+        {
+          "partId": "brakefluid",
+          "km": 40000,
+          "months": 24,
+          "source": "دفترچه رسمی ایران خودرو تارا — دی 1400، ص ۱۶۷",
+          "page": 167,
+          "quote": "تعویض روغن ترمز — هر ۴۰٬۰۰۰ کیلومتر یا ۲ سال"
+        },
+        {
+          "partId": "gearbox",
+          "km": 40000,
+          "months": 60,
+          "source": "دفترچه رسمی ایران خودرو تارا — دی 1400، ص ۱۶۷",
+          "page": 167,
+          "quote": "تعویض روغن گیربکس اتوماتیک ۶ سرعته DAE — هر ۴۰٬۰۰۰ کیلومتر یا ۵ سال",
+          "note": "گیربکس اتوماتیک ۶ سرعته DAE"
+        },
+        {
+          "partId": "coolant",
+          "km": 0,
+          "months": 24,
+          "source": "دفترچه رسمی ایران خودرو تارا — دی 1400، ص ۱۶۷",
+          "page": 167,
+          "quote": "تعویض مایع سیستم خنک‌کننده — هر دو سال یک‌بار",
+          "note": "ضدیخ پایه آلی"
+        }
+      ],
+      "specs": {
+        "engineCc": 1587,
+        "powerHp": 113,
+        "torqueNm": 144,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1234,
+        "source": "https://www.khodrobank.com/cars/ایران-خودرو/487/تارا-اتوماتیک"
+      },
+      "specsNote": "مشخصات فنی: مطابق تارا اتوماتیک"
     },
     {
-      "id": "pride111",
-      "brand": "پراید",
-      "name": "۱۱۱",
-      "chain": false,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/03fb3c2b-7b87-4a08-bb64-0ab322d0e39c/saipa-pride-X100-99-12-18.pdf"
+      "id": "dena",
+      "brand": "ایران خودرو",
+      "name": "دنا پلاس",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/0fd00fd0-e020-4c2f-9c28-451ea3bd42c5/ikco-dena-all-1400-10.pdf",
+      "manualTitle": "دفترچه رسمی ایران خودرو دنا - دنا پلاس — دی 1400",
+      "officialParts": [
+        {
+          "partId": "oil",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی ایران خودرو دنا - دنا پلاس — دی 1400، ص ۲۲۳",
+          "page": 223,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "oilfilter",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی ایران خودرو دنا - دنا پلاس — دی 1400، ص ۲۲۳",
+          "page": 223,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "timing",
+          "km": 80000,
+          "months": 36,
+          "source": "دفترچه رسمی ایران خودرو دنا - دنا پلاس — دی 1400، ص ۲۲۳",
+          "page": 223,
+          "quote": "تعویض تسمه تایم و تسمه آلترناتور — هر ۸۰٬۰۰۰ کیلومتر یا ۳ سال",
+          "note": "موتور EF7 / EF7-TC"
+        },
+        {
+          "partId": "serp",
+          "km": 80000,
+          "months": 36,
+          "source": "دفترچه رسمی ایران خودرو دنا - دنا پلاس — دی 1400، ص ۲۲۳",
+          "page": 223,
+          "quote": "تعویض تسمه تایم و تسمه آلترناتور — هر ۸۰٬۰۰۰ کیلومتر یا ۳ سال",
+          "note": "همراه تسمه تایم تعویض می‌شود"
+        },
+        {
+          "partId": "brakefluid",
+          "km": 40000,
+          "months": 24,
+          "source": "دفترچه رسمی ایران خودرو دنا - دنا پلاس — دی 1400، ص ۲۲۳",
+          "page": 223,
+          "quote": "تعویض روغن ترمز (DOT4) — هر ۴۰٬۰۰۰ کیلومتر یا ۲ سال"
+        },
+        {
+          "partId": "coolant",
+          "km": 0,
+          "months": 24,
+          "source": "دفترچه رسمی ایران خودرو دنا - دنا پلاس — دی 1400، ص ۲۲۳",
+          "page": 223,
+          "quote": "تعویض مایع سیستم خنک‌کننده — هر ۲ سال یک‌بار",
+          "note": "ضدیخ پایه آلی"
+        }
+      ],
+      "specs": {
+        "engineCc": 1645,
+        "powerHp": 113,
+        "torqueNm": 155,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1310,
+        "source": "https://www.khodrobank.com/cars/ایران-خودرو/360/دنا-پلاس"
+      },
+      "specsNote": "مشخصات فنی: مطابق دنا پلاس"
     },
     {
-      "id": "pride132",
-      "brand": "پراید",
-      "name": "۱۳۲",
-      "chain": false,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/03fb3c2b-7b87-4a08-bb64-0ab322d0e39c/saipa-pride-X100-99-12-18.pdf"
+      "id": "rana",
+      "brand": "ایران خودرو",
+      "name": "رانا پلاس",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/2b0cbf76-3bbb-4e7b-8682-3b8156c2b602/ikco-runna-plus-1400-11.pdf",
+      "manualTitle": "دفترچه رسمی ایران خودرو رانا پلاس — بهمن 1400",
+      "officialParts": [
+        {
+          "partId": "oil",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی ایران خودرو رانا پلاس — بهمن 1400، ص ۱۳۹",
+          "page": 139,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "oilfilter",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی ایران خودرو رانا پلاس — بهمن 1400، ص ۱۳۹",
+          "page": 139,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "timing",
+          "km": 80000,
+          "months": 36,
+          "source": "دفترچه رسمی ایران خودرو رانا پلاس — بهمن 1400، ص ۱۳۹",
+          "page": 139,
+          "quote": "تعویض تسمه تایم و تسمه آلترناتور — هر ۸۰٬۰۰۰ کیلومتر یا ۳ سال"
+        },
+        {
+          "partId": "serp",
+          "km": 80000,
+          "months": 36,
+          "source": "دفترچه رسمی ایران خودرو رانا پلاس — بهمن 1400، ص ۱۳۹",
+          "page": 139,
+          "quote": "تعویض تسمه تایم و تسمه آلترناتور — هر ۸۰٬۰۰۰ کیلومتر یا ۳ سال",
+          "note": "همراه تسمه تایم تعویض می‌شود"
+        },
+        {
+          "partId": "brakefluid",
+          "km": 40000,
+          "months": 24,
+          "source": "دفترچه رسمی ایران خودرو رانا پلاس — بهمن 1400، ص ۱۳۹",
+          "page": 139,
+          "quote": "تعویض روغن ترمز — هر ۴۰٬۰۰۰ کیلومتر یا ۲ سال"
+        },
+        {
+          "partId": "coolant",
+          "km": 0,
+          "months": 24,
+          "source": "دفترچه رسمی ایران خودرو رانا پلاس — بهمن 1400، ص ۱۳۹",
+          "page": 139,
+          "quote": "تعویض مایع سیستم خنک‌کننده — هر ۲ سال یک‌بار",
+          "note": "ضدیخ پایه آلی"
+        }
+      ],
+      "specs": {
+        "engineCc": 1587,
+        "powerHp": 105,
+        "torqueNm": 142,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1133,
+        "source": "https://www.khodrobank.com/cars/ایران-خودرو/447/رانا-پلاس"
+      },
+      "specsNote": "مشخصات فنی: مطابق رانا پلاس"
+    },
+    {
+      "id": "samandEF",
+      "brand": "ایران خودرو",
+      "name": "سمند EF7",
+      "officialParts": [
+        {
+          "partId": "oil",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی ایران خودرو دنا - دنا پلاس — دی 1400، ص ۲۲۳",
+          "page": 223,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "oilfilter",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی ایران خودرو دنا - دنا پلاس — دی 1400، ص ۲۲۳",
+          "page": 223,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "timing",
+          "km": 80000,
+          "months": 36,
+          "source": "دفترچه رسمی ایران خودرو دنا - دنا پلاس — دی 1400، ص ۲۲۳",
+          "page": 223,
+          "quote": "تعویض تسمه تایم و تسمه آلترناتور — هر ۸۰٬۰۰۰ کیلومتر یا ۳ سال",
+          "note": "موتور EF7 / EF7-TC"
+        },
+        {
+          "partId": "serp",
+          "km": 80000,
+          "months": 36,
+          "source": "دفترچه رسمی ایران خودرو دنا - دنا پلاس — دی 1400، ص ۲۲۳",
+          "page": 223,
+          "quote": "تعویض تسمه تایم و تسمه آلترناتور — هر ۸۰٬۰۰۰ کیلومتر یا ۳ سال",
+          "note": "همراه تسمه تایم تعویض می‌شود"
+        },
+        {
+          "partId": "brakefluid",
+          "km": 40000,
+          "months": 24,
+          "source": "دفترچه رسمی ایران خودرو دنا - دنا پلاس — دی 1400، ص ۲۲۳",
+          "page": 223,
+          "quote": "تعویض روغن ترمز (DOT4) — هر ۴۰٬۰۰۰ کیلومتر یا ۲ سال"
+        },
+        {
+          "partId": "coolant",
+          "km": 0,
+          "months": 24,
+          "source": "دفترچه رسمی ایران خودرو دنا - دنا پلاس — دی 1400، ص ۲۲۳",
+          "page": 223,
+          "quote": "تعویض مایع سیستم خنک‌کننده — هر ۲ سال یک‌بار",
+          "note": "ضدیخ پایه آلی"
+        }
+      ],
+      "manualTitle": "دفترچه رسمی ایران خودرو دنا - دنا پلاس — دی 1400 (موتور EF7 مشترک)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/0fd00fd0-e020-4c2f-9c28-451ea3bd42c5/ikco-dena-all-1400-10.pdf",
+      "specs": {
+        "engineCc": 1700,
+        "powerHp": 103,
+        "torqueNm": 136,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1220,
+        "source": "https://www.khodrobank.com/cars/ایران-خودرو/147/سمند-LX-EF7-بنزینی"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: سمند LX EF7"
+    },
+    {
+      "id": "samandLX",
+      "brand": "ایران خودرو",
+      "name": "سمند LX",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/edc77828-1267-4af6-8873-1a3cc94c4071/ikco-samand-lx-1400-6.pdf",
+      "manualTitle": "دفترچه رسمی ایران خودرو سمند — شهریور ۱۴۰۰",
+      "officialParts": [
+        {
+          "partId": "oil",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی ایران خودرو سمند — شهریور ۱۴۰۰، ص ۱۷۷",
+          "page": 177,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "oilfilter",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی ایران خودرو سمند — شهریور ۱۴۰۰، ص ۱۷۷",
+          "page": 177,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "timing",
+          "km": 60000,
+          "months": 36,
+          "source": "دفترچه رسمی ایران خودرو سمند — شهریور ۱۴۰۰، ص ۱۷۷",
+          "page": 177,
+          "quote": "تعویض تسمه تایمینگ و تسمه آلترناتور موتور XU7 — هر ۶۰٬۰۰۰ کیلومتر یا ۳ سال",
+          "note": "موتور XU7؛ برای EF7 بازه ۸۰٬۰۰۰ کیلومتر است"
+        },
+        {
+          "partId": "serp",
+          "km": 60000,
+          "months": 36,
+          "source": "دفترچه رسمی ایران خودرو سمند — شهریور ۱۴۰۰، ص ۱۷۷",
+          "page": 177,
+          "quote": "تعویض تسمه تایمینگ و تسمه آلترناتور موتور XU7 — هر ۶۰٬۰۰۰ کیلومتر یا ۳ سال",
+          "note": "همراه تسمه تایم تعویض می‌شود"
+        },
+        {
+          "partId": "brakefluid",
+          "km": 40000,
+          "months": 24,
+          "source": "دفترچه رسمی ایران خودرو سمند — شهریور ۱۴۰۰، ص ۱۷۷",
+          "page": 177,
+          "quote": "تعویض روغن ترمز — هر ۴۰٬۰۰۰ کیلومتر یا ۲ سال"
+        },
+        {
+          "partId": "coolant",
+          "km": 0,
+          "months": 24,
+          "source": "دفترچه رسمی ایران خودرو سمند — شهریور ۱۴۰۰، ص ۱۷۷",
+          "page": 177,
+          "quote": "تعویض مایع سیستم خنک‌کننده — هر ۲ سال یک‌بار",
+          "note": "ضدیخ پایه آلی"
+        }
+      ],
+      "specs": {
+        "engineCc": 1800,
+        "powerHp": 100,
+        "torqueNm": 153,
+        "transmission": "دستی",
+        "body": "سدان",
+        "weightKg": 1220,
+        "source": "https://www.khodrobank.com/cars/ایران-خودرو/51/سمند-LX-سال"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: سمند LX (XU7)"
+    },
+    {
+      "id": "samandSE",
+      "brand": "ایران خودرو",
+      "name": "سمند SE",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ایران خودرو سمند SE — مهر 1396",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/7AFD0E71-24D0-48A9-9F58-155A8E8FC99D/ikco-samand-se.pdf",
+      "specs": {
+        "engineCc": 1761,
+        "powerHp": 100,
+        "torqueNm": 136,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1220,
+        "source": "https://www.khodrobank.com/cars/ایران-خودرو/150/سمند-SE"
+      },
+      "specsNote": "مشخصات فنی: مطابق سمند SE"
+    },
+    {
+      "id": "sorenELX",
+      "brand": "ایران خودرو",
+      "name": "سورن ELX",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ایران خودرو سورن ELX — آذر 1398",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/62F20463-E0E8-4138-ABC2-BD4D8E13B5D6/ikco-soren-elx-turbo.pdf",
+      "specs": {
+        "engineCc": 1650,
+        "powerHp": 115,
+        "torqueNm": 159,
+        "transmission": "دستی",
+        "body": "سدان",
+        "weightKg": 1257,
+        "source": "https://www.khodrobank.com/cars/ایران-خودرو/73/سمند-سورن-ELX"
+      },
+      "specsNote": "مشخصات فنی: مطابق سمند سورن ELX"
+    },
+    {
+      "id": "sorenPlus",
+      "brand": "ایران خودرو",
+      "name": "سورن پلاس",
+      "manualTitle": "دفترچه رسمی ایران خودرو سورن پلاس — بهمن 1400",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/90e7d1c4-b0ac-4e0c-80cc-2b3544441533/ikco-soren-1400-11.pdf",
+      "officialParts": [
+        {
+          "partId": "oil",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی ایران خودرو سورن پلاس — بهمن 1400، ص ۲۰۵",
+          "page": 205,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "oilfilter",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی ایران خودرو سورن پلاس — بهمن 1400، ص ۲۰۵",
+          "page": 205,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "timing",
+          "km": 80000,
+          "months": 36,
+          "source": "دفترچه رسمی ایران خودرو سورن پلاس — بهمن 1400، ص ۲۰۵",
+          "page": 205,
+          "quote": "تعویض تسمه تایم و تسمه آلترناتور — هر ۸۰٬۰۰۰ کیلومتر یا ۳ سال",
+          "note": "موتور EF7 / EF7-TC"
+        },
+        {
+          "partId": "serp",
+          "km": 80000,
+          "months": 36,
+          "source": "دفترچه رسمی ایران خودرو سورن پلاس — بهمن 1400، ص ۲۰۵",
+          "page": 205,
+          "quote": "تعویض تسمه تایم و تسمه آلترناتور — هر ۸۰٬۰۰۰ کیلومتر یا ۳ سال",
+          "note": "همراه تسمه تایم تعویض می‌شود"
+        },
+        {
+          "partId": "brakefluid",
+          "km": 40000,
+          "months": 24,
+          "source": "دفترچه رسمی ایران خودرو سورن پلاس — بهمن 1400، ص ۲۰۵",
+          "page": 205,
+          "quote": "تعویض روغن ترمز (DOT4) — هر ۴۰٬۰۰۰ کیلومتر یا ۲ سال"
+        },
+        {
+          "partId": "coolant",
+          "km": 0,
+          "months": 24,
+          "source": "دفترچه رسمی ایران خودرو سورن پلاس — بهمن 1400، ص ۲۰۵",
+          "page": 205,
+          "quote": "تعویض مایع سیستم خنک‌کننده — هر ۲ سال یک‌بار",
+          "note": "ضدیخ پایه آلی"
+        }
+      ],
+      "specs": {
+        "engineCc": 1645,
+        "powerHp": 113,
+        "torqueNm": 153,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1228,
+        "source": "https://www.khodrobank.com/cars/ایران-خودرو/442/سورن-پلاس"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "shahin",
+      "brand": "ایران خودرو",
+      "name": "شاهین G",
+      "specs": {
+        "engineCc": 1497,
+        "powerHp": 110,
+        "torqueNm": 178,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1278,
+        "source": "https://www.khodrobank.com/cars/سایپا/444/سایپا-شاهین"
+      },
+      "specsNote": "مشخصات فنی: مطابق شاهین"
+    },
+    {
+      "id": "arisan",
+      "brand": "ایران خودرو",
+      "name": "وانت آریسان",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ایران خودرو وانت آریسان — بهمن 1398",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/fa2cdc8f-099a-44ae-8207-1f2bd8657b71/ikco-arisun-1398-11.pdf",
+      "specs": {
+        "engineCc": 1696,
+        "powerHp": 86,
+        "torqueNm": 140,
+        "transmission": "دستی",
+        "body": "وانت",
+        "weightKg": 1240,
+        "source": "https://www.khodrobank.com/cars/ایران-خودرو/349/آریسان"
+      },
+      "specsNote": "مشخصات فنی: مطابق آریسان"
+    },
+    {
+      "id": "arisan2",
+      "brand": "ایران خودرو",
+      "name": "وانت آریسان ۲",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ایران خودرو وانت آریسان 2 — تیر 1401",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/4483678a-1811-4199-a5d9-83b451c4b9e3/ikco.arisun-2-1401-8.pdf",
+      "specs": {
+        "engineCc": 1761,
+        "powerHp": 104,
+        "torqueNm": 157,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "وانت",
+        "source": "https://www.khodrobank.com/cars/ایران-خودرو/522/آریسان-2"
+      },
+      "specsNote": "مشخصات فنی: مطابق آریسان ۲"
+    },
+    {
+      "id": "bardu",
+      "brand": "ایران خودرو",
+      "name": "وانت باردو",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ایران خودرو وانت باردو — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/1C26E1DD-02EA-4CBB-B437-15614C9DB6DB/ikco-bardo.pdf"
+    },
+    {
+      "id": "vana",
+      "brand": "ایران خودرو",
+      "name": "ون وانا یورو4",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ایران خودرو ون وانا یورو4 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/B7E624C3-1298-46A4-B2F0-F1330BC74D8E/ikco-vana.pdf"
+    },
+    {
+      "id": "ario",
+      "brand": "سایپا",
+      "name": "آریو",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی سایپا آریو — بهمن 1399",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/70a55a18-f34b-4c5e-ad8b-229411b4cca0/saipa-ario-1400.pdf"
     },
     {
       "id": "tiba",
-      "brand": "تیبا",
-      "name": "صندوقدار",
-      "chain": false
+      "brand": "سایپا",
+      "name": "تیبا صندوقدار",
+      "specs": {
+        "engineCc": 1503,
+        "powerHp": 87,
+        "torqueNm": 128,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1027,
+        "source": "https://www.khodrobank.com/cars/سایپا/122/تیبا"
+      },
+      "specsNote": "مشخصات فنی: مطابق تیبا"
     },
     {
       "id": "tibah",
-      "brand": "تیبا",
-      "name": "هاچبک",
-      "chain": false
+      "brand": "سایپا",
+      "name": "تیبا هاچبک",
+      "specs": {
+        "engineCc": 1503,
+        "powerHp": 87,
+        "torqueNm": 128,
+        "transmission": "دستی",
+        "body": "هاچ بک",
+        "weightKg": 1035,
+        "source": "https://www.khodrobank.com/cars/سایپا/293/تیبا-2"
+      },
+      "specsNote": "مشخصات فنی: مطابق تیبا ۲ (هاچبک)"
     },
     {
       "id": "saina",
-      "brand": "ساینا",
-      "name": "S",
-      "chain": false,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/205dd658-4075-403f-8259-5f7dbe4cd498/saipa-saina-S-G-CVT-CNG-1401-01.pdf"
+      "brand": "سایپا",
+      "name": "ساینا",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/205dd658-4075-403f-8259-5f7dbe4cd498/saipa-saina-S-G-CVT-CNG-1401-01.pdf",
+      "manualTitle": "دفترچه رسمی سایپا ساینا — فروردین 1401",
+      "officialParts": [
+        {
+          "partId": "oil",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی سایپا ساینا — فروردین 1401، ص ۲۲۶",
+          "page": 226,
+          "quote": "تعویض روغن موتور — هر ۱۰٬۰۰۰ کیلومتر یا ۱۲ ماه (جدول شرایط عادی)",
+          "note": "در شرایط سخت: هر ۵٬۰۰۰ کیلومتر یا ۶ ماه"
+        },
+        {
+          "partId": "oilfilter",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی سایپا ساینا — فروردین 1401، ص ۲۲۶",
+          "page": 226,
+          "quote": "تعویض فیلتر روغن — هر ۱۰٬۰۰۰ کیلومتر یا ۱۲ ماه",
+          "note": "در شرایط سخت: هر ۵٬۰۰۰ کیلومتر یا ۶ ماه"
+        },
+        {
+          "partId": "plug",
+          "km": 40000,
+          "months": 0,
+          "source": "دفترچه رسمی سایپا ساینا — فروردین 1401، ص ۲۲۶",
+          "page": 226,
+          "quote": "شمع موتور — در بازه پیمایش ۴۰٬۰۰۰ تا ۵۰٬۰۰۰ کیلومتر",
+          "note": "دفترچه بازه ۴۰ تا ۵۰ هزار کیلومتر می‌دهد؛ ۴۰٬۰۰۰ محافظه‌کارانه است"
+        },
+        {
+          "partId": "coolant",
+          "km": 60000,
+          "months": 36,
+          "source": "دفترچه رسمی سایپا ساینا — فروردین 1401، ص ۲۲۷",
+          "page": 227,
+          "quote": "مایع خنک‌کننده موتور — هر ۶۰٬۰۰۰ کیلومتر یا ۳۶ ماه"
+        }
+      ],
+      "specs": {
+        "engineCc": 1503,
+        "powerHp": 87,
+        "torqueNm": 130,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1050,
+        "source": "https://www.khodrobank.com/cars/سایپا/552/ساینا-S"
+      },
+      "specsNote": "مشخصات فنی: مطابق ساینا S"
+    },
+    {
+      "id": "pride111",
+      "brand": "سایپا",
+      "name": "پراید ۱۱۱",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/03fb3c2b-7b87-4a08-bb64-0ab322d0e39c/saipa-pride-X100-99-12-18.pdf",
+      "manualTitle": "دفترچه رسمی سایپا پراید X100 — اسفند 1399",
+      "officialParts": [
+        {
+          "partId": "oil",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی سایپا پراید X100 — اسفند 1399، ص ۱۲۲",
+          "page": 122,
+          "quote": "تعویض روغن موتور — هر ۱۰٬۰۰۰ کیلومتر یا ۱۲ ماه (جدول شرایط عادی)",
+          "note": "در شرایط سخت: هر ۵٬۰۰۰ کیلومتر یا ۶ ماه"
+        },
+        {
+          "partId": "oilfilter",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی سایپا پراید X100 — اسفند 1399، ص ۱۲۲",
+          "page": 122,
+          "quote": "تعویض فیلتر روغن — هر ۱۰٬۰۰۰ کیلومتر یا ۱۲ ماه",
+          "note": "در شرایط سخت: هر ۵٬۰۰۰ کیلومتر یا ۶ ماه"
+        },
+        {
+          "partId": "plug",
+          "km": 40000,
+          "months": 0,
+          "source": "دفترچه رسمی سایپا پراید X100 — اسفند 1399، ص ۱۲۲",
+          "page": 122,
+          "quote": "شمع — در بازه پیمایش ۴۰٬۰۰۰ تا ۵۰٬۰۰۰ کیلومتر",
+          "note": "دفترچه بازه ۴۰ تا ۵۰ هزار کیلومتر می‌دهد؛ ۴۰٬۰۰۰ محافظه‌کارانه است"
+        },
+        {
+          "partId": "timing",
+          "km": 60000,
+          "months": 0,
+          "source": "دفترچه رسمی سایپا پراید X100 — اسفند 1399، ص ۱۲۲",
+          "page": 122,
+          "quote": "تسمه تایمینگ در موتورهای Euro4 هر ۶۰ هزار کیلومتر تعویض شود",
+          "note": "موتورهای Euro4؛ دفترچه سقف زمانی جدا ندارد"
+        },
+        {
+          "partId": "coolant",
+          "km": 40000,
+          "months": 24,
+          "source": "دفترچه رسمی سایپا پراید X100 — اسفند 1399، ص ۱۲۲",
+          "page": 122,
+          "quote": "مایع خنک‌کننده — هر ۴۰٬۰۰۰ کیلومتر یا ۲۴ ماه"
+        }
+      ],
+      "specs": {
+        "engineCc": 1323,
+        "powerHp": 71,
+        "torqueNm": 108,
+        "transmission": "دستی",
+        "body": "هاچ بک",
+        "weightKg": 905,
+        "source": "https://www.khodrobank.com/cars/سایپا/396/پراید-111"
+      },
+      "specsNote": "مشخصات فنی: مطابق تیپ پراید ۱۱۱"
+    },
+    {
+      "id": "pride131",
+      "brand": "سایپا",
+      "name": "پراید ۱۳۱",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/03fb3c2b-7b87-4a08-bb64-0ab322d0e39c/saipa-pride-X100-99-12-18.pdf",
+      "manualTitle": "دفترچه رسمی سایپا پراید X100 — اسفند 1399",
+      "officialParts": [
+        {
+          "partId": "oil",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی سایپا پراید X100 — اسفند 1399، ص ۱۲۲",
+          "page": 122,
+          "quote": "تعویض روغن موتور — هر ۱۰٬۰۰۰ کیلومتر یا ۱۲ ماه (جدول شرایط عادی)",
+          "note": "در شرایط سخت: هر ۵٬۰۰۰ کیلومتر یا ۶ ماه"
+        },
+        {
+          "partId": "oilfilter",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی سایپا پراید X100 — اسفند 1399، ص ۱۲۲",
+          "page": 122,
+          "quote": "تعویض فیلتر روغن — هر ۱۰٬۰۰۰ کیلومتر یا ۱۲ ماه",
+          "note": "در شرایط سخت: هر ۵٬۰۰۰ کیلومتر یا ۶ ماه"
+        },
+        {
+          "partId": "plug",
+          "km": 40000,
+          "months": 0,
+          "source": "دفترچه رسمی سایپا پراید X100 — اسفند 1399، ص ۱۲۲",
+          "page": 122,
+          "quote": "شمع — در بازه پیمایش ۴۰٬۰۰۰ تا ۵۰٬۰۰۰ کیلومتر",
+          "note": "دفترچه بازه ۴۰ تا ۵۰ هزار کیلومتر می‌دهد؛ ۴۰٬۰۰۰ محافظه‌کارانه است"
+        },
+        {
+          "partId": "timing",
+          "km": 60000,
+          "months": 0,
+          "source": "دفترچه رسمی سایپا پراید X100 — اسفند 1399، ص ۱۲۲",
+          "page": 122,
+          "quote": "تسمه تایمینگ در موتورهای Euro4 هر ۶۰ هزار کیلومتر تعویض شود",
+          "note": "موتورهای Euro4؛ دفترچه سقف زمانی جدا ندارد"
+        },
+        {
+          "partId": "coolant",
+          "km": 40000,
+          "months": 24,
+          "source": "دفترچه رسمی سایپا پراید X100 — اسفند 1399، ص ۱۲۲",
+          "page": 122,
+          "quote": "مایع خنک‌کننده — هر ۴۰٬۰۰۰ کیلومتر یا ۲۴ ماه"
+        }
+      ],
+      "specs": {
+        "engineCc": 1323,
+        "powerHp": 71,
+        "torqueNm": 108,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 915,
+        "source": "https://www.khodrobank.com/cars/سایپا/489/سایپا-131"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: ۱۳۱"
+    },
+    {
+      "id": "pride132",
+      "brand": "سایپا",
+      "name": "پراید ۱۳۲",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/03fb3c2b-7b87-4a08-bb64-0ab322d0e39c/saipa-pride-X100-99-12-18.pdf",
+      "manualTitle": "دفترچه رسمی سایپا پراید X100 — اسفند 1399",
+      "officialParts": [
+        {
+          "partId": "oil",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی سایپا پراید X100 — اسفند 1399، ص ۱۲۲",
+          "page": 122,
+          "quote": "تعویض روغن موتور — هر ۱۰٬۰۰۰ کیلومتر یا ۱۲ ماه (جدول شرایط عادی)",
+          "note": "در شرایط سخت: هر ۵٬۰۰۰ کیلومتر یا ۶ ماه"
+        },
+        {
+          "partId": "oilfilter",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی سایپا پراید X100 — اسفند 1399، ص ۱۲۲",
+          "page": 122,
+          "quote": "تعویض فیلتر روغن — هر ۱۰٬۰۰۰ کیلومتر یا ۱۲ ماه",
+          "note": "در شرایط سخت: هر ۵٬۰۰۰ کیلومتر یا ۶ ماه"
+        },
+        {
+          "partId": "plug",
+          "km": 40000,
+          "months": 0,
+          "source": "دفترچه رسمی سایپا پراید X100 — اسفند 1399، ص ۱۲۲",
+          "page": 122,
+          "quote": "شمع — در بازه پیمایش ۴۰٬۰۰۰ تا ۵۰٬۰۰۰ کیلومتر",
+          "note": "دفترچه بازه ۴۰ تا ۵۰ هزار کیلومتر می‌دهد؛ ۴۰٬۰۰۰ محافظه‌کارانه است"
+        },
+        {
+          "partId": "timing",
+          "km": 60000,
+          "months": 0,
+          "source": "دفترچه رسمی سایپا پراید X100 — اسفند 1399، ص ۱۲۲",
+          "page": 122,
+          "quote": "تسمه تایمینگ در موتورهای Euro4 هر ۶۰ هزار کیلومتر تعویض شود",
+          "note": "موتورهای Euro4؛ دفترچه سقف زمانی جدا ندارد"
+        },
+        {
+          "partId": "coolant",
+          "km": 40000,
+          "months": 24,
+          "source": "دفترچه رسمی سایپا پراید X100 — اسفند 1399، ص ۱۲۲",
+          "page": 122,
+          "quote": "مایع خنک‌کننده — هر ۴۰٬۰۰۰ کیلومتر یا ۲۴ ماه"
+        }
+      ],
+      "specs": {
+        "engineCc": 1323,
+        "powerHp": 52,
+        "torqueNm": 103,
+        "transmission": "دستی",
+        "body": "سدان",
+        "weightKg": 850,
+        "source": "https://www.khodrobank.com/cars/سایپا/97/پراید-132"
+      },
+      "specsNote": "مشخصات فنی: مطابق تیپ پراید ۱۳۲"
+    },
+    {
+      "id": "pride151",
+      "brand": "سایپا",
+      "name": "پراید ۱۵۱",
+      "manualTitle": "دفترچه رسمی سایپا پراید 151 — فروردین 1401",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/ac244153-4f7d-42f7-bbbd-ae8773f3a169/saipa-151-1401-01.pdf",
+      "officialParts": [
+        {
+          "partId": "oil",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی سایپا پراید 151 — فروردین 1401، ص ۱۰۸",
+          "page": 108,
+          "quote": "تعویض روغن موتور — هر ۱۰٬۰۰۰ کیلومتر یا ۱۲ ماه (جدول شرایط عادی)",
+          "note": "در شرایط سخت: هر ۵٬۰۰۰ کیلومتر یا ۶ ماه"
+        },
+        {
+          "partId": "oilfilter",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی سایپا پراید 151 — فروردین 1401، ص ۱۰۸",
+          "page": 108,
+          "quote": "تعویض فیلتر روغن — هر ۱۰٬۰۰۰ کیلومتر یا ۱۲ ماه",
+          "note": "در شرایط سخت: هر ۵٬۰۰۰ کیلومتر یا ۶ ماه"
+        },
+        {
+          "partId": "plug",
+          "km": 40000,
+          "months": 0,
+          "source": "دفترچه رسمی سایپا پراید 151 — فروردین 1401، ص ۱۰۸",
+          "page": 108,
+          "quote": "شمع — در بازه پیمایش ۴۰٬۰۰۰ تا ۵۰٬۰۰۰ کیلومتر",
+          "note": "دفترچه بازه ۴۰ تا ۵۰ هزار کیلومتر می‌دهد؛ ۴۰٬۰۰۰ محافظه‌کارانه است"
+        },
+        {
+          "partId": "timing",
+          "km": 60000,
+          "months": 0,
+          "source": "دفترچه رسمی سایپا پراید 151 — فروردین 1401، ص ۱۰۸",
+          "page": 108,
+          "quote": "تسمه تایمینگ در موتورهای Euro5 هر ۶۰ هزار کیلومتر تعویض شود",
+          "note": "موتور Euro5؛ دفترچه سقف زمانی جدا ندارد"
+        },
+        {
+          "partId": "coolant",
+          "km": 60000,
+          "months": 36,
+          "source": "دفترچه رسمی سایپا پراید 151 — فروردین 1401، ص ۱۰۸",
+          "page": 108,
+          "quote": "مایع خنک‌کننده — هر ۶۰٬۰۰۰ کیلومتر یا ۳۶ ماه"
+        }
+      ]
+    },
+    {
+      "id": "karavan",
+      "brand": "سایپا",
+      "name": "کاروان",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی سایپا کاروان — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/cfebce72-a0fe-46d9-9dc1-d8c4c978cf02/saipa-caravan.pdf",
+      "specs": {
+        "engineCc": 1323,
+        "powerHp": 71,
+        "torqueNm": 108,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "وانت",
+        "weightKg": 900,
+        "source": "https://www.khodrobank.com/cars/سایپا/395/پراید-وانت"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین مدل: پراید وانت"
     },
     {
       "id": "quickR",
-      "brand": "کوییک",
-      "name": "R",
-      "chain": false
+      "brand": "سایپا",
+      "name": "کوییک R",
+      "specs": {
+        "engineCc": 1503,
+        "powerHp": 87,
+        "torqueNm": 128,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 1065,
+        "source": "https://www.khodrobank.com/cars/سایپا/450/کوییک-R"
+      },
+      "specsNote": "مشخصات فنی: مطابق کوییک R"
     },
     {
       "id": "quickS",
-      "brand": "کوییک",
-      "name": "S",
-      "chain": false
-    },
-    {
-      "id": "p206t2",
-      "brand": "پژو",
-      "name": "۲۰۶ تیپ ۲",
-      "chain": false,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/2a518702-9661-4bb5-9c6b-e55505bf1b93/peugeot-206-1400-8.pdf"
-    },
-    {
-      "id": "p206t5",
-      "brand": "پژو",
-      "name": "۲۰۶ تیپ ۵",
-      "chain": false,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/2a518702-9661-4bb5-9c6b-e55505bf1b93/peugeot-206-1400-8.pdf"
-    },
-    {
-      "id": "p405",
-      "brand": "پژو",
-      "name": "۴۰۵",
-      "chain": false,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/4e1fdd2a-ab9f-4ff7-a593-c3e826d12abc/peugeot-405-1400-1.pdf"
-    },
-    {
-      "id": "pars",
-      "brand": "پژو",
-      "name": "پارس",
-      "chain": false,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/b24d402a-df44-44d3-b57c-03b6d5a6cc04/peugeot-pars-1400-12.pdf"
+      "brand": "سایپا",
+      "name": "کوییک S",
+      "specs": {
+        "engineCc": 1503,
+        "powerHp": 87,
+        "torqueNm": 128,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 1065,
+        "source": "https://www.khodrobank.com/cars/سایپا/484/کوییک-S"
+      },
+      "specsNote": "مشخصات فنی: مطابق کوییک S"
     },
     {
       "id": "p2008",
       "brand": "پژو",
       "name": "۲۰۰۸",
       "chain": true,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/6FC57EEF-2541-4343-BF74-31FC5E77C914/peugeot-2008.pdf"
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/837ef6b4-c2cc-48f1-8cea-f06bf22f3289/peugeot-2008-services.pdf",
+      "manualTitle": "دفترچه رسمی پژو 2008 — سرویس",
+      "specs": {
+        "engineCc": 1598,
+        "powerHp": 163,
+        "torqueNm": 240,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1280,
+        "source": "https://www.khodrobank.com/cars/پژو/377/پژو-2008"
+      },
+      "specsNote": "مشخصات فنی: مطابق ۲۰۰۸"
     },
     {
-      "id": "samandLX",
-      "brand": "سمند",
-      "name": "LX",
-      "chain": false,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/edc77828-1267-4af6-8873-1a3cc94c4071/ikco-samand-lx-1400-6.pdf"
+      "id": "p206t2",
+      "brand": "پژو",
+      "name": "۲۰۶ تیپ ۲",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/2a518702-9661-4bb5-9c6b-e55505bf1b93/peugeot-206-1400-8.pdf",
+      "manualTitle": "دفترچه رسمی پژو 206 — آبان 1400",
+      "officialParts": [
+        {
+          "partId": "oil",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی پژو 206 — آبان 1400، ص ۱۵۱",
+          "page": 151,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "oilfilter",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی پژو 206 — آبان 1400، ص ۱۵۱",
+          "page": 151,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "timing",
+          "km": 80000,
+          "months": 36,
+          "source": "دفترچه رسمی پژو 206 — آبان 1400، ص ۱۵۱",
+          "page": 151,
+          "quote": "تعویض تسمه تایم و تسمه آلترناتور — هر ۸۰٬۰۰۰ کیلومتر یا ۳ سال"
+        },
+        {
+          "partId": "serp",
+          "km": 80000,
+          "months": 36,
+          "source": "دفترچه رسمی پژو 206 — آبان 1400، ص ۱۵۱",
+          "page": 151,
+          "quote": "تعویض تسمه تایم و تسمه آلترناتور — هر ۸۰٬۰۰۰ کیلومتر یا ۳ سال",
+          "note": "همراه تسمه تایم تعویض می‌شود"
+        },
+        {
+          "partId": "brakefluid",
+          "km": 40000,
+          "months": 24,
+          "source": "دفترچه رسمی پژو 206 — آبان 1400، ص ۱۵۱",
+          "page": 151,
+          "quote": "تعویض روغن ترمز — هر ۴۰٬۰۰۰ کیلومتر یا ۲ سال"
+        },
+        {
+          "partId": "coolant",
+          "km": 0,
+          "months": 24,
+          "source": "دفترچه رسمی پژو 206 — آبان 1400، ص ۱۵۱",
+          "page": 151,
+          "quote": "تعویض مایع سیستم خنک‌کننده — هر ۲ سال یک‌بار",
+          "note": "ضدیخ پایه آلی"
+        }
+      ],
+      "specs": {
+        "engineCc": 1360,
+        "powerHp": 75,
+        "torqueNm": 118,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 1025,
+        "source": "https://www.khodrobank.com/cars/پژو/58/پژو-206-تیپ-2"
+      },
+      "specsNote": "مشخصات فنی: مطابق ۲۰۶ تیپ ۲"
     },
     {
-      "id": "samandEF",
-      "brand": "سمند",
-      "name": "EF7",
-      "chain": true,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/7AFD0E71-24D0-48A9-9F58-155A8E8FC99D/ikco-samand-se.pdf"
+      "id": "p206t5",
+      "brand": "پژو",
+      "name": "۲۰۶ تیپ ۵",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/2a518702-9661-4bb5-9c6b-e55505bf1b93/peugeot-206-1400-8.pdf",
+      "manualTitle": "دفترچه رسمی پژو 206 — آبان 1400",
+      "officialParts": [
+        {
+          "partId": "oil",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی پژو 206 — آبان 1400، ص ۱۵۱",
+          "page": 151,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "oilfilter",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی پژو 206 — آبان 1400، ص ۱۵۱",
+          "page": 151,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "timing",
+          "km": 80000,
+          "months": 36,
+          "source": "دفترچه رسمی پژو 206 — آبان 1400، ص ۱۵۱",
+          "page": 151,
+          "quote": "تعویض تسمه تایم و تسمه آلترناتور — هر ۸۰٬۰۰۰ کیلومتر یا ۳ سال"
+        },
+        {
+          "partId": "serp",
+          "km": 80000,
+          "months": 36,
+          "source": "دفترچه رسمی پژو 206 — آبان 1400، ص ۱۵۱",
+          "page": 151,
+          "quote": "تعویض تسمه تایم و تسمه آلترناتور — هر ۸۰٬۰۰۰ کیلومتر یا ۳ سال",
+          "note": "همراه تسمه تایم تعویض می‌شود"
+        },
+        {
+          "partId": "brakefluid",
+          "km": 40000,
+          "months": 24,
+          "source": "دفترچه رسمی پژو 206 — آبان 1400، ص ۱۵۱",
+          "page": 151,
+          "quote": "تعویض روغن ترمز — هر ۴۰٬۰۰۰ کیلومتر یا ۲ سال"
+        },
+        {
+          "partId": "coolant",
+          "km": 0,
+          "months": 24,
+          "source": "دفترچه رسمی پژو 206 — آبان 1400، ص ۱۵۱",
+          "page": 151,
+          "quote": "تعویض مایع سیستم خنک‌کننده — هر ۲ سال یک‌بار",
+          "note": "ضدیخ پایه آلی"
+        }
+      ],
+      "specs": {
+        "engineCc": 1587,
+        "powerHp": 110,
+        "torqueNm": 142,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 1054,
+        "source": "https://www.khodrobank.com/cars/پژو/153/پژو-206-تیپ-5"
+      },
+      "specsNote": "مشخصات فنی: مطابق ۲۰۶ تیپ ۵"
     },
     {
-      "id": "dena",
-      "brand": "دنا",
-      "name": "پلاس",
-      "chain": true,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/0fd00fd0-e020-4c2f-9c28-451ea3bd42c5/ikco-dena-all-1400-10.pdf"
+      "id": "p207",
+      "brand": "پژو",
+      "name": "۲۰۷",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی پژو 207 — سرویس و گارانتی",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/D4BCEAE7-E1C8-42B4-956D-150DA8239C4B/peugeot-207-service.pdf",
+      "specs": {
+        "engineCc": 1587,
+        "powerHp": 105,
+        "torqueNm": 142,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 1087,
+        "source": "https://www.khodrobank.com/cars/پژو/107/پژو-207-آی"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: ۲۰۷ آی"
     },
     {
-      "id": "rana",
-      "brand": "رانا",
-      "name": "پلاس",
-      "chain": true,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/2b0cbf76-3bbb-4e7b-8682-3b8156c2b602/ikco-runna-plus-1400-11.pdf"
+      "id": "p207new",
+      "brand": "پژو",
+      "name": "۲۰۷ جدید",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی پژو 207 جدید — بهمن 1400",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/e6c67407-7bd0-4925-9f64-d7a065676365/peugeot-207-1400-11.pdf"
     },
     {
-      "id": "shahin",
-      "brand": "شاهین",
-      "name": "G",
-      "chain": true
+      "id": "peugeot-301",
+      "brand": "پژو",
+      "name": "۳۰۱",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی پژو 301 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/F96254D3-9C84-4D65-A0E5-6B51974E3B5C/peugeot-301.pdf",
+      "specs": {
+        "engineCc": 1587,
+        "powerHp": 114,
+        "torqueNm": 150,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1190,
+        "source": "https://www.khodrobank.com/cars/پژو/380/پژو-301"
+      },
+      "specsNote": "مشخصات فنی: مطابق ۳۰۱"
     },
     {
-      "id": "tara",
-      "brand": "تارا",
-      "name": "اتوماتیک",
-      "chain": true,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/1f965e83-ed22-4e61-afc3-076060baaf7b/ikco-tara-1400-10.pdf"
+      "id": "p405",
+      "brand": "پژو",
+      "name": "۴۰۵",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/4e1fdd2a-ab9f-4ff7-a593-c3e826d12abc/peugeot-405-1400-1.pdf",
+      "manualTitle": "دفترچه رسمی پژو 405 — فروردین 1400",
+      "officialParts": [
+        {
+          "partId": "oil",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی پژو 405 — فروردین 1400، ص ۱۳۹",
+          "page": 139,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "oilfilter",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی پژو 405 — فروردین 1400، ص ۱۳۹",
+          "page": 139,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "timing",
+          "km": 60000,
+          "months": 36,
+          "source": "دفترچه رسمی پژو 405 — فروردین 1400، ص ۱۳۹",
+          "page": 139,
+          "quote": "تعویض تسمه تایم و تسمه آلترناتور — هر ۶۰٬۰۰۰ کیلومتر یا ۳ سال (موتور XU7)",
+          "note": "موتور XU7؛ دفترچه برای موتور TU بازه ۸۰٬۰۰۰ کیلومتر می‌دهد"
+        },
+        {
+          "partId": "serp",
+          "km": 60000,
+          "months": 36,
+          "source": "دفترچه رسمی پژو 405 — فروردین 1400، ص ۱۳۹",
+          "page": 139,
+          "quote": "تعویض تسمه تایم و تسمه آلترناتور — هر ۶۰٬۰۰۰ کیلومتر یا ۳ سال (موتور XU7)",
+          "note": "همراه تسمه تایم تعویض می‌شود"
+        },
+        {
+          "partId": "brakefluid",
+          "km": 40000,
+          "months": 24,
+          "source": "دفترچه رسمی پژو 405 — فروردین 1400، ص ۱۳۹",
+          "page": 139,
+          "quote": "تعویض روغن ترمز — هر ۴۰٬۰۰۰ کیلومتر یا ۲ سال"
+        },
+        {
+          "partId": "coolant",
+          "km": 0,
+          "months": 24,
+          "source": "دفترچه رسمی پژو 405 — فروردین 1400، ص ۱۳۹",
+          "page": 139,
+          "quote": "تعویض مایع سیستم خنک‌کننده — هر ۲ سال یک‌بار",
+          "note": "ضدیخ پایه آلی"
+        }
+      ],
+      "specs": {
+        "engineCc": 1761,
+        "powerHp": 97,
+        "torqueNm": 153,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1100,
+        "source": "https://www.khodrobank.com/cars/پژو/39/پژو-405-GLX"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: ۴۰۵ GLX"
+    },
+    {
+      "id": "peugeot-508",
+      "brand": "پژو",
+      "name": "۵۰۸",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی پژو 508 — سرویس",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/763e8c0f-c756-4376-a1c3-0473aaee3586/peugeot-301-508-services.pdf",
+      "specs": {
+        "engineCc": 1598,
+        "powerHp": 163,
+        "torqueNm": 240,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1410,
+        "source": "https://www.khodrobank.com/cars/پژو/376/پژو-508"
+      },
+      "specsNote": "مشخصات فنی: مطابق ۵۰۸"
+    },
+    {
+      "id": "pars",
+      "brand": "پژو",
+      "name": "پارس",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/b24d402a-df44-44d3-b57c-03b6d5a6cc04/peugeot-pars-1400-12.pdf",
+      "manualTitle": "دفترچه رسمی پژو پارس — اسفند 1400",
+      "officialParts": [
+        {
+          "partId": "oil",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی پژو پارس — اسفند 1400، ص ۱۹۷",
+          "page": 197,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "oilfilter",
+          "km": 10000,
+          "months": 12,
+          "source": "دفترچه رسمی پژو پارس — اسفند 1400، ص ۱۹۷",
+          "page": 197,
+          "quote": "تعویض روغن موتور با فیلتر — هر ۱۰٬۰۰۰ کیلومتر یا ۱ سال"
+        },
+        {
+          "partId": "timing",
+          "km": 60000,
+          "months": 36,
+          "source": "دفترچه رسمی پژو پارس — اسفند 1400، ص ۱۹۷",
+          "page": 197,
+          "quote": "تعویض تسمه تایم و تسمه آلترناتور — هر ۶۰٬۰۰۰ کیلومتر یا ۳ سال (XU7/XU7P)",
+          "note": "موتور XU7/XU7P؛ برای TU5 بازه ۸۰٬۰۰۰ کیلومتر است"
+        },
+        {
+          "partId": "serp",
+          "km": 60000,
+          "months": 36,
+          "source": "دفترچه رسمی پژو پارس — اسفند 1400، ص ۱۹۷",
+          "page": 197,
+          "quote": "تعویض تسمه تایم و تسمه آلترناتور — هر ۶۰٬۰۰۰ کیلومتر یا ۳ سال (XU7/XU7P)",
+          "note": "همراه تسمه تایم تعویض می‌شود"
+        },
+        {
+          "partId": "brakefluid",
+          "km": 40000,
+          "months": 24,
+          "source": "دفترچه رسمی پژو پارس — اسفند 1400، ص ۱۹۷",
+          "page": 197,
+          "quote": "تعویض روغن ترمز (DOT4) — هر ۴۰٬۰۰۰ کیلومتر یا ۲ سال"
+        },
+        {
+          "partId": "coolant",
+          "km": 0,
+          "months": 24,
+          "source": "دفترچه رسمی پژو پارس — اسفند 1400، ص ۱۹۷",
+          "page": 197,
+          "quote": "تعویض مایع سیستم خنک‌کننده — هر ۲ سال یک‌بار",
+          "note": "ضدیخ پایه آلی"
+        }
+      ],
+      "specs": {
+        "engineCc": 1587,
+        "powerHp": 108,
+        "torqueNm": 142,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1185,
+        "source": "https://www.khodrobank.com/cars/پژو/156/پژو-پارس-LX"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: پارس LX"
     },
     {
       "id": "haimaS5",
       "brand": "هایما",
       "name": "S5",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/33fd9c85-1630-4eb7-89da-8798d0c8e06e/haima-s5-1399-11.pdf",
+      "manualTitle": "دفترچه رسمی هایما S5 — بهمن 1399",
+      "officialParts": [
+        {
+          "partId": "oil",
+          "km": 7500,
+          "months": 6,
+          "source": "دفترچه رسمی هایما S5 — بهمن 1399، ص ۱۸۳",
+          "page": 183,
+          "quote": "تعویض روغن موتور — هر ۷٬۵۰۰ کیلومتر یا ۶ ماه (پس از سرویس اولیه ۵٬۰۰۰ کیلومتری)",
+          "note": "سرویس اولیه ۵٬۰۰۰ کیلومتر؛ سپس هر ۷٬۵۰۰ کیلومتر یا ۶ ماه"
+        },
+        {
+          "partId": "oilfilter",
+          "km": 7500,
+          "months": 6,
+          "source": "دفترچه رسمی هایما S5 — بهمن 1399، ص ۱۸۳",
+          "page": 183,
+          "quote": "تعویض فیلتر روغن — هر ۷٬۵۰۰ کیلومتر یا ۶ ماه",
+          "note": "همراه روغن موتور"
+        },
+        {
+          "partId": "brakefluid",
+          "km": 0,
+          "months": 24,
+          "source": "دفترچه رسمی هایما S5 — بهمن 1399، ص ۱۸۵",
+          "page": 185,
+          "quote": "تعویض روغن ترمز — هر ۲ سال؛ در شرایط سخت سالانه",
+          "note": "در شرایط سخت (ترمز مکرر/رطوبت) سالانه"
+        }
+      ],
+      "specs": {
+        "engineCc": 1497,
+        "powerHp": 161,
+        "torqueNm": 223,
+        "transmission": "CVT",
+        "body": "کراس اوور",
+        "weightKg": 1435,
+        "source": "https://www.khodrobank.com/cars/هایما/409/هایما-S5"
+      },
+      "specsNote": "مشخصات فنی: مطابق S5"
+    },
+    {
+      "id": "haimaS5new",
+      "brand": "هایما",
+      "name": "S5 جدید",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی هایما S5 جدید — بهمن 1400",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/ff1bac80-8231-4f92-8723-174a5a68e8db/haima-s5-AT6-1400-11.pdf"
+    },
+    {
+      "id": "haimaS7",
+      "brand": "هایما",
+      "name": "S7",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی هایما S7 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/8AAA7798-5E2E-40BA-B9F6-8C009D4D9FD9/haima-s7-2000-1800.pdf",
+      "specs": {
+        "engineCc": 1995,
+        "powerHp": 148,
+        "torqueNm": 180,
+        "transmission": "اتوماتیک",
+        "body": "کراس اوور",
+        "weightKg": 1545,
+        "source": "https://www.khodrobank.com/cars/هایما/337/هایما-S7"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "haimaS7plus",
+      "brand": "هایما",
+      "name": "S7 Plus",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی هایما S7 Plus — بهمن 1400",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/003dc424-45af-4085-ba35-7e47715efa8a/haima-s7-plus-1400-11.pdf",
+      "specs": {
+        "engineCc": 1795,
+        "powerHp": 170,
+        "torqueNm": 230,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1545,
+        "source": "https://www.khodrobank.com/cars/هایما/493/هایما-S7-پلاس"
+      },
+      "specsNote": "مشخصات فنی: مطابق S7 پلاس"
+    },
+    {
+      "id": "arrizo5",
+      "brand": "چری",
+      "name": "آریزو ۵ توربو",
       "chain": true,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/33fd9c85-1630-4eb7-89da-8798d0c8e06e/haima-s5-1399-11.pdf"
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/E9D6F926-4D38-4FBA-A976-FA6CCF17392D/chery-arizzo5-turbo.pdf",
+      "manualTitle": "دفترچه رسمی چری آریزو 5 توربو TE — سری اول تولید",
+      "specs": {
+        "engineCc": 1499,
+        "powerHp": 147,
+        "torqueNm": 210,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1372,
+        "source": "https://www.khodrobank.com/cars/چری/405/چری-آریزو-5-توربو"
+      },
+      "specsNote": "مشخصات فنی: مطابق آریزو ۵ توربو"
+    },
+    {
+      "id": "arrizo6",
+      "brand": "چری",
+      "name": "آریزو ۶",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی چری آریزو 6 — راهنما - پارت1",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/B9188B24-5E4E-42C5-A572-30B39A7893C6/chery-arrizo6-part1.pdf",
+      "specs": {
+        "engineCc": 1498,
+        "powerHp": 147,
+        "torqueNm": 200,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "source": "https://www.khodrobank.com/cars/چری/422/چری-آریزو-6"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "tiggo5",
+      "brand": "چری",
+      "name": "تیگو ۵",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی چری تیگو 5 — سری دوم تولید",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/3096962F-E8A3-4FB2-8821-02279458D412/chery-tiggo5-new.pdf",
+      "specs": {
+        "engineCc": 1971,
+        "powerHp": 139,
+        "torqueNm": 182,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1537,
+        "source": "https://www.khodrobank.com/cars/چری/327/تیگو-5"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "tiggo5turbo",
+      "brand": "چری",
+      "name": "تیگو ۵ توربو TE",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی چری تیگو 5 توربو TE — سری سوم تولید",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/9a813b91-bc77-4b73-a03f-03ef10516ab3/chery-tiggo5-TE.pdf",
+      "specs": {
+        "engineCc": 1971,
+        "powerHp": 139,
+        "torqueNm": 182,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1537,
+        "source": "https://www.khodrobank.com/cars/چری/327/تیگو-5"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: تیگو ۵"
     },
     {
       "id": "tiggo7",
       "brand": "چری",
       "name": "تیگو ۷",
       "chain": true,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/B8C3061B-2D8B-4E94-96EC-494C627DD9C3/chery-tiggo7.pdf"
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/B8C3061B-2D8B-4E94-96EC-494C627DD9C3/chery-tiggo7.pdf",
+      "manualTitle": "دفترچه رسمی چری تیگو 7 — راهنما",
+      "specs": {
+        "engineCc": 1498,
+        "powerHp": 147,
+        "torqueNm": 210,
+        "transmission": "دوکلاچه",
+        "body": "کراس اوور",
+        "weightKg": 1440,
+        "source": "https://www.khodrobank.com/cars/چری/379/تیگو-7"
+      },
+      "specsNote": "مشخصات فنی: مطابق تیگو ۷"
     },
     {
-      "id": "arrizo5",
-      "brand": "چری",
-      "name": "آریزو ۵",
-      "chain": true,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/E9D6F926-4D38-4FBA-A976-FA6CCF17392D/chery-arizzo5-turbo.pdf"
+      "id": "mvm110",
+      "brand": "ام وی ام",
+      "name": "۱۱۰",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ام وی ام 110 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/5BF58307-7BC6-4D90-B51D-B3C65BF3F32E/mvm-110.pdf",
+      "specs": {
+        "engineCc": 1083,
+        "powerHp": 68,
+        "torqueNm": 90,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 890,
+        "source": "https://www.khodrobank.com/cars/ام-وی-ام/531/ام-وی-ام-110"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "mvm110s",
+      "brand": "ام وی ام",
+      "name": "110S",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ام وی ام 110S — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/CC5BD7A8-A4BB-4D4C-84F8-AB12EC756969/mvm-110s.pdf"
     },
     {
       "id": "mvm315",
-      "brand": "ام‌وی‌ام",
+      "brand": "ام وی ام",
       "name": "۳۱۵",
-      "chain": false,
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/6FBDB0F0-1D4F-4A42-AC5D-C28BED62DFE6/mvm-315-new.pdf"
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/6FBDB0F0-1D4F-4A42-AC5D-C28BED62DFE6/mvm-315-new.pdf",
+      "manualTitle": "دفترچه رسمی ام وی ام 315 — سری دوم تولید",
+      "specs": {
+        "engineCc": 1497,
+        "powerHp": 109,
+        "torqueNm": 140,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 1275,
+        "source": "https://www.khodrobank.com/cars/ام-وی-ام/182/ام-وی-ام-315"
+      },
+      "specsNote": "مشخصات فنی: مطابق ۳۱۵"
+    },
+    {
+      "id": "mvm315plus",
+      "brand": "ام وی ام",
+      "name": "۳۱۵ پلاس",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ام وی ام 315 پلاس — سری سوم تولید",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/42f12de3-eb11-4865-999b-b990eacf7de2/mvm-315-plus.pdf",
+      "specs": {
+        "engineCc": 1497,
+        "powerHp": 107,
+        "torqueNm": 140,
+        "transmission": "اتوماتیک",
+        "body": "هاچ بک",
+        "weightKg": 1285,
+        "source": "https://www.khodrobank.com/cars/ام-وی-ام/498/ام-وی-ام-315-پلاس"
+      },
+      "specsNote": "مشخصات فنی: مطابق ۳۱۵ پلاس"
+    },
+    {
+      "id": "mvmX22",
+      "brand": "ام وی ام",
+      "name": "X22",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ام وی ام X22 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/A48B7077-A2DB-48FC-8D37-39C77F3A1E46/mvm-x22.pdf",
+      "specs": {
+        "engineCc": 1497,
+        "powerHp": 105,
+        "torqueNm": 135,
+        "transmission": "اتوماتیک",
+        "body": "کراس اوور",
+        "weightKg": 1245,
+        "source": "https://www.khodrobank.com/cars/ام-وی-ام/369/ام-وی-ام-X22"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "mvmX22cvt",
+      "brand": "ام وی ام",
+      "name": "X22 CVT",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ام وی ام X22 CVT — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/4bcf8dd7-a1a8-41b9-8148-8b4bd8e8c6ff/mvm-x22-cvt.pdf",
+      "specs": {
+        "engineCc": 1497,
+        "powerHp": 105,
+        "torqueNm": 135,
+        "transmission": "اتوماتیک",
+        "body": "کراس اوور",
+        "weightKg": 1245,
+        "source": "https://www.khodrobank.com/cars/ام-وی-ام/369/ام-وی-ام-X22"
+      },
+      "specsNote": "مشخصات فنی: مطابق X22"
+    },
+    {
+      "id": "mvmX22pro",
+      "brand": "ام وی ام",
+      "name": "X22 PRO",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ام وی ام X22 PRO — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/7f09c612-4dcb-408f-ad94-5fa387f59139/mvm-x22-pro.pdf",
+      "specs": {
+        "engineCc": 998,
+        "powerHp": 102,
+        "torqueNm": 150,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1220,
+        "source": "https://www.khodrobank.com/cars/ام-وی-ام/479/ام-وی-ام-X22-پرو"
+      },
+      "specsNote": "مشخصات فنی: مطابق X22 پرو"
+    },
+    {
+      "id": "mvmX33",
+      "brand": "ام وی ام",
+      "name": "X33",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ام وی ام X33 — سری اول تولید",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/303B0637-1994-4931-834A-8181922901AC/mvm-x33.pdf",
+      "specs": {
+        "engineCc": 1971,
+        "powerHp": 139,
+        "torqueNm": 180,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1375,
+        "source": "https://www.khodrobank.com/cars/ام-وی-ام/119/ام-وی-ام-X33"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "mvmX33s",
+      "brand": "ام وی ام",
+      "name": "X33S-CVT",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ام وی ام X33S-CVT — سری سوم تولید",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/3D79BDB4-729D-4082-B001-22BAAFDBAE2A/mvm-X33s.pdf",
+      "specs": {
+        "engineCc": 1971,
+        "powerHp": 134,
+        "torqueNm": 180,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1420,
+        "source": "https://www.khodrobank.com/cars/ام-وی-ام/342/ام-وی-ام-X33S"
+      },
+      "specsNote": "مشخصات فنی: مطابق X33S"
+    },
+    {
+      "id": "mvmX55",
+      "brand": "ام وی ام",
+      "name": "X55",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ام وی ام X55 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/c0f49be8-f849-46e5-8ba2-976e84d42709/mvm-x55.pdf",
+      "specs": {
+        "engineCc": 1498,
+        "powerHp": 147,
+        "torqueNm": 210,
+        "transmission": "دوکلاچه",
+        "body": "کراس اوور",
+        "weightKg": 1360,
+        "source": "https://www.khodrobank.com/cars/ام-وی-ام/439/ام-وی-ام-X55"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "renault-askala",
+      "brand": "رنو",
+      "name": "اسکالا",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو اسکالا — پارت 1",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/6bf63112-f2e7-4b01-9dc4-47794fe1a410/renault-SCALA_1.pdf",
+      "specs": {
+        "engineCc": 2000,
+        "powerHp": 143,
+        "torqueNm": 195,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 1283,
+        "source": "https://www.khodrobank.com/cars/رنو/163/رنو-اسکالا"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "renault-tlysman",
+      "brand": "رنو",
+      "name": "تلیسمان",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو تلیسمان — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/deae2383-c231-4ed0-9b04-d7db978249d5/renault-TALISMAN.pdf"
+    },
+    {
+      "id": "renault-tndr90",
+      "brand": "رنو",
+      "name": "تندر90",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو تندر90 — سرویس",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/811b50a1-5276-40da-bf17-80065b0128c8/renault-tondar-90-service.pdf"
+    },
+    {
+      "id": "renault-tndr90-plas",
+      "brand": "رنو",
+      "name": "تندر90 پلاس",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو تندر90 پلاس — سرویس",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/117e3912-7b13-4f76-87d6-7bc3c3a6feaa/renault-tondar-plus-service.pdf"
+    },
+    {
+      "id": "renault-tndr90-pykap",
+      "brand": "رنو",
+      "name": "تندر90 پیکاپ",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو تندر90 پیکاپ — ایران خودرو",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/20E2BF71-8B65-4021-BC58-2B70FA85A883/renault-tondar-pickup.pdf"
+    },
+    {
+      "id": "renault-dastr",
+      "brand": "رنو",
+      "name": "داستر",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو داستر — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/6b5caf07-416c-41df-8a65-042b2a63ef2d/Renault-DUSTER.pdf",
+      "specs": {
+        "engineCc": 1988,
+        "powerHp": 135,
+        "torqueNm": 195,
+        "body": "کراس اوور",
+        "weightKg": 1205,
+        "source": "https://www.khodrobank.com/cars/رنو/262/رنو-داستر-اتوماتیک"
+      },
+      "specsNote": "مشخصات فنی: مطابق داستر اتوماتیک"
+    },
+    {
+      "id": "renault-sandrv-v-astp-vy",
+      "brand": "رنو",
+      "name": "ساندرو و استپ وی",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو ساندرو و استپ وی — اپدیت 99",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/ace27c1c-6a29-4d78-9978-4928454e2f97/renualt-sandero-v99.pdf",
+      "specs": {
+        "engineCc": 1598,
+        "powerHp": 105,
+        "torqueNm": 140,
+        "transmission": "اتوماتیک",
+        "body": "هاچ بک",
+        "weightKg": 1193,
+        "source": "https://www.khodrobank.com/cars/رنو/339/رنو-ساندرو-استپ-وی"
+      },
+      "specsNote": "مشخصات فنی: مطابق ساندرو استپ وی"
+    },
+    {
+      "id": "renault-sfran",
+      "brand": "رنو",
+      "name": "سفران",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو سفران — پارت 1",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/74b9e9fb-fd74-4e88-80fe-c1a3b5d5e984/SAFRANE_1.pdf"
+    },
+    {
+      "id": "renault-symbl",
+      "brand": "رنو",
+      "name": "سیمبل",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو سیمبل — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/36e872a4-7634-4ff2-9ce9-4b25c3cb2df6/renault-SYMBOL-min.pdf",
+      "specs": {
+        "engineCc": 1598,
+        "powerHp": 105,
+        "torqueNm": 145,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1081,
+        "source": "https://www.khodrobank.com/cars/رنو/315/رنو-سیمبل"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "renault-flvyns",
+      "brand": "رنو",
+      "name": "فلوئنس",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو فلوئنس — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/ae09f6e1-cae6-410e-9e33-da236746cb59/renault-FLUENCE.pdf"
+    },
+    {
+      "id": "renault-lagvna-kvph",
+      "brand": "رنو",
+      "name": "لاگونا کوپه",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو لاگونا کوپه — پارت 1",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/ecf24687-8def-43e5-b892-fe6bab3ae416/renault-LAGUNA_1.pdf",
+      "specs": {
+        "engineCc": 3498,
+        "powerHp": 240,
+        "torqueNm": 330,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کوپه",
+        "weightKg": 1522,
+        "source": "https://www.khodrobank.com/cars/رنو/429/رنو-لاگونا-کوپه"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "renault-ltytvd",
+      "brand": "رنو",
+      "name": "لتیتود",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو لتیتود — پارت 1",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/db3ed75b-c83e-459c-9771-028cb9475120/renault-LATITUDE_1.pdf"
+    },
+    {
+      "id": "renault-mgan",
+      "brand": "رنو",
+      "name": "مگان",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو مگان — پارس خودرو",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/F6B9E65D-2D19-4D72-9038-7222ECA94944/renault-megane-pars-khodro.pdf"
+    },
+    {
+      "id": "renault-kvlyvs-2011",
+      "brand": "رنو",
+      "name": "کولیوس ۲۰۱۱",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو کولیوس 2011 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/79d4aa2b-0b32-49f3-88e2-44379eedc758/renault-KOLEOS-2011-min.pdf",
+      "specs": {
+        "engineCc": 2500,
+        "powerHp": 170,
+        "torqueNm": 226,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1622,
+        "source": "https://www.khodrobank.com/cars/رنو/137/رنو-کولیوس"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین نسل: کولیوس"
+    },
+    {
+      "id": "renault-kvlyvs-2014",
+      "brand": "رنو",
+      "name": "کولیوس ۲۰۱۴",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو کولیوس 2014 — پارس خودرو",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/51BB6777-EA4A-4D4E-9860-6756C41A72FE/renault-koleos-pars-khodro.pdf",
+      "specs": {
+        "engineCc": 2500,
+        "powerHp": 170,
+        "torqueNm": 226,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1622,
+        "source": "https://www.khodrobank.com/cars/رنو/137/رنو-کولیوس"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین نسل: کولیوس"
+    },
+    {
+      "id": "renault-kvlyvs-2017",
+      "brand": "رنو",
+      "name": "کولیوس ۲۰۱۷",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو کولیوس 2017 — نگین خودرو",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/e18be311-a6cb-48db-b3be-8d9dbb5259ad/Renault-KOLEOS2.pdf",
+      "specs": {
+        "engineCc": 2488,
+        "powerHp": 170,
+        "torqueNm": 233,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1607,
+        "source": "https://www.khodrobank.com/cars/رنو/371/رنو-کولیوس-جدید"
+      },
+      "specsNote": "مشخصات فنی: مطابق کولیوس جدید"
+    },
+    {
+      "id": "renault-kpchr",
+      "brand": "رنو",
+      "name": "کپچر",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی رنو کپچر — سرویس",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/7239739e-cdf6-4463-84c8-b20d6a4bcf1c/renault-captur-service.pdf",
+      "specs": {
+        "engineCc": 1197,
+        "powerHp": 116,
+        "torqueNm": 190,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1180,
+        "source": "https://www.khodrobank.com/cars/رنو/336/رنو-کپچر"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "kia-aspvrtyj-ql",
+      "brand": "کیا",
+      "name": "اسپورتیج QL",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی کیا اسپورتیج QL — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/5bf77865-b680-4685-9798-3c2f135a63ff/kia-sportage-QL-min.pdf",
+      "specs": {
+        "engineCc": 2359,
+        "powerHp": 181,
+        "torqueNm": 237,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1766,
+        "source": "https://www.khodrobank.com/cars/كیا/404/کیا-اسپورتیج-QL"
+      },
+      "specsNote": "مشخصات فنی: مطابق اسپورتیج QL"
+    },
+    {
+      "id": "kia-aptyma-jf",
+      "brand": "کیا",
+      "name": "اپتیما JF",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی کیا اپتیما JF — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/d67be05c-4f59-4eb0-9eb2-1ecd5b37c34e/kia-OPTIMA-JF-min.pdf",
+      "specs": {
+        "engineCc": 2359,
+        "powerHp": 177,
+        "torqueNm": 229,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1475,
+        "source": "https://www.khodrobank.com/cars/كیا/141/کیا-اپتیما-JF"
+      },
+      "specsNote": "مشخصات فنی: مطابق اپتیما JF"
+    },
+    {
+      "id": "kia-aptyma-tf",
+      "brand": "کیا",
+      "name": "اپتیما TF",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی کیا اپتیما TF — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/9c9679b1-f732-458b-ba3b-14caaa752fe9/kia-opima-tf.pdf",
+      "specs": {
+        "engineCc": 2656,
+        "powerHp": 191,
+        "torqueNm": 249,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1508,
+        "source": "https://www.khodrobank.com/cars/كیا/30/کیا-اپتیما-MG"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: اپتیما MG"
+    },
+    {
+      "id": "kia-ryv-saypa",
+      "brand": "کیا",
+      "name": "ریو سایپا",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی کیا ریو سایپا — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/FA257810-6141-48AF-A583-BC89FE31069E/kia-rio-saipa.pdf",
+      "specs": {
+        "engineCc": 1500,
+        "powerHp": 97,
+        "torqueNm": 135,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1040,
+        "source": "https://www.khodrobank.com/cars/كیا/98/کیا-ریو-LS"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: ریو LS"
+    },
+    {
+      "id": "kia-sratv-td-saypa",
+      "brand": "کیا",
+      "name": "سراتو TD سایپا",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی کیا سراتو TD سایپا — اردیبهشت 1401",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/4a93f36e-27a3-469c-8382-8a000c05553d/kia-cerato-saipa-1401-02.pdf",
+      "specs": {
+        "engineCc": 1591,
+        "powerHp": 124,
+        "torqueNm": 156,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1236,
+        "source": "https://www.khodrobank.com/cars/كیا/304/کیا-سراتو-1600-سایپا"
+      },
+      "specsNote": "مشخصات فنی: مطابق سراتو ۱۶۰۰ سایپا"
+    },
+    {
+      "id": "kia-sratv-yd",
+      "brand": "کیا",
+      "name": "سراتو YD",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی کیا سراتو YD — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/0828a795-b002-46ee-9334-cefda6dc18ff/kia-Cerato-YD.pdf",
+      "specs": {
+        "engineCc": 1600,
+        "powerHp": 128,
+        "torqueNm": 178,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "source": "https://www.khodrobank.com/cars/كیا/238/کیا-سراتو-1600"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: سراتو ۱۶۰۰"
+    },
+    {
+      "id": "kia-svrntv-um",
+      "brand": "کیا",
+      "name": "سورنتو UM",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی کیا سورنتو UM — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/18069100-cac6-4085-beee-0aac8e41dcdc/kia-Sorento-UM.pdf",
+      "specs": {
+        "engineCc": 2359,
+        "powerHp": 188,
+        "torqueNm": 241,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "شاسی بلند",
+        "weightKg": 1680,
+        "source": "https://www.khodrobank.com/cars/كیا/313/کیا-سورنتو"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: سورنتو"
+    },
+    {
+      "id": "kia-pykantv-ta",
+      "brand": "کیا",
+      "name": "پیکانتو TA",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی کیا پیکانتو TA — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/6d3c7cce-6548-4573-863a-5c9927047715/kia-picanto-TA.pdf",
+      "specs": {
+        "engineCc": 1248,
+        "powerHp": 85,
+        "torqueNm": 121,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 1035,
+        "source": "https://www.khodrobank.com/cars/كیا/171/کیا-پیکانتو"
+      },
+      "specsNote": "مشخصات فنی: مطابق پیکانتو"
+    },
+    {
+      "id": "kia-karnz-rp",
+      "brand": "کیا",
+      "name": "کارنز RP",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی کیا کارنز RP — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/a3591b62-52dd-4384-974b-c61967ce2f41/kia-carens-RP.pdf",
+      "specs": {
+        "engineCc": 2000,
+        "powerHp": 145,
+        "torqueNm": 188,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "ون",
+        "weightKg": 1563,
+        "source": "https://www.khodrobank.com/cars/كیا/14/کیا-کارنز"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: کارنز"
+    },
+    {
+      "id": "hyundai-i10",
+      "brand": "هیوندای",
+      "name": "i10",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی هیوندای i10 — کرمان موتور",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/02E08750-8167-4D73-B963-AFC274C44C65/hyundai-i10.pdf",
+      "specs": {
+        "engineCc": 1248,
+        "powerHp": 86,
+        "torqueNm": 121,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 1046,
+        "source": "https://www.khodrobank.com/cars/هیوندای/366/هیوندای-i10"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "hyundai-i20-mvntazh",
+      "brand": "هیوندای",
+      "name": "i20 مونتاژ",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی هیوندای i20 مونتاژ — کرمان موتور",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/C8C43968-D872-4DD9-A9B1-36489A0CF14E/hyundai-i20-kerman-motor.pdf",
+      "specs": {
+        "engineCc": 1368,
+        "powerHp": 98,
+        "torqueNm": 134,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 1197,
+        "source": "https://www.khodrobank.com/cars/هیوندای/364/هیوندای-i20"
+      },
+      "specsNote": "مشخصات فنی: مطابق i20"
+    },
+    {
+      "id": "hyundai-alntra-ad",
+      "brand": "هیوندای",
+      "name": "النترا AD",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی هیوندای النترا AD — کرمان موتور",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/596AECF2-35E4-4C50-B9CF-32ADCC346689/hyundai-elantra-2017-kerman-motor.pdf",
+      "specs": {
+        "engineCc": 1999,
+        "powerHp": 152,
+        "torqueNm": 179,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1350,
+        "source": "https://www.khodrobank.com/cars/هیوندای/393/هیوندا-النترا"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: النترا"
+    },
+    {
+      "id": "hyundai-aksnt",
+      "brand": "هیوندای",
+      "name": "اکسنت",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی هیوندای اکسنت — کرمان موتور",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/958FB28B-4ECB-48BE-900D-251E6971639E/hyundai-accent-kerman-motor.pdf",
+      "specs": {
+        "engineCc": 1591,
+        "powerHp": 122,
+        "torqueNm": 155,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1060,
+        "source": "https://www.khodrobank.com/cars/هیوندای/248/هیوندای-اکسنت"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "hyundai-tvsan-tl",
+      "brand": "هیوندای",
+      "name": "توسان TL",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی هیوندای توسان TL — کرمان موتور",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/0EA1E4E7-9AA4-45E5-AD85-69192EC4106A/hyundai-tucson-2017-kerman-motor.pdf",
+      "specs": {
+        "engineCc": 1999,
+        "powerHp": 155,
+        "torqueNm": 196,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1435,
+        "source": "https://www.khodrobank.com/cars/هیوندای/340/هیوندای-توسان-TL"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "hyundai-santafh-dm",
+      "brand": "هیوندای",
+      "name": "سانتافه DM",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی هیوندای سانتافه DM — کرمان موتور",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/836E2F9A-283F-4750-A22F-72573E978552/hyundai-santafe-2017-kerman-motor.pdf",
+      "specs": {
+        "engineCc": 2359,
+        "powerHp": 188,
+        "torqueNm": 245,
+        "transmission": "اتوماتیک",
+        "body": "شاسی بلند",
+        "weightKg": 1568,
+        "source": "https://www.khodrobank.com/cars/هیوندای/233/هیوندای-سانتافه"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: سانتافه"
+    },
+    {
+      "id": "hyundai-svnata-lf",
+      "brand": "هیوندای",
+      "name": "سوناتا LF",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی هیوندای سوناتا LF — کرمان موتور",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/A7B7FD16-F4B2-45DF-8467-B1FAA977EFEA/hyundai-sonata-2017-kerman-motor.pdf",
+      "specs": {
+        "engineCc": 2359,
+        "powerHp": 178,
+        "torqueNm": 225,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1490,
+        "source": "https://www.khodrobank.com/cars/هیوندای/288/هیوندای-سوناتا-LF"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "hyundai-svnata-lf-hybryd",
+      "brand": "هیوندای",
+      "name": "سوناتا LF هیبرید",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی هیوندای سوناتا LF هیبرید — پارت1",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/4e63d959-84d4-400c-8c6c-affa21448b6a/hyundai-sonata-lf-hyb_1.pdf",
+      "specs": {
+        "engineCc": 1998,
+        "powerHp": 193,
+        "torqueNm": 205,
+        "transmission": "CVT",
+        "fuel": "هیبرید",
+        "body": "سدان",
+        "weightKg": 1586,
+        "source": "https://www.khodrobank.com/cars/هیوندای/363/هیوندای-سوناتا-هیبریدی"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: سوناتا هیبریدی"
+    },
+    {
+      "id": "hyundai-svnata-yf",
+      "brand": "هیوندای",
+      "name": "سوناتا YF",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی هیوندای سوناتا YF — آسان موتور - پارت1",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/071710c3-69f2-40de-ae89-5c3fc945f8d0/hyundai-sonata-yf-part1.pdf",
+      "specs": {
+        "engineCc": 2359,
+        "powerHp": 197,
+        "torqueNm": 252,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1411,
+        "source": "https://www.khodrobank.com/cars/هیوندای/117/هیوندای-سوناتا-YF"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "toyota-chr-tvrbv",
+      "brand": "تویوتا",
+      "name": "CHR توربو",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی تویوتا CHR توربو — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/f4e7cda9-7575-4dea-9de8-e60803704850/toyota-chr-turbo.pdf",
+      "specs": {
+        "engineCc": 1197,
+        "powerHp": 115,
+        "torqueNm": 185,
+        "transmission": "CVT",
+        "body": "کراس اوور",
+        "weightKg": 1375,
+        "source": "https://www.khodrobank.com/cars/تویوتا/374/تویوتا-CHR-توربو"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "toyota-chr-hybryd",
+      "brand": "تویوتا",
+      "name": "CHR هیبرید",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی تویوتا CHR هیبرید — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/c396d3db-436e-4ca1-9907-27ecd5088e21/toyota-chr-hybrid.pdf"
+    },
+    {
+      "id": "toyota-ravfvr-xa40",
+      "brand": "تویوتا",
+      "name": "راوفور XA40",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی تویوتا راوفور XA40 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/ff5dad43-f956-46f9-8f2a-6762288d876c/toyota-rav4.pdf"
+    },
+    {
+      "id": "toyota-hays",
+      "brand": "تویوتا",
+      "name": "هایس",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی تویوتا هایس — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/3067f516-7b1d-4c84-b091-06059aa94a6a/toyota-HIACE.pdf",
+      "specs": {
+        "engineCc": 2694,
+        "powerHp": 149,
+        "torqueNm": 241,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "ون",
+        "weightKg": 2000,
+        "source": "https://www.khodrobank.com/cars/تویوتا/177/تویوتا-هایس"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "toyota-pryvs",
+      "brand": "تویوتا",
+      "name": "پریوس",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی تویوتا پریوس — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/4fac4915-6e4b-4de1-84f2-ad77a8109326/toyota-prius.pdf",
+      "specs": {
+        "engineCc": 1798,
+        "powerHp": 121,
+        "torqueNm": 142,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1450,
+        "source": "https://www.khodrobank.com/cars/تویوتا/347/تویوتا-پریوس"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "toyota-krvla-e170",
+      "brand": "تویوتا",
+      "name": "کرولا E170",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی تویوتا کرولا E170 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/69c99f81-a586-4087-97ed-d14e32081d2b/toyota-COROLLA.pdf",
+      "specs": {
+        "engineCc": 1987,
+        "powerHp": 145,
+        "torqueNm": 187,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1350,
+        "source": "https://www.khodrobank.com/cars/تویوتا/272/تویوتا-کرولا"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین نسل: کرولا"
+    },
+    {
+      "id": "toyota-kmry-hybryd",
+      "brand": "تویوتا",
+      "name": "کمری هیبرید",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی تویوتا کمری هیبرید — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/f6cfb4d4-0345-40eb-8377-608ed87bdab4/toyota-camry-hybrid.pdf",
+      "specs": {
+        "engineCc": 2494,
+        "powerHp": 205,
+        "torqueNm": 213,
+        "transmission": "CVT",
+        "fuel": "هیبرید",
+        "body": "سدان",
+        "weightKg": 1635,
+        "source": "https://www.khodrobank.com/cars/تویوتا/338/تویوتا-کمری-هیبریدی"
+      },
+      "specsNote": "مشخصات فنی: مطابق کمری هیبریدی"
+    },
+    {
+      "id": "nissan-ayks-tryl",
+      "brand": "نیسان",
+      "name": "ایکس تریل",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی نیسان ایکس تریل — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/59733de5-2702-42fb-bcb7-4c1a3b85cf69/nissan-Xtrail.pdf",
+      "specs": {
+        "engineCc": 2488,
+        "powerHp": 171,
+        "torqueNm": 233,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1588,
+        "source": "https://www.khodrobank.com/cars/نیسان/361/نیسان-ایکس-تریل"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "nissan-tyana",
+      "brand": "نیسان",
+      "name": "تیانا",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی نیسان تیانا — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/61CA4745-8A51-4B05-B2A4-7351372054FE/nissan-teana.pdf"
+    },
+    {
+      "id": "nissan-jvk",
+      "brand": "نیسان",
+      "name": "جوک",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی نیسان جوک — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/35108ee1-124a-49f0-a980-c829a8b2e612/nissan-Juke.pdf",
+      "specs": {
+        "engineCc": 1598,
+        "powerHp": 117,
+        "torqueNm": 158,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1172,
+        "source": "https://www.khodrobank.com/cars/نیسان/358/نیسان-جوک"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "nissan-rvnyz",
+      "brand": "نیسان",
+      "name": "رونیز",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی نیسان رونیز — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/10D35F21-372D-48EA-8C64-74CBD14857A0/nissan-roniz.pdf",
+      "specs": {
+        "engineCc": 2400,
+        "powerHp": 160,
+        "torqueNm": 208,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "شاسی بلند",
+        "weightKg": 1770,
+        "source": "https://www.khodrobank.com/cars/نیسان/94/نیسان-رونیز"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "nissan-sranza",
+      "brand": "نیسان",
+      "name": "سرانزا",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی نیسان سرانزا — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/6fd155d1-95b1-482b-bb94-fa9a074fe537/nissan-seranza.pdf"
+    },
+    {
+      "id": "nissan-ghshghayy",
+      "brand": "نیسان",
+      "name": "قشقایی",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی نیسان قشقایی — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/15E11001-A19F-4F5A-B7A8-55878E1CC149/nissan-qashqai.pdf",
+      "specs": {
+        "engineCc": 2000,
+        "powerHp": 140,
+        "torqueNm": 196,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1490,
+        "source": "https://www.khodrobank.com/cars/نیسان/104/نیسان-قشقایی"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "nissan-maksyma",
+      "brand": "نیسان",
+      "name": "ماکسیما",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی نیسان ماکسیما — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/A2F558DC-9ED7-4C3B-8BAF-D4C890CF6CF8/nissan-maxima.pdf",
+      "specs": {
+        "engineCc": 3000,
+        "powerHp": 227,
+        "torqueNm": 288,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1390,
+        "source": "https://www.khodrobank.com/cars/نیسان/7/نیسان-ماکسیما-اتوماتیک"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: ماکسیما اتوماتیک"
+    },
+    {
+      "id": "nissan-mvranv-z50",
+      "brand": "نیسان",
+      "name": "مورانو Z50",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی نیسان مورانو Z50 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/9bb64493-80c2-4e10-a635-38d96616d7dd/nissan-murano-z50.pdf",
+      "specs": {
+        "engineCc": 3500,
+        "powerHp": 266,
+        "torqueNm": 336,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "شاسی بلند",
+        "weightKg": 1845,
+        "source": "https://www.khodrobank.com/cars/نیسان/34/نیسان-مورانو"
+      },
+      "specsNote": "مشخصات فنی: مطابق مورانو"
+    },
+    {
+      "id": "nissan-mvranv-z51",
+      "brand": "نیسان",
+      "name": "مورانو Z51",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی نیسان مورانو Z51 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/C8DD8C4F-68B1-473D-93C9-5CEC9BEF682B/nissan-murano-2009.pdf",
+      "specs": {
+        "engineCc": 3500,
+        "powerHp": 266,
+        "torqueNm": 336,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "شاسی بلند",
+        "weightKg": 1845,
+        "source": "https://www.khodrobank.com/cars/نیسان/34/نیسان-مورانو"
+      },
+      "specsNote": "مشخصات فنی: مطابق مورانو"
+    },
+    {
+      "id": "nissan-pykap",
+      "brand": "نیسان",
+      "name": "پیکاپ",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی نیسان پیکاپ — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/A64AAEB5-3FFF-45BE-B004-08AC4C2FF46F/nissan-pickup.pdf",
+      "specs": {
+        "engineCc": 2389,
+        "powerHp": 133,
+        "torqueNm": 197,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "پیکاپ",
+        "weightKg": 1716,
+        "source": "https://www.khodrobank.com/cars/نیسان/297/نیسان-پیکاپ-دوکابین"
+      },
+      "specsNote": "مشخصات فنی: مطابق پیکاپ دوکابین"
+    },
+    {
+      "id": "mg-350",
+      "brand": "ام جی",
+      "name": "۳۵۰",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ام جی 350 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/7541FC82-8FC4-4D3B-BA0B-9A160106D152/mg-350.pdf",
+      "specs": {
+        "engineCc": 1498,
+        "powerHp": 107,
+        "torqueNm": 135,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1360,
+        "source": "https://www.khodrobank.com/cars/ام-جی/250/ام‌جی-350"
+      },
+      "specsNote": "مشخصات فنی: مطابق ام‌جی ۳۵۰"
+    },
+    {
+      "id": "mg-360",
+      "brand": "ام جی",
+      "name": "۳۶۰",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ام جی 360 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/308fc9ec-181d-4a9e-b09b-2331104ba8d9/MG-360-min.pdf",
+      "specs": {
+        "engineCc": 1498,
+        "powerHp": 110,
+        "torqueNm": 135,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1280,
+        "source": "https://www.khodrobank.com/cars/ام-جی/391/ام-جی-360"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "mg-6",
+      "brand": "ام جی",
+      "name": "۶",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ام جی 6 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/9010FE88-B435-4834-A6EB-8E8D32FD7AD6/mg-6.pdf",
+      "specs": {
+        "engineCc": 1796,
+        "powerHp": 160,
+        "torqueNm": 215,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1485,
+        "source": "https://www.khodrobank.com/cars/ام-جی/138/ام-جی-6"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "mg-6-jdyd",
+      "brand": "ام جی",
+      "name": "۶ جدید",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ام جی 6 جدید — چراغ هشدار",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/55C9282E-ADCB-47E4-897D-1F1C9A3EA663/mg-6-new-info.pdf",
+      "specs": {
+        "engineCc": 1796,
+        "powerHp": 160,
+        "torqueNm": 215,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1485,
+        "source": "https://www.khodrobank.com/cars/ام-جی/138/ام-جی-6"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: MG 6"
+    },
+    {
+      "id": "mg-gs",
+      "brand": "ام جی",
+      "name": "GS",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ام جی GS — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/D61DB065-BA75-4F6B-AB06-D0F147BB6C9F/mg-gs.pdf",
+      "specs": {
+        "engineCc": 1955,
+        "powerHp": 217,
+        "torqueNm": 350,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1642,
+        "source": "https://www.khodrobank.com/cars/ام-جی/318/ام-جی-GS"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "amico-araz-v-asna",
+      "brand": "آمیکو",
+      "name": "آراز و آسنا",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی آمیکو آراز و آسنا — گارانتی و سرویس",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/d900ca48-44c5-46d9-9378-9faac721e849/amico-service.pdf"
+    },
+    {
+      "id": "amico-asna",
+      "brand": "آمیکو",
+      "name": "آسنا",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی آمیکو آسنا — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/c61883a3-4e16-43f8-b7da-6d713e23afdc/amico-araz-asena.pdf",
+      "specs": {
+        "engineCc": 2378,
+        "powerHp": 218,
+        "torqueNm": 320,
+        "transmission": "اتوماتیک",
+        "body": "پیکاپ",
+        "source": "https://www.khodrobank.com/cars/آمیکو/497/آمیکو-آسنا-اتوماتیک"
+      },
+      "specsNote": "مشخصات فنی: مطابق آسنا اتوماتیک"
+    },
+    {
+      "id": "isuzu-dy-mks",
+      "brand": "ایسوزو",
+      "name": "دی مکس",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ایسوزو دی مکس — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/2df8cb7e-6899-4c5c-9906-2058f1dc0633/isuzu-d-max.pdf",
+      "specs": {
+        "engineCc": 2999,
+        "powerHp": 163,
+        "torqueNm": 360,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "پیکاپ",
+        "weightKg": 1890,
+        "source": "https://www.khodrobank.com/cars/ایسوزو/530/ایسوزو-دی-مکس"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "baic-x25",
+      "brand": "بایک",
+      "name": "X25",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی بایک X25 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/67772272-0208-4cc5-a7f3-2f686d2165ab/baic-x25.pdf",
+      "specs": {
+        "engineCc": 1499,
+        "powerHp": 114,
+        "torqueNm": 148,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1153,
+        "source": "https://www.khodrobank.com/cars/بایک/423/بایک-X25"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "baic-sabryna",
+      "brand": "بایک",
+      "name": "سابرینا",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی بایک سابرینا — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/5faa0041-e8cc-4fe2-99ca-c64f6e9d0904/baic-sabrina.pdf",
+      "specs": {
+        "engineCc": 1499,
+        "powerHp": 113,
+        "torqueNm": 143,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 1090,
+        "source": "https://www.khodrobank.com/cars/بایک/276/بایک-سابرینا-هاچ-بک"
+      },
+      "specsNote": "مشخصات فنی: مطابق سابرینا هاچ‌بک"
+    },
+    {
+      "id": "brilliance-h220-v-h230",
+      "brand": "برلیانس",
+      "name": "H220 و H230",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی برلیانس H220 و H230 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/B69807E0-0938-4503-94A1-3447D0979E4F/brilliance-h220-h230.pdf"
+    },
+    {
+      "id": "brilliance-h320",
+      "brand": "برلیانس",
+      "name": "H320",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی برلیانس H320 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/5D1ED7CC-0F13-4E1A-8E2C-F1B4543FE6B8/brilliance-h320.pdf",
+      "specs": {
+        "engineCc": 1498,
+        "powerHp": 103,
+        "torqueNm": 138,
+        "transmission": "اتوماتیک",
+        "body": "هاچ بک",
+        "weightKg": 1240,
+        "source": "https://www.khodrobank.com/cars/برلیانس/346/برلیانس-H320"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "brilliance-h330",
+      "brand": "برلیانس",
+      "name": "H330",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی برلیانس H330 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/87F41A6D-1E42-411F-B581-B1E60DFF8A36/brilliance-h330.pdf",
+      "specs": {
+        "engineCc": 1498,
+        "powerHp": 103,
+        "torqueNm": 138,
+        "transmission": "اتوماتیک",
+        "body": "سدان",
+        "weightKg": 1250,
+        "source": "https://www.khodrobank.com/cars/برلیانس/314/برلیانس-H330"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "brilliance-v5",
+      "brand": "برلیانس",
+      "name": "V5",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی برلیانس V5 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/214B100D-7180-42AE-B9C1-C10F80477E79/brilliance-v5.pdf",
+      "specs": {
+        "engineCc": 1600,
+        "powerHp": 112,
+        "torqueNm": 151,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1465,
+        "source": "https://www.khodrobank.com/cars/برلیانس/291/برلیانس-V5"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "brilliance-hays-h2l",
+      "brand": "برلیانس",
+      "name": "هایس H2L",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی برلیانس هایس H2L — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/ED82D980-2BBA-4E67-A174-1A3ED5B7D5A4/brilliance-haise-h2l.pdf"
+    },
+    {
+      "id": "brilliance-kras",
+      "brand": "برلیانس",
+      "name": "کراس",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی برلیانس کراس — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/4BA6E422-DF35-4BFB-A05E-ED7D97ACA7B8/brilliance-cross.pdf",
+      "specs": {
+        "engineCc": 1654,
+        "powerHp": 114,
+        "torqueNm": 154,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 1240,
+        "source": "https://www.khodrobank.com/cars/برلیانس/402/برلیانس-C3-کراس"
+      },
+      "specsNote": "مشخصات فنی: مطابق C3 کراس"
+    },
+    {
+      "id": "besturn-b30",
+      "brand": "بسترن",
+      "name": "B30",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی بسترن B30 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/53fae6bf-a94b-4cee-84f5-30a4c83828a9/besturn-b30.pdf"
+    },
+    {
+      "id": "besturn-b50f",
+      "brand": "بسترن",
+      "name": "B50F",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی بسترن B50F — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/bfbe5245-7dee-4fce-a844-6e3d5ff56dc2/besturn-b50f.pdf"
+    },
+    {
+      "id": "by-am-v-x1-atagh-e84",
+      "brand": "بی ام و",
+      "name": "X1 اتاق E84",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و X1 اتاق E84 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/43c668d0-caf4-4235-982c-f028c5cad5c4/bmw-x1-e84.pdf"
+    },
+    {
+      "id": "by-am-v-x3-atagh-f25",
+      "brand": "بی ام و",
+      "name": "X3 اتاق F25",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و X3 اتاق F25 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/373b5118-cc06-4453-8749-5f3bc6eb1d9a/bmw-x3-f25.pdf"
+    },
+    {
+      "id": "by-am-v-x4-atagh-f26",
+      "brand": "بی ام و",
+      "name": "X4 اتاق F26",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و X4 اتاق F26 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/76fca22f-2cf9-4b3c-9cec-f571b01d755d/bmw-x4-f26.pdf"
+    },
+    {
+      "id": "by-am-v-x5-atagh-e70",
+      "brand": "بی ام و",
+      "name": "X5 اتاق E70",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و X5 اتاق E70 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/08a656fa-a0b3-4890-964c-d4300404bb5a/bmw-x5-e70.pdf"
+    },
+    {
+      "id": "by-am-v-x6-atagh-e71",
+      "brand": "بی ام و",
+      "name": "X6 اتاق E71",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و X6 اتاق E71 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/bed1b241-d402-4706-8147-4f9b4d19c39b/bmw-x6-e71.pdf"
+    },
+    {
+      "id": "by-am-v-z4-atagh-e89",
+      "brand": "بی ام و",
+      "name": "Z4 اتاق E89",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و Z4 اتاق E89 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/3aa40970-7c69-44b8-a622-e4ebce04ad6d/bmw-z4-e89.pdf"
+    },
+    {
+      "id": "by-am-v-sry2-krvk-atagh-f23",
+      "brand": "بی ام و",
+      "name": "سری2 کروک اتاق F23",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری2 کروک اتاق F23 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/d09269a8-861a-4cc3-a3b3-b9332193ad53/bmw-2-series-convertible-f23.pdf"
+    },
+    {
+      "id": "by-am-v-sry3-sdan-atagh-f30",
+      "brand": "بی ام و",
+      "name": "سری3 سدان اتاق F30",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری3 سدان اتاق F30 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/171755d9-9212-43c0-9ec3-453ae6b796a9/bmw-3-series-f30.pdf"
+    },
+    {
+      "id": "by-am-v-sry4-krvk-atagh-f33",
+      "brand": "بی ام و",
+      "name": "سری4 کروک اتاق F33",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری4 کروک اتاق F33 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/d03a15bb-f9bb-48ca-9a64-e0b788cfec17/BMW-4-Series-f33.pdf"
+    },
+    {
+      "id": "by-am-v-sry4-grn-kvph-atagh-f36",
+      "brand": "بی ام و",
+      "name": "سری4 گرن کوپه اتاق F36",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری4 گرن کوپه اتاق F36 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/0f1bf3a7-5883-4efa-8092-f82b71f71f3b/BMW-4-Series-f36.pdf"
+    },
+    {
+      "id": "by-am-v-sry5-gt-atagh-f07",
+      "brand": "بی ام و",
+      "name": "سری5 GT اتاق F07",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری5 GT اتاق F07 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/f4f41a2d-9733-4ec3-8eb4-4e7d906f2c96/bmw-5-series-gt-f07.pdf"
+    },
+    {
+      "id": "by-am-v-sry5-sdan-atagh-f10",
+      "brand": "بی ام و",
+      "name": "سری5 سدان اتاق F10",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری5 سدان اتاق F10 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/3fe69332-87fc-44b3-afd9-82b714e30b97/bmw-5-series-sedan-f10.pdf"
+    },
+    {
+      "id": "by-am-v-sry6-krvk-atagh-f12",
+      "brand": "بی ام و",
+      "name": "سری6 کروک اتاق F12",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری6 کروک اتاق F12 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/4062ef55-541d-4ad4-ab76-7ecabe5eccde/bmw-6-series-convertible-f12.pdf"
+    },
+    {
+      "id": "by-am-v-sry6-kvph-atagh-f13",
+      "brand": "بی ام و",
+      "name": "سری6 کوپه اتاق F13",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری6 کوپه اتاق F13 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/17afe2e0-084f-4069-8a33-c6b68d5f0cbd/bmw-6-series-coupe-f13.pdf"
+    },
+    {
+      "id": "by-am-v-sry6-grn-kvph-atagh-f06",
+      "brand": "بی ام و",
+      "name": "سری6 گرن کوپه اتاق F06",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری6 گرن کوپه اتاق F06 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/8f6a5b1e-2ba7-4fc9-a794-31f4f50a1f13/bmw-6-series-gran-coupe-f06.pdf"
+    },
+    {
+      "id": "geely-gc6-jdyd",
+      "brand": "جیلی",
+      "name": "GC6 جدید",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی جیلی GC6 جدید — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/59D7C8D3-7CE5-466C-A8E6-ACA1B2936D5F/geely-gc6-new.pdf",
+      "specs": {
+        "engineCc": 1498,
+        "powerHp": 105,
+        "torqueNm": 146,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1132,
+        "source": "https://www.khodrobank.com/cars/جیلی/392/جیلی-GC6"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: GC6"
+    },
+    {
+      "id": "dongfeng-h30-kras",
+      "brand": "دانگ فنگ",
+      "name": "H30 کراس",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی دانگ فنگ H30 کراس — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/935F1CA5-08A6-49A0-B88D-33C2325FC6D3/dongfeng-h30-cross.pdf",
+      "specs": {
+        "engineCc": 1600,
+        "powerHp": 105,
+        "torqueNm": 142,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 1254,
+        "source": "https://www.khodrobank.com/cars/دانگ-فنگ/350/H30-کراس"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "dignity-praym",
+      "brand": "دیگنیتی",
+      "name": "پرایم",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی دیگنیتی پرایم — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/8bea61ac-7d3e-4c8e-b4d9-326192c9a063/Dignity-1400.pdf",
+      "specs": {
+        "engineCc": 1498,
+        "powerHp": 148,
+        "torqueNm": 220,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1570,
+        "source": "https://www.khodrobank.com/cars/دیگنیتی/462/دیگنیتی"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: دیگنیتی"
+    },
+    {
+      "id": "zamyad-rych",
+      "brand": "زامیاد",
+      "name": "ریچ",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی زامیاد ریچ — فروردین 1400",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/8837c18e-d66c-4558-af7b-58f42b3bcbc9/zamyad-rich-1400-1.pdf"
+    },
+    {
+      "id": "zamyad-shvka",
+      "brand": "زامیاد",
+      "name": "شوکا",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی زامیاد شوکا — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/683DF5A7-C6DF-4690-8517-31425B0D7F56/zamyad-shooka.pdf"
+    },
+    {
+      "id": "zamyad-nysan-z24",
+      "brand": "زامیاد",
+      "name": "نیسان Z24",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی زامیاد نیسان Z24 — بهمن 1400",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/495d89bd-f98c-444d-918b-66a6f2022a08/zamyad-z24-1400-11.pdf"
+    },
+    {
+      "id": "zamyad-nysan-z28-yvrv3",
+      "brand": "زامیاد",
+      "name": "نیسان Z28 یورو3",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی زامیاد نیسان Z28 یورو3 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/E0D9E97D-BCBD-4A71-A20F-351D7435CB4A/zamyad-z28nd-diesel.pdf"
+    },
+    {
+      "id": "zamyad-nysan-z28-yvrv5",
+      "brand": "زامیاد",
+      "name": "نیسان Z28 یورو5",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی زامیاد نیسان Z28 یورو5 — بهمن 1400",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/2c4a7727-c0b4-4ec7-bc2a-3983c392840e/zamyad-z28-1400-11.pdf"
+    },
+    {
+      "id": "zamyad-padra-plas-yvrv4",
+      "brand": "زامیاد",
+      "name": "پادرا پلاس یورو4",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی زامیاد پادرا پلاس یورو4 — شهریور 1400",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/b87e9766-309a-4228-b3e4-8307b055a99b/zamyad-Padra-Plus-euro4-1400-06.pdf"
+    },
+    {
+      "id": "zamyad-padra-plas-yvrv5",
+      "brand": "زامیاد",
+      "name": "پادرا پلاس یورو5",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی زامیاد پادرا پلاس یورو5 — آذر 1400",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/1f321b4b-bac0-42a7-8aa0-d0747b2faadc/zamyad-Padra-Plus-euro5-1400-09.pdf"
+    },
+    {
+      "id": "zamyad-padra-yvrv3",
+      "brand": "زامیاد",
+      "name": "پادرا یورو3",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی زامیاد پادرا یورو3 — 1397",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/1169E011-9B7F-4B12-8430-15CEC5EE0F0B/zamyad-padra.pdf"
+    },
+    {
+      "id": "zamyad-padra-yvrv4",
+      "brand": "زامیاد",
+      "name": "پادرا یورو4",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی زامیاد پادرا یورو4 — اسفند 1399",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/47cab1be-7b9a-4a40-bfd7-fb3f4c5b0ca8/zamyad-Padra-99-12-24.pdf"
+    },
+    {
+      "id": "zamyad-karvn-dvkabyn",
+      "brand": "زامیاد",
+      "name": "کارون دوکابین",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی زامیاد کارون دوکابین — مهر 1400",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/6e4c1302-c13e-483a-9757-429dc22ba15f/zamyad-karoon-1400-7.pdf",
+      "specs": {
+        "engineCc": 2389,
+        "powerHp": 94,
+        "torqueNm": 187,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "پیکاپ",
+        "source": "https://www.khodrobank.com/cars/زامیاد/519/کارون"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: کارون"
+    },
+    {
+      "id": "ssangyong-tyvvly-ramk-khvdrv",
+      "brand": "سانگ یانگ",
+      "name": "تیوولی رامک خودرو",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی سانگ یانگ تیوولی رامک خودرو — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/E3350A01-FECC-4E43-89F8-08077A8E4B27/ssangyong-tivoli.pdf",
+      "specs": {
+        "engineCc": 1597,
+        "powerHp": 128,
+        "torqueNm": 160,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1300,
+        "source": "https://www.khodrobank.com/cars/سانگ-یانگ/324/سانگ-یانگ-تیوولی"
+      },
+      "specsNote": "مشخصات فنی: مطابق تیوولی"
+    },
+    {
+      "id": "ssangyong-mvsv-mrtb-khvdrv",
+      "brand": "سانگ یانگ",
+      "name": "موسو مرتب خودرو",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی سانگ یانگ موسو مرتب خودرو — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/88a81093-1741-4098-a4a5-7824f579c7c2/ssangyong-musso.pdf",
+      "specs": {
+        "engineCc": 3199,
+        "powerHp": 220,
+        "torqueNm": 307,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "شاسی بلند",
+        "weightKg": 1920,
+        "source": "https://www.khodrobank.com/cars/سانگ-یانگ/438/سانگ-یانگ-موسو"
+      },
+      "specsNote": "مشخصات فنی: مطابق موسو"
+    },
+    {
+      "id": "ssangyong-nyvaktyvn-ramk-khvdrv",
+      "brand": "سانگ یانگ",
+      "name": "نیواکتیون رامک خودرو",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی سانگ یانگ نیواکتیون رامک خودرو — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/4D5A0004-FB1A-4578-AB36-23270CEC0763/ssangyong-new-actyon.pdf"
+    },
+    {
+      "id": "ssangyong-nyvkvrandv-ramk-khvdrv",
+      "brand": "سانگ یانگ",
+      "name": "نیوکوراندو رامک خودرو",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی سانگ یانگ نیوکوراندو رامک خودرو — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/08F10F3B-CC67-4E1E-9284-CF3BCC9F0973/ssangyong-new-korando.pdf"
+    },
+    {
+      "id": "ssangyong-chyrmn-saypa",
+      "brand": "سانگ یانگ",
+      "name": "چیرمن سایپا",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی سانگ یانگ چیرمن سایپا — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/c85784ce-fc55-4b04-bedc-7e139f1a05e8/ssangyong-chairman.pdf"
+    },
+    {
+      "id": "ssangyong-kvrandv-saypa",
+      "brand": "سانگ یانگ",
+      "name": "کوراندو سایپا",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی سانگ یانگ کوراندو سایپا — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/bee07337-beb4-427f-af4f-0e861f5e16e5/ssangyong-Korando-saipa.pdf"
+    },
+    {
+      "id": "suzuki-vytara-2400-jdyd",
+      "brand": "سوزوکی",
+      "name": "ویتارا ۲۴۰۰ جدید",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی سوزوکی ویتارا 2400 جدید — بهمن 1399",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/5435f734-6648-4902-959c-a0272e24a508/suzuki-grand-vitara-1399-11.pdf"
+    },
+    {
+      "id": "suzuki-vytara-2400-ghdym",
+      "brand": "سوزوکی",
+      "name": "ویتارا ۲۴۰۰ قدیم",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی سوزوکی ویتارا 2400 قدیم — اسفند 1389",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/91D2DE5F-B73E-4DEB-AE96-DA546AD583C0/suzuki-vitara-2400-old-face-min.pdf"
+    },
+    {
+      "id": "suzuki-kyzashy",
+      "brand": "سوزوکی",
+      "name": "کیزاشی",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی سوزوکی کیزاشی — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/45E24630-82FA-4EE9-801E-B45CFBEFE884/suzuki-kizashi.pdf",
+      "specs": {
+        "engineCc": 2400,
+        "powerHp": 185,
+        "torqueNm": 230,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1510,
+        "source": "https://www.khodrobank.com/cars/سوزوکی/145/سوزوکی-کیزاشی-فول"
+      },
+      "specsNote": "مشخصات فنی: مطابق کیزاشی فول"
+    },
+    {
+      "id": "citroen-c3",
+      "brand": "سیتروئن",
+      "name": "C3",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی سیتروئن C3 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/ed0015fd-47bd-40d3-b851-d3e3491b0def/citroen-c3.pdf",
+      "specs": {
+        "engineCc": 1598,
+        "powerHp": 163,
+        "torqueNm": 243,
+        "transmission": "اتوماتیک",
+        "body": "کراس اوور",
+        "weightKg": 1250,
+        "source": "https://www.khodrobank.com/cars/سیتروئن/417/سیتروئن-C3"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "citroen-c5",
+      "brand": "سیتروئن",
+      "name": "C5",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی سیتروئن C5 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/4970f135-682e-4f53-8652-3e6775f47e7f/citroen-c5.pdf"
+    },
+    {
+      "id": "citroen-c5-new",
+      "brand": "سیتروئن",
+      "name": "C5 new",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی سیتروئن C5 new — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/40d38d8b-46b5-4bab-bb55-7c27b4bd91fa/citroen-c5-new.pdf",
+      "specs": {
+        "engineCc": 2000,
+        "powerHp": 143,
+        "torqueNm": 200,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1521,
+        "source": "https://www.khodrobank.com/cars/سیتروئن/100/سیتروئن-New-C5"
+      },
+      "specsNote": "مشخصات فنی: مطابق New C5"
+    },
+    {
+      "id": "citroen-zantya",
+      "brand": "سیتروئن",
+      "name": "زانتیا",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی سیتروئن زانتیا — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/90E59C95-3AD8-4D9A-A574-6EF158397123/citroen-xantia.pdf",
+      "specs": {
+        "engineCc": 2000,
+        "powerHp": 135,
+        "torqueNm": 187,
+        "transmission": "دستی",
+        "body": "لیفت بک",
+        "weightKg": 1264,
+        "source": "https://www.khodrobank.com/cars/سیتروئن/99/سیتروئن-زانتیا-SX2000"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: زانتیا SX2000"
+    },
+    {
+      "id": "foton-tvnlnd-yvrv5",
+      "brand": "فوتون",
+      "name": "تونلند یورو5",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی فوتون تونلند یورو5 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/782dff47-fbb2-4cf4-88fd-bd3d7e3a9805/foton-tunland-euro5.pdf"
+    },
+    {
+      "id": "foton-vn-cs2",
+      "brand": "فوتون",
+      "name": "ون CS2",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی فوتون ون CS2 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/22fc0d52-a9e3-4636-a95b-c716e33f91a5/foton-view-cs2.pdf"
+    },
+    {
+      "id": "volkswagen-tygvan",
+      "brand": "فولکس واگن",
+      "name": "تیگوان",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی فولکس واگن تیگوان — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/FF04FECC-30EA-407D-A7C9-BDC1D9A2275F/vw-tiguan.pdf",
+      "specs": {
+        "engineCc": 1984,
+        "powerHp": 180,
+        "torqueNm": 320,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1645,
+        "source": "https://www.khodrobank.com/cars/فولکس-واگن/387/فولگس-واگن-تیگوان"
+      },
+      "specsNote": "مشخصات فنی: مطابق تیگوان"
+    },
+    {
+      "id": "volkswagen-mhsvlat-mamvt",
+      "brand": "فولکس واگن",
+      "name": "محصولات ماموت",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی فولکس واگن محصولات ماموت — سرویس و گارانتی",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/02E32289-2D1D-4646-9F68-52CFE28E2A92/vw-mamot.pdf"
+    },
+    {
+      "id": "volkswagen-pasat",
+      "brand": "فولکس واگن",
+      "name": "پاسات",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی فولکس واگن پاسات — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/3A41F07D-A6DB-41BE-B2AF-EA8B13BCE285/vw-passat.pdf",
+      "specs": {
+        "engineCc": 1798,
+        "powerHp": 180,
+        "torqueNm": 249,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1480,
+        "source": "https://www.khodrobank.com/cars/فولکس-واگن/388/فولکس-واگن-پاسات"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "volkswagen-glf-gti",
+      "brand": "فولکس واگن",
+      "name": "گلف GTi",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی فولکس واگن گلف GTi — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/AFF51658-CABB-413F-AE91-3CC60F17F0B7/vw-golf.pdf",
+      "specs": {
+        "engineCc": 1984,
+        "powerHp": 230,
+        "torqueNm": 350,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 1470,
+        "source": "https://www.khodrobank.com/cars/فولکس-واگن/416/فولکس-واگن-گلف-GTI"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "fenix-tygv-8-prv",
+      "brand": "فونیکس",
+      "name": "تیگو ۸ پرو",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی فونیکس تیگو 8 پرو — موتور 2000 توربو",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/f2f11ba7-322d-4e89-83d4-91f0cbc5af16/fownix-tiggo8-pro-2000.pdf",
+      "specs": {
+        "engineCc": 1998,
+        "powerHp": 254,
+        "torqueNm": 390,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1712,
+        "source": "https://www.khodrobank.com/cars/فونیکس/544/تیگو-8-پرو-مکس"
+      },
+      "specsNote": "مشخصات فنی: مطابق تیگو ۸ پرو مکس"
+    },
+    {
+      "id": "fiat-sy-yna",
+      "brand": "فیات",
+      "name": "سی ینا",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی فیات سی ینا — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/9fe10fe8-dcac-4d6c-9fc7-93242b4ad608/fiat-siena.pdf",
+      "specs": {
+        "engineCc": 1368,
+        "powerHp": 77,
+        "torqueNm": 115,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1100,
+        "source": "https://www.khodrobank.com/cars/فیات/17/فیات-سی-ینا"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "fidelity-praym",
+      "brand": "فیدلیتی",
+      "name": "پرایم",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی فیدلیتی پرایم — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/eeb011c6-84f5-41df-86d8-7ca57f654176/Fidelity-1400.pdf",
+      "specs": {
+        "engineCc": 1498,
+        "powerHp": 155,
+        "torqueNm": 230,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1575,
+        "source": "https://www.khodrobank.com/cars/فیدلیتی/468/فیدلیتی"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: فیدلیتی"
+    },
+    {
+      "id": "landmark-v7",
+      "brand": "لندمارک",
+      "name": "V7",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی لندمارک V7 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/3dffeddd-7537-4b16-a7ae-011ba67d9e34/landmark-v7.pdf",
+      "specs": {
+        "engineCc": 2378,
+        "powerHp": 128,
+        "torqueNm": 200,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "شاسی بلند",
+        "weightKg": 1885,
+        "source": "https://www.khodrobank.com/cars/لندمارک/280/لندمارک"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: لندمارک"
+    },
+    {
+      "id": "lifan-520",
+      "brand": "لیفان",
+      "name": "۵۲۰",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی لیفان 520 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/6D6CFD0A-FFC1-4A99-8F2B-BEF31DCF5575/lifan-520.pdf",
+      "specs": {
+        "engineCc": 1587,
+        "powerHp": 106,
+        "torqueNm": 137,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1130,
+        "source": "https://www.khodrobank.com/cars/لیفان/103/لیفان-520"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "lifan-620-mvtvr-1600",
+      "brand": "لیفان",
+      "name": "۶۲۰ موتور ۱۶۰۰",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی لیفان 620 موتور 1600 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/D94FD769-DFAF-4F70-B616-F2A360785D4A/lifan-620-1600.pdf",
+      "specs": {
+        "engineCc": 1596,
+        "powerHp": 115,
+        "torqueNm": 149,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1150,
+        "source": "https://www.khodrobank.com/cars/لیفان/132/لیفان-620"
+      },
+      "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: ۶۲۰"
+    },
+    {
+      "id": "lifan-620-mvtvr-1800",
+      "brand": "لیفان",
+      "name": "۶۲۰ موتور ۱۸۰۰",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی لیفان 620 موتور 1800 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/BC4C4C06-FA66-4128-9427-52817A5A2CE9/lifan620-1800.pdf",
+      "specs": {
+        "engineCc": 1794,
+        "powerHp": 131,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1230,
+        "source": "https://www.khodrobank.com/cars/لیفان/194/لیفان-620-1800"
+      },
+      "specsNote": "مشخصات فنی: مطابق ۶۲۰ ۱۸۰۰"
+    },
+    {
+      "id": "lifan-820",
+      "brand": "لیفان",
+      "name": "۸۲۰",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی لیفان 820 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/5E758577-9507-4721-9FE3-E7939BA0A418/lifan-820.pdf",
+      "specs": {
+        "engineCc": 2373,
+        "powerHp": 158,
+        "torqueNm": 221,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1545,
+        "source": "https://www.khodrobank.com/cars/لیفان/330/لیفان-820"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "lifan-x50",
+      "brand": "لیفان",
+      "name": "X50",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی لیفان X50 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/36D18A88-BA23-426B-BABA-934FFA94787C/lifan-x50.pdf",
+      "specs": {
+        "engineCc": 1498,
+        "powerHp": 102,
+        "torqueNm": 133,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 1175,
+        "source": "https://www.khodrobank.com/cars/لیفان/323/لیفان-X50"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "lifan-x60",
+      "brand": "لیفان",
+      "name": "X60",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی لیفان X60 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/57656125-9B4D-4213-AB43-1D6816FE73D8/lifan-x60.pdf",
+      "specs": {
+        "engineCc": 1794,
+        "powerHp": 131,
+        "torqueNm": 168,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1330,
+        "source": "https://www.khodrobank.com/cars/لیفان/218/لیفان-X60"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "lifan-x70",
+      "brand": "لیفان",
+      "name": "X70",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی لیفان X70 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/bca194a3-69bf-4e2f-b5db-266ea934ac51/lifan-x70.pdf",
+      "specs": {
+        "engineCc": 2000,
+        "powerHp": 140,
+        "torqueNm": 178,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1415,
+        "source": "https://www.khodrobank.com/cars/لیفان/459/لیفان-X70"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "mrsds-bnz-klas-e-atagh-w213",
+      "brand": "مرسدس بنز",
+      "name": "کلاس E اتاق w213",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی بنز کلاس E اتاق w213 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/dc6cb5b5-7bcc-4bff-966e-a59247249f04/benz-e-class-w213.pdf"
+    },
+    {
+      "id": "mazda-3-jdyd",
+      "brand": "مزدا",
+      "name": "۳ جدید",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی مزدا 3 جدید — راهنما - اپدیت 98",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/e6bc2c41-8056-4f66-8df8-d81da8ec770b/Mazda-3new-98.pdf"
+    },
+    {
+      "id": "mazda-kara-1700",
+      "brand": "مزدا",
+      "name": "کارا ۱۷۰۰",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی مزدا کارا 1700 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/c54f6fb8-a346-44c2-8544-1841841545dd/mazda-cara-1700.pdf"
+    },
+    {
+      "id": "mazda-kara-2000",
+      "brand": "مزدا",
+      "name": "کارا ۲۰۰۰",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی مزدا کارا 2000 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/b3fc0a25-8e4b-4a3b-95aa-d493fcee6e0f/mazda-cara-2000-98.pdf"
+    },
+    {
+      "id": "haval-h2-bhmn-mvtvr",
+      "brand": "هاوال",
+      "name": "H2 بهمن موتور",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی هاوال H2 بهمن موتور — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/dad70f3d-428c-4e7a-bd9f-6750c3070e3c/haval-h2.pdf",
+      "specs": {
+        "engineCc": 1497,
+        "powerHp": 140,
+        "torqueNm": 202,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1525,
+        "source": "https://www.khodrobank.com/cars/هاوال/403/هاوال-H2"
+      },
+      "specsNote": "مشخصات فنی: مطابق H2"
+    },
+    {
+      "id": "haval-h9-bhmn-mvtvr",
+      "brand": "هاوال",
+      "name": "H9 بهمن موتور",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی هاوال H9 بهمن موتور — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/a97ac7bb-aeeb-437a-b4b4-dc0bd6f0b7b6/haval-h9.pdf",
+      "specs": {
+        "engineCc": 2000,
+        "powerHp": 240,
+        "torqueNm": 350,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "شاسی بلند",
+        "weightKg": 2230,
+        "source": "https://www.khodrobank.com/cars/هاوال/430/هاوال-H9"
+      },
+      "specsNote": "مشخصات فنی: مطابق H9"
+    },
+    {
+      "id": "changan-cs35",
+      "brand": "چانگان",
+      "name": "CS35",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی چانگان CS35 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/2AF7D7B5-9830-425B-B278-D986D6486528/changan-cs35.pdf",
+      "specs": {
+        "engineCc": 1598,
+        "powerHp": 123,
+        "torqueNm": 160,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1290,
+        "source": "https://www.khodrobank.com/cars/چانگان/301/چانگان-CS35"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "changan-aydv",
+      "brand": "چانگان",
+      "name": "ایدو",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی چانگان ایدو — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/13A1EACB-FE4D-40E5-9A29-ED49FC1F2D14/changan-eado.pdf",
+      "specs": {
+        "engineCc": 1598,
+        "powerHp": 112,
+        "torqueNm": 160,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1325,
+        "source": "https://www.khodrobank.com/cars/چانگان/322/چانگان-ایدو"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "capra-sry-avl",
+      "brand": "کاپرا",
+      "name": "سری اول",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی کاپرا سری اول — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/d70bad78-077b-458b-b045-36037787fe49/capra-1.pdf"
+    },
+    {
+      "id": "capra-sry-dvm",
+      "brand": "کاپرا",
+      "name": "سری دوم",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی کاپرا سری دوم — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/1c6869dc-73d8-49c8-9ce8-b392ef283c95/capra-2.pdf"
+    },
+    {
+      "id": "greatwall-haval-h6-azym-khvdrv",
+      "brand": "گریت وال",
+      "name": "هاوال H6 عظیم خودرو",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی گریت وال هاوال H6 عظیم خودرو — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/f7ab24a9-2992-4276-823f-d588dacca5df/great-wall-h6.pdf",
+      "specs": {
+        "engineCc": 2378,
+        "powerHp": 162,
+        "torqueNm": 210,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1675,
+        "source": "https://www.khodrobank.com/cars/گریت-وال/310/گریت-وال-هاوال-H6"
+      },
+      "specsNote": "مشخصات فنی: مطابق هاوال H6"
+    },
+    {
+      "id": "greatwall-haval-m4-azym-khvdrv",
+      "brand": "گریت وال",
+      "name": "هاوال M4 عظیم خودرو",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی گریت وال هاوال M4 عظیم خودرو — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/edc859b5-e574-4ac1-a63d-e1a537b55d9b/great-wall-m4.pdf"
+    },
+    {
+      "id": "greatwall-vyngl-3-vyngl-5",
+      "brand": "گریت وال",
+      "name": "وینگل ۳ / وینگل ۵",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی گریت وال وینگل 3 / وینگل 5 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/9ed9445e-4b4d-4348-88cd-df30cc0fad6a/wingle3-wingle5.pdf"
     }
   ],
   "parts": [
@@ -163,37 +3674,32 @@
       "name": "روغن موتور",
       "km": 8000,
       "months": 6,
-      "hint": "سینتتیک تا ۱۲٬۰۰۰",
-      "safety": false
+      "hint": "سینتتیک تا ۱۲٬۰۰۰"
     },
     {
       "id": "oilfilter",
       "name": "فیلتر روغن",
       "km": 8000,
-      "months": 6,
-      "safety": false
+      "months": 6
     },
     {
       "id": "airfilter",
       "name": "فیلتر هوا",
       "km": 15000,
-      "months": 12,
-      "safety": false
+      "months": 12
     },
     {
       "id": "cabin",
       "name": "فیلتر کابین",
       "km": 15000,
-      "months": 12,
-      "safety": false
+      "months": 12
     },
     {
       "id": "plug",
       "name": "شمع",
       "km": 30000,
       "months": 36,
-      "hint": "ایریدیوم تا ۱۰۰٬۰۰۰",
-      "safety": false
+      "hint": "ایریدیوم تا ۱۰۰٬۰۰۰"
     },
     {
       "id": "timing",
@@ -207,8 +3713,15 @@
       "id": "serp",
       "name": "تسمه دینام",
       "km": 50000,
-      "months": 48,
-      "safety": false
+      "months": 48
+    },
+    {
+      "id": "brakefluid",
+      "name": "روغن ترمز",
+      "km": 40000,
+      "months": 24,
+      "safety": true,
+      "hint": "DOT4"
     },
     {
       "id": "brakeF",
@@ -228,15 +3741,13 @@
       "id": "gearbox",
       "name": "روغن گیربکس",
       "km": 60000,
-      "months": 48,
-      "safety": false
+      "months": 48
     },
     {
       "id": "coolant",
       "name": "مایع خنک‌کننده",
       "km": 60000,
-      "months": 48,
-      "safety": false
+      "months": 48
     },
     {
       "id": "tire",
@@ -249,9 +3760,7 @@
       "id": "battery",
       "name": "باتری",
       "km": 0,
-      "months": 36,
-      "safety": false
+      "months": 36
     }
-  ],
-  "version": 2
+  ]
 }
