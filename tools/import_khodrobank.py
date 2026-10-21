@@ -450,7 +450,7 @@ def to_power_hp_unit(value, unit=""):
     return hp if 20 <= hp <= 2000 else None
 
 
-def extract_specs(page):
+def extract_specs(page, name=""):
     topspecs = parse_label_value_blocks(page, '<div class="car-single_topspecs_item">')
     title_specs = parse_label_value_blocks(
         page, '<div class="car-single_title_spec', value_first=True, chunk_size=700
@@ -468,6 +468,31 @@ def extract_specs(page):
     if weight is None and ld_weight:
         weight = to_weight_kg(ld_weight)
 
+    fuel = normalize_fuel(
+        topspecs.get("نوع سوخت")
+        or table.get("نوع سوخت")
+        or topspecs.get("سوخت")
+        or table.get("سوخت")
+        or ld_fuel
+    )
+    # The site's JSON-LD says "بنزین سوز" even for EVs/hybrids, while its own
+    # spec tiles say "تمام برقی"/"الکتریکی" and the model name says هیبرید.
+    # Trust those explicit labels over the stale JSON-LD fuelType.
+    fuel_hints = " ".join(
+        filter(
+            None,
+            [
+                topspecs.get("تنفس موتور", ""),
+                topspecs.get("تعداد سیلندر", ""),
+                name or "",
+            ],
+        )
+    )
+    if "برقی" in fuel_hints or "الکتریکی" in fuel_hints:
+        fuel = "برقی"
+    elif any(k in fuel_hints for k in ("هیبرید", "هایبرید", "پلاگین")) or "phev" in fuel_hints.lower():
+        fuel = "هیبرید"
+
     specs = {
         "engine_cc": to_engine_cc(title_specs.get("حجم موتور") or table.get("حجم موتور"))
         or (to_engine_cc(ld_cc) if ld_cc else None),
@@ -477,13 +502,7 @@ def extract_specs(page):
         "transmission": normalize_transmission(
             topspecs.get("نوع جعبه دنده") or table.get("جعبه دنده") or ld_transmission
         ),
-        "fuel": normalize_fuel(
-            topspecs.get("نوع سوخت")
-            or table.get("نوع سوخت")
-            or topspecs.get("سوخت")
-            or table.get("سوخت")
-            or ld_fuel
-        ),
+        "fuel": fuel,
         "body": normalize_body(topspecs.get("کلاس بدنه")),
         "weight_kg": weight,
     }
@@ -504,7 +523,7 @@ def parse_page(url, timeout, user_agent):
     page = raw.decode("utf-8", "replace")
     if not parsed:
         raise ValueError("unexpected URL shape: %s" % url)
-    specs, stats = extract_specs(page)
+    specs, stats = extract_specs(page, name)
     if not specs and not (stats["top"] or stats["title"] or stats["table"] or stats["jsonld"]):
         raise RuntimeError("page has no structured spec blocks (soft error or template change)")
     record = {
@@ -646,7 +665,12 @@ def build_report(total_urls, attempted_urls, records, failures, elapsed, request
     lines.append("")
     lines.append("| id | برند | مدل | cc | hp | Nm | گیربکس | سوخت | بدنه | وزن |")
     lines.append("| --- | --- | --- | ---: | ---: | ---: | --- | --- | --- | ---: |")
-    for rec in successful[:10]:
+    if successful:
+        step = max(1, len(successful) // 10)
+        samples = successful[::step][:10]
+    else:
+        samples = []
+    for rec in samples:
         s = rec["specs"]
         lines.append(
             "| %s | %s | %s | %s | %s | %s | %s | %s | %s | %s |"
@@ -682,7 +706,7 @@ def build_report(total_urls, attempted_urls, records, failures, elapsed, request
     lines.append("- **بازه تعویض تسمه تایم در سایت نیست.** فیلد `chain` همیشه `null` است و هیچ حدسی زده نشده.")
     lines.append("- PDF دفترچه راهنما در صفحات لینک نشده است؛ بنابراین برنامه سرویس دوره‌ای از این منبع درنمی‌آید.")
     lines.append("- فقط فیلدهای ساختاریافته (کاشی‌های مشخصات و جدول فنی) خوانده می‌شوند؛ متن مقاله، مزایا/معایب و نظرات کاربران خوانده و ذخیره نمی‌شود.")
-    lines.append("- «نوع سوخت» در اکثر صفحات برچسب ساختاریافته ندارد؛ پوشش پایین آن واقعی است، نه خطای پارسر.")
+    lines.append("- «نوع سوخت» از JSON-LD خوانده می‌شود؛ صفحه‌های قدیمی‌تر که JSON-LD نوع `Car` ندارند `fuel = null` می‌گیرند. برای خودروهای برقی/هیبرید، برچسب صریح «تمام برقی/الکتریکی» یا نام مدل بر `fuelType` قدیمی سایت اولویت دارد.")
     lines.append("- برخی مدل‌ها فقط نسخه/تیپ خاص هستند (مثلاً «اتوماتیک») و سایت برای همه تیپ‌ها صفحه جدا ندارد.")
     lines.append("- داده‌ها اسنپ‌شات یک‌باره‌اند؛ مدل‌های جدید تا اجرای بعدی اضافه نمی‌شوند.")
     lines.append("")

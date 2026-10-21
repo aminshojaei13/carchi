@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-10-21T07:31:15Z",
+ "generated_at": "2026-10-21T08:25:12Z",
  "source": "khodrobank.com",
  "license_note": "facts only; no text/images/reviews",
  "models": [
@@ -9,7 +9,7 @@
    "name": "Empow",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/GAC/616/GAC-Empow",
-   "retrieved_at": "2026-10-21T07:29:21Z",
+   "retrieved_at": "2026-10-21T08:01:13Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 167,
@@ -26,7 +26,7 @@
    "name": "گونو G5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/GAC/256/گونو-G5",
-   "retrieved_at": "2026-10-21T07:18:02Z",
+   "retrieved_at": "2026-10-21T08:11:52Z",
    "specs": {
     "engine_cc": 2378,
     "power_hp": 136,
@@ -43,7 +43,7 @@
    "name": "گک ترامپچی GA3S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/GAC/443/گک-ترامپچی-GA3S",
-   "retrieved_at": "2026-10-21T07:23:29Z",
+   "retrieved_at": "2026-10-21T07:53:59Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 120,
@@ -60,7 +60,7 @@
    "name": "جی ای سی امکو GAC Emkoo",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/GAC/621/جی-ای-سی-امکو-GAC-Emkoo",
-   "retrieved_at": "2026-10-21T07:29:13Z",
+   "retrieved_at": "2026-10-21T08:01:58Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 177,
@@ -77,7 +77,7 @@
    "name": "GS3",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/GAC/613/GAC-GS3",
-   "retrieved_at": "2026-10-21T07:28:58Z",
+   "retrieved_at": "2026-10-21T08:01:10Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 175,
@@ -94,7 +94,7 @@
    "name": "S350",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/JMC/449/JMC-S350",
-   "retrieved_at": "2026-10-21T07:23:37Z",
+   "retrieved_at": "2026-10-21T07:54:05Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 205,
@@ -111,7 +111,7 @@
    "name": "چریA15 تیپ1",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چری/10/چریA15-تیپ1-",
-   "retrieved_at": "2026-10-21T07:09:46Z",
+   "retrieved_at": "2026-10-21T07:34:16Z",
    "specs": {
     "engine_cc": 1596,
     "power_hp": 87,
@@ -128,7 +128,7 @@
    "name": "New C5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سیتروئن/100/سیتروئن-New-C5",
-   "retrieved_at": "2026-10-21T07:12:21Z",
+   "retrieved_at": "2026-10-21T07:37:55Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 143,
@@ -145,7 +145,7 @@
    "name": "ورنا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/101/هیوندای-ورنا",
-   "retrieved_at": "2026-10-21T07:12:20Z",
+   "retrieved_at": "2026-10-21T07:38:04Z",
    "specs": {
     "engine_cc": 1600,
     "power_hp": 105,
@@ -162,7 +162,7 @@
    "name": "آوانته اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/102/هیوندای-آوانته-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:12:21Z",
+   "retrieved_at": "2026-10-21T07:38:04Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 140,
@@ -179,7 +179,7 @@
    "name": "520",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لیفان/103/لیفان-520",
-   "retrieved_at": "2026-10-21T07:12:35Z",
+   "retrieved_at": "2026-10-21T07:38:06Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 106,
@@ -196,7 +196,7 @@
    "name": "قشقایی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/104/نیسان-قشقایی",
-   "retrieved_at": "2026-10-21T07:12:28Z",
+   "retrieved_at": "2026-10-21T07:38:08Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 140,
@@ -213,7 +213,7 @@
    "name": "ویتارا اتوماتیک 2400",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سوزوکی/105/سوزوکی-ویتارا-اتوماتیک-2400",
-   "retrieved_at": "2026-10-21T07:12:25Z",
+   "retrieved_at": "2026-10-21T07:38:08Z",
    "specs": {
     "engine_cc": 2400,
     "power_hp": 169,
@@ -230,7 +230,7 @@
    "name": "ویتارا معمولی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سوزوکی/106/سوزوکی-ویتارا-معمولی",
-   "retrieved_at": "2026-10-21T07:13:12Z",
+   "retrieved_at": "2026-10-21T07:38:08Z",
    "specs": {
     "engine_cc": 2400,
     "power_hp": 169,
@@ -247,7 +247,7 @@
    "name": "207 آی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/107/پژو-207-آی",
-   "retrieved_at": "2026-10-21T07:12:33Z",
+   "retrieved_at": "2026-10-21T07:38:16Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 105,
@@ -264,7 +264,7 @@
    "name": "3",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مزدا/108/مزدا-3",
-   "retrieved_at": "2026-10-21T07:12:35Z",
+   "retrieved_at": "2026-10-21T07:38:25Z",
    "specs": {
     "engine_cc": 1999,
     "power_hp": 145,
@@ -280,7 +280,7 @@
    "name": "باکستر",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پورشه/109/پورشه-باکستر",
-   "retrieved_at": "2026-10-21T07:12:38Z",
+   "retrieved_at": "2026-10-21T07:38:19Z",
    "specs": {
     "engine_cc": 2893,
     "power_hp": 256,
@@ -297,7 +297,7 @@
    "name": "چری MVM110",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/11/چری-MVM110",
-   "retrieved_at": "2026-10-21T07:09:50Z",
+   "retrieved_at": "2026-10-21T07:34:23Z",
    "specs": {
     "engine_cc": 800,
     "power_hp": 52,
@@ -314,7 +314,7 @@
    "name": "911 کاررا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پورشه/110/پورشه-911-کاررا",
-   "retrieved_at": "2026-10-21T07:12:40Z",
+   "retrieved_at": "2026-10-21T07:38:21Z",
    "specs": {
     "engine_cc": 3614,
     "power_hp": 345,
@@ -331,7 +331,7 @@
    "name": "کیمن S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پورشه/111/پورشه-کیمن-S",
-   "retrieved_at": "2026-10-21T07:12:41Z",
+   "retrieved_at": "2026-10-21T07:38:26Z",
    "specs": {
     "engine_cc": 3436,
     "power_hp": 325,
@@ -348,7 +348,7 @@
    "name": "کمری GL فیس قدیم",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/112/تویوتا-کمری-GL-فیس-قدیم",
-   "retrieved_at": "2026-10-21T07:12:43Z",
+   "retrieved_at": "2026-10-21T07:38:30Z",
    "specs": {
     "engine_cc": 2362,
     "power_hp": 157,
@@ -365,7 +365,7 @@
    "name": "ب ام و 325i کوپه",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/113/ب-ام-و-325i-کوپه",
-   "retrieved_at": "2026-10-21T07:12:48Z",
+   "retrieved_at": "2026-10-21T07:38:31Z",
    "specs": {
     "engine_cc": 3000,
     "power_hp": 218,
@@ -382,7 +382,7 @@
    "name": "سنتنیال",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/114/هیوندای-سنتنیال",
-   "retrieved_at": "2026-10-21T07:12:46Z",
+   "retrieved_at": "2026-10-21T07:38:32Z",
    "specs": {
     "engine_cc": 4600,
     "power_hp": 366,
@@ -397,7 +397,7 @@
    "name": "آزرا فیس لیفت",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/115/هیوندای-آزرا-فیس-لیفت",
-   "retrieved_at": "2026-10-21T07:12:48Z",
+   "retrieved_at": "2026-10-21T07:38:30Z",
    "specs": {
     "engine_cc": 3342,
     "power_hp": 260,
@@ -414,7 +414,7 @@
    "name": "وانت کاپرا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كاپرا/116/وانت-کاپرا",
-   "retrieved_at": "2026-10-21T07:12:50Z",
+   "retrieved_at": "2026-10-21T07:38:44Z",
    "specs": {
     "engine_cc": 2378,
     "power_hp": 130,
@@ -431,7 +431,7 @@
    "name": "سوناتا YF",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/117/هیوندای-سوناتا-YF",
-   "retrieved_at": "2026-10-21T07:12:52Z",
+   "retrieved_at": "2026-10-21T07:38:44Z",
    "specs": {
     "engine_cc": 2359,
     "power_hp": 197,
@@ -448,7 +448,7 @@
    "name": "530",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/118/ام-وی-ام-530",
-   "retrieved_at": "2026-10-21T07:12:54Z",
+   "retrieved_at": "2026-10-21T07:38:50Z",
    "specs": {
     "engine_cc": 1971,
     "power_hp": 139,
@@ -465,7 +465,7 @@
    "name": "X33",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/119/ام-وی-ام-X33",
-   "retrieved_at": "2026-10-21T07:12:57Z",
+   "retrieved_at": "2026-10-21T07:38:47Z",
    "specs": {
     "engine_cc": 1971,
     "power_hp": 139,
@@ -482,7 +482,7 @@
    "name": "چیرمن 500S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/12/سانگ-یانگ-چیرمن-500S",
-   "retrieved_at": "2026-10-21T07:09:50Z",
+   "retrieved_at": "2026-10-21T07:34:26Z",
    "specs": {
     "engine_cc": 2799,
     "power_hp": 197,
@@ -499,7 +499,7 @@
    "name": "تینا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/120/نیسان-تینا",
-   "retrieved_at": "2026-10-21T07:12:59Z",
+   "retrieved_at": "2026-10-21T07:39:09Z",
    "specs": {
     "engine_cc": 2496,
     "power_hp": 182,
@@ -516,7 +516,7 @@
    "name": "توسان ix35",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/121/هیوندای-توسان-ix35",
-   "retrieved_at": "2026-10-21T07:13:01Z",
+   "retrieved_at": "2026-10-21T07:39:01Z",
    "specs": {
     "engine_cc": 2359,
     "power_hp": 177,
@@ -533,7 +533,7 @@
    "name": "تیبا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/122/تیبا",
-   "retrieved_at": "2026-10-21T07:13:04Z",
+   "retrieved_at": "2026-10-21T07:39:07Z",
    "specs": {
     "engine_cc": 1503,
     "power_hp": 87,
@@ -550,7 +550,7 @@
    "name": "i20 1600",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/123/هیوندای-i20-1600",
-   "retrieved_at": "2026-10-21T07:13:03Z",
+   "retrieved_at": "2026-10-21T07:39:08Z",
    "specs": {
     "engine_cc": 1591,
     "power_hp": 122,
@@ -567,7 +567,7 @@
    "name": "کیا اسپورتیج SL",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/124/کیا-اسپورتیج-SL",
-   "retrieved_at": "2026-10-21T07:13:07Z",
+   "retrieved_at": "2026-10-21T07:39:14Z",
    "specs": {
     "engine_cc": 2360,
     "power_hp": 177,
@@ -584,7 +584,7 @@
    "name": "لوبو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هافی/125/هافی-لوبو",
-   "retrieved_at": "2026-10-21T07:13:07Z",
+   "retrieved_at": "2026-10-21T07:39:20Z",
    "specs": {
     "engine_cc": 1075,
     "power_hp": 65,
@@ -601,7 +601,7 @@
    "name": "2",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مزدا/126/مزدا-2",
-   "retrieved_at": "2026-10-21T07:13:11Z",
+   "retrieved_at": "2026-10-21T07:39:21Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 102,
@@ -618,7 +618,7 @@
    "name": "ب ام و 523i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/127/ب-ام-و-523i",
-   "retrieved_at": "2026-10-21T07:13:14Z",
+   "retrieved_at": "2026-10-21T07:39:20Z",
    "specs": {
     "engine_cc": 2996,
     "power_hp": 204,
@@ -635,7 +635,7 @@
    "name": "ب ام و X6 35i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/128/ب-ام-و-X6-35i",
-   "retrieved_at": "2026-10-21T07:13:13Z",
+   "retrieved_at": "2026-10-21T07:39:26Z",
    "specs": {
     "engine_cc": 2979,
     "power_hp": 306,
@@ -652,7 +652,7 @@
    "name": "FJ کروزر",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/129/تویوتا-FJ-کروزر",
-   "retrieved_at": "2026-10-21T07:13:17Z",
+   "retrieved_at": "2026-10-21T07:39:32Z",
    "specs": {
     "engine_cc": 3956,
     "power_hp": 260,
@@ -669,7 +669,7 @@
    "name": "کوراندو 2 3",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/13/سانگ-یانگ-کوراندو-2-3",
-   "retrieved_at": "2026-10-21T07:09:54Z",
+   "retrieved_at": "2026-10-21T07:35:43Z",
    "specs": {
     "engine_cc": 2300,
     "power_hp": 150,
@@ -684,7 +684,7 @@
    "name": "ب ام و X3 xDrive 35i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/130/ب-ام-و-X3-xDrive-35i",
-   "retrieved_at": "2026-10-21T07:13:19Z",
+   "retrieved_at": "2026-10-21T07:39:32Z",
    "specs": {
     "engine_cc": 3000,
     "power_hp": 306,
@@ -701,7 +701,7 @@
    "name": "کیا کادنزا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/131/کیا-کادنزا",
-   "retrieved_at": "2026-10-21T07:13:25Z",
+   "retrieved_at": "2026-10-21T07:39:32Z",
    "specs": {
     "engine_cc": 3500,
     "power_hp": 286,
@@ -718,7 +718,7 @@
    "name": "620",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لیفان/132/لیفان-620",
-   "retrieved_at": "2026-10-21T07:13:20Z",
+   "retrieved_at": "2026-10-21T07:39:40Z",
    "specs": {
     "engine_cc": 1596,
     "power_hp": 115,
@@ -735,7 +735,7 @@
    "name": "لتیتیود",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/133/رنو-لتیتیود",
-   "retrieved_at": "2026-10-21T07:13:22Z",
+   "retrieved_at": "2026-10-21T08:06:40Z",
    "specs": {
     "engine_cc": 3498,
     "power_hp": 241,
@@ -752,7 +752,7 @@
    "name": "کولیوس فیس قدیم",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/134/رنو-کولیوس-فیس-قدیم",
-   "retrieved_at": "2026-10-21T07:13:23Z",
+   "retrieved_at": "2026-10-21T08:06:36Z",
    "specs": {
     "engine_cc": 2488,
     "power_hp": 170,
@@ -769,7 +769,7 @@
    "name": "CL500",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/135/مرسدس-بنز-CL500",
-   "retrieved_at": "2026-10-21T07:13:26Z",
+   "retrieved_at": "2026-10-21T08:06:38Z",
    "specs": {
     "engine_cc": 4663,
     "power_hp": 429,
@@ -786,7 +786,7 @@
    "name": "آزرا گرنجور",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/136/هیوندای-آزرا-گرنجور",
-   "retrieved_at": "2026-10-21T07:13:28Z",
+   "retrieved_at": "2026-10-21T08:06:38Z",
    "specs": {
     "engine_cc": 3000,
     "power_hp": 250,
@@ -803,7 +803,7 @@
    "name": "کولیوس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/137/رنو-کولیوس",
-   "retrieved_at": "2026-10-21T07:13:29Z",
+   "retrieved_at": "2026-10-21T08:06:42Z",
    "specs": {
     "engine_cc": 2500,
     "power_hp": 170,
@@ -820,7 +820,7 @@
    "name": "6",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-جی/138/ام-جی-6",
-   "retrieved_at": "2026-10-21T07:13:40Z",
+   "retrieved_at": "2026-10-21T08:06:46Z",
    "specs": {
     "engine_cc": 1796,
     "power_hp": 160,
@@ -837,7 +837,7 @@
    "name": "سانگ‌یانگ رکستون",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/139/سانگ‌یانگ-رکستون",
-   "retrieved_at": "2026-10-21T07:13:30Z",
+   "retrieved_at": "2026-10-21T08:06:45Z",
    "specs": {
     "engine_cc": 3199,
     "power_hp": 220,
@@ -854,7 +854,7 @@
    "name": "کیا کارنز",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/14/کیا-کارنز",
-   "retrieved_at": "2026-10-21T07:09:52Z",
+   "retrieved_at": "2026-10-21T07:34:26Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 145,
@@ -871,7 +871,7 @@
    "name": "سانگ‌یانگ کایرون",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/140/سانگ‌یانگ-کایرون",
-   "retrieved_at": "2026-10-21T07:13:33Z",
+   "retrieved_at": "2026-10-21T08:06:57Z",
    "specs": {
     "engine_cc": 3199,
     "power_hp": 220,
@@ -888,7 +888,7 @@
    "name": "کیا اپتیما JF",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/141/کیا-اپتیما-JF",
-   "retrieved_at": "2026-10-21T07:13:33Z",
+   "retrieved_at": "2026-10-21T08:06:46Z",
    "specs": {
     "engine_cc": 2359,
     "power_hp": 177,
@@ -905,7 +905,7 @@
    "name": "ب‌ام‌و Z4 sDrive35i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/142/ب‌ام‌و-Z4-sDrive35i",
-   "retrieved_at": "2026-10-21T07:13:33Z",
+   "retrieved_at": "2026-10-21T08:07:17Z",
    "specs": {
     "engine_cc": 2979,
     "power_hp": 340,
@@ -922,7 +922,7 @@
    "name": "CLS350",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/143/مرسدس-بنز-CLS350",
-   "retrieved_at": "2026-10-21T07:13:37Z",
+   "retrieved_at": "2026-10-21T08:07:17Z",
    "specs": {
     "engine_cc": 3498,
     "power_hp": 301,
@@ -939,7 +939,7 @@
    "name": "پرادو VX چهار در",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/144/تویوتا-پرادو-VX-چهار-در",
-   "retrieved_at": "2026-10-21T07:13:37Z",
+   "retrieved_at": "2026-10-21T08:07:09Z",
    "specs": {
     "engine_cc": 3956,
     "power_hp": 271,
@@ -956,7 +956,7 @@
    "name": "کیزاشی فول",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سوزوکی/145/سوزوکی-کیزاشی-فول",
-   "retrieved_at": "2026-10-21T07:13:37Z",
+   "retrieved_at": "2026-10-21T08:08:04Z",
    "specs": {
     "engine_cc": 2400,
     "power_hp": 185,
@@ -973,7 +973,7 @@
    "name": "سانگ‌یانگ اکتیون",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/146/سانگ‌یانگ-اکتیون",
-   "retrieved_at": "2026-10-21T07:13:52Z",
+   "retrieved_at": "2026-10-21T08:07:26Z",
    "specs": {
     "engine_cc": 2295,
     "power_hp": 150,
@@ -990,7 +990,7 @@
    "name": "سمند LX EF7 بنزینی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/147/سمند-LX-EF7-بنزینی",
-   "retrieved_at": "2026-10-21T07:13:49Z",
+   "retrieved_at": "2026-10-21T08:07:31Z",
    "specs": {
     "engine_cc": 1700,
     "power_hp": 103,
@@ -1007,7 +1007,7 @@
    "name": "سمند LX EF7 گازسوز",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/148/سمند-LX-EF7-گازسوز",
-   "retrieved_at": "2026-10-21T07:14:09Z",
+   "retrieved_at": "2026-10-21T08:08:55Z",
    "specs": {
     "engine_cc": 1700,
     "power_hp": 103,
@@ -1024,7 +1024,7 @@
    "name": "مرسدس‌بنز SLK350",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/149/مرسدس‌بنز-SLK350",
-   "retrieved_at": "2026-10-21T07:13:43Z",
+   "retrieved_at": "2026-10-21T08:07:31Z",
    "specs": {
     "engine_cc": 3498,
     "power_hp": 306,
@@ -1041,7 +1041,7 @@
    "name": "شوالیه 550",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-جی/15/ام-جی-شوالیه-550",
-   "retrieved_at": "2026-10-21T07:09:54Z",
+   "retrieved_at": "2026-10-21T07:34:27Z",
    "specs": {
     "engine_cc": 1800,
     "power_hp": 160,
@@ -1058,7 +1058,7 @@
    "name": "سمند SE",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/150/سمند-SE",
-   "retrieved_at": "2026-10-21T07:13:51Z",
+   "retrieved_at": "2026-10-21T08:07:41Z",
    "specs": {
     "engine_cc": 1761,
     "power_hp": 100,
@@ -1075,7 +1075,7 @@
    "name": "207i اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/151/پژو-207i-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:13:54Z",
+   "retrieved_at": "2026-10-21T08:08:18Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 105,
@@ -1092,7 +1092,7 @@
    "name": "3 هاچ‌بک تیپ 3",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مزدا/152/مزدا-3-هاچ‌بک-تیپ-3",
-   "retrieved_at": "2026-10-21T07:13:56Z",
+   "retrieved_at": "2026-10-21T08:08:05Z",
    "specs": {
     "engine_cc": 1999,
     "power_hp": 145,
@@ -1109,7 +1109,7 @@
    "name": "206 تیپ 5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/153/پژو-206-تیپ-5",
-   "retrieved_at": "2026-10-21T07:13:57Z",
+   "retrieved_at": "2026-10-21T08:08:10Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 110,
@@ -1126,7 +1126,7 @@
    "name": "206SD V20",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/154/پژو-206SD-V20",
-   "retrieved_at": "2026-10-21T07:13:57Z",
+   "retrieved_at": "2026-10-21T08:08:09Z",
    "specs": {
     "engine_cc": 1360,
     "power_hp": 75,
@@ -1143,7 +1143,7 @@
    "name": "GLX دوگانه سوز",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/155/پژو-GLX-دوگانه-سوز",
-   "retrieved_at": "2026-10-21T07:14:00Z",
+   "retrieved_at": "2026-10-21T08:08:13Z",
    "specs": {
     "engine_cc": 1761,
     "power_hp": 97,
@@ -1160,7 +1160,7 @@
    "name": "پارس LX",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/156/پژو-پارس-LX",
-   "retrieved_at": "2026-10-21T07:14:21Z",
+   "retrieved_at": "2026-10-21T08:08:17Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 108,
@@ -1177,7 +1177,7 @@
    "name": "پارس دوگانه سوز",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/157/پژو-پارس-دوگانه-سوز",
-   "retrieved_at": "2026-10-21T07:14:07Z",
+   "retrieved_at": "2026-10-21T08:08:28Z",
    "specs": {
     "engine_cc": 1761,
     "power_hp": 97,
@@ -1194,7 +1194,7 @@
    "name": "یاریس هاچ‌بک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/158/تویوتا-یاریس-هاچ‌بک",
-   "retrieved_at": "2026-10-21T07:14:09Z",
+   "retrieved_at": "2026-10-21T08:08:24Z",
    "specs": {
     "engine_cc": 1298,
     "power_hp": 84,
@@ -1211,7 +1211,7 @@
    "name": "فورچونر",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/159/تویوتا-فورچونر",
-   "retrieved_at": "2026-10-21T07:14:21Z",
+   "retrieved_at": "2026-10-21T08:08:22Z",
    "specs": {
     "engine_cc": 3956,
     "power_hp": 235,
@@ -1228,7 +1228,7 @@
    "name": "پانامرا 4S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پورشه/16/پورشه-پانامرا-4S",
-   "retrieved_at": "2026-10-21T07:09:55Z",
+   "retrieved_at": "2026-10-21T07:35:44Z",
    "specs": {
     "engine_cc": 4806,
     "power_hp": 400,
@@ -1245,7 +1245,7 @@
    "name": "پرادو GX دو در",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/160/تویوتا-پرادو-GX-دو-در",
-   "retrieved_at": "2026-10-21T07:14:13Z",
+   "retrieved_at": "2026-10-21T08:08:45Z",
    "specs": {
     "engine_cc": 2694,
     "power_hp": 161,
@@ -1262,7 +1262,7 @@
    "name": "هایلوکس 2 کابین",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/161/تویوتا-هایلوکس-2-کابین",
-   "retrieved_at": "2026-10-21T07:14:16Z",
+   "retrieved_at": "2026-10-21T08:08:33Z",
    "specs": {
     "engine_cc": 2694,
     "power_hp": 158,
@@ -1279,7 +1279,7 @@
    "name": "تیپ 2 بنزینی Viana",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چری/162/چری-تیپ-2-بنزینی--Viana",
-   "retrieved_at": "2026-10-21T07:14:22Z",
+   "retrieved_at": "2026-10-21T08:09:10Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 87,
@@ -1296,7 +1296,7 @@
    "name": "اسکالا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/163/رنو-اسکالا",
-   "retrieved_at": "2026-10-21T07:14:20Z",
+   "retrieved_at": "2026-10-21T08:08:46Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 143,
@@ -1313,7 +1313,7 @@
    "name": "فلوئنس E2",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/164/رنو-فلوئنس-E2",
-   "retrieved_at": "2026-10-21T07:14:28Z",
+   "retrieved_at": "2026-10-21T08:08:58Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 143,
@@ -1330,7 +1330,7 @@
    "name": "فلوئنس E4",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/165/رنو-فلوئنس-E4",
-   "retrieved_at": "2026-10-21T07:14:43Z",
+   "retrieved_at": "2026-10-21T08:08:54Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 143,
@@ -1347,7 +1347,7 @@
    "name": "CLS500",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/166/مرسدس-بنز-CLS500",
-   "retrieved_at": "2026-10-21T07:15:04Z",
+   "retrieved_at": "2026-10-21T08:08:59Z",
    "specs": {
     "engine_cc": 4662,
     "power_hp": 408,
@@ -1364,7 +1364,7 @@
    "name": "آریون اسپرت",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/167/تویوتا-آریون-اسپرت",
-   "retrieved_at": "2026-10-21T07:14:30Z",
+   "retrieved_at": "2026-10-21T08:08:58Z",
    "specs": {
     "engine_cc": 3456,
     "power_hp": 268,
@@ -1380,7 +1380,7 @@
    "name": "جنسیس کوپه",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/168/هیوندای-جنسیس-کوپه",
-   "retrieved_at": "2026-10-21T07:14:39Z",
+   "retrieved_at": "2026-10-21T08:09:09Z",
    "specs": {
     "engine_cc": 3778,
     "power_hp": 306,
@@ -1396,7 +1396,7 @@
    "name": "ولیکس خودکار",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/گریت-وال/169/گریت-وال-ولیکس-خودکار",
-   "retrieved_at": "2026-10-21T07:14:53Z",
+   "retrieved_at": "2026-10-21T08:09:03Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 104,
@@ -1413,7 +1413,7 @@
    "name": "سی ینا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فیات/17/فیات-سی-ینا",
-   "retrieved_at": "2026-10-21T07:09:55Z",
+   "retrieved_at": "2026-10-21T07:34:30Z",
    "specs": {
     "engine_cc": 1368,
     "power_hp": 77,
@@ -1430,7 +1430,7 @@
    "name": "کاین S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پورشه/170/پورشه-کاین-S",
-   "retrieved_at": "2026-10-21T07:14:42Z",
+   "retrieved_at": "2026-10-21T08:09:04Z",
    "specs": {
     "engine_cc": 4806,
     "power_hp": 400,
@@ -1447,7 +1447,7 @@
    "name": "کیا پیکانتو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/171/کیا-پیکانتو",
-   "retrieved_at": "2026-10-21T07:14:53Z",
+   "retrieved_at": "2026-10-21T08:09:07Z",
    "specs": {
     "engine_cc": 1248,
     "power_hp": 85,
@@ -1464,7 +1464,7 @@
    "name": "ولیکسC30 Elite",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/گریت-وال/172/گریت-وال-ولیکسC30-Elite",
-   "retrieved_at": "2026-10-21T07:14:49Z",
+   "retrieved_at": "2026-10-21T08:09:07Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 104,
@@ -1481,7 +1481,7 @@
    "name": "جولیتا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/آلفارومئو/173/آلفارومئو-جولیتا",
-   "retrieved_at": "2026-10-21T07:14:55Z",
+   "retrieved_at": "2026-10-21T08:09:11Z",
    "specs": {
     "engine_cc": 1368,
     "power_hp": 170,
@@ -1498,7 +1498,7 @@
    "name": "ASX",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/میتسوبیشی/174/میتسوبیشی-ASX",
-   "retrieved_at": "2026-10-21T07:14:59Z",
+   "retrieved_at": "2026-10-21T08:09:11Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 147,
@@ -1515,7 +1515,7 @@
    "name": "کمری GLX فیس لیفت",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/175/تویوتا-کمری-GLX-فیس-لیفت",
-   "retrieved_at": "2026-10-21T07:14:59Z",
+   "retrieved_at": "2026-10-21T08:09:12Z",
    "specs": {
     "engine_cc": 2494,
     "power_hp": 181,
@@ -1532,7 +1532,7 @@
    "name": "EC7",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جیلی/176/جیلی-EC7",
-   "retrieved_at": "2026-10-21T07:15:09Z",
+   "retrieved_at": "2026-10-21T08:09:17Z",
    "specs": {
     "engine_cc": 1792,
     "power_hp": 138,
@@ -1549,7 +1549,7 @@
    "name": "هایس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/177/تویوتا-هایس",
-   "retrieved_at": "2026-10-21T07:15:58Z",
+   "retrieved_at": "2026-10-21T08:09:17Z",
    "specs": {
     "engine_cc": 2694,
     "power_hp": 149,
@@ -1566,7 +1566,7 @@
    "name": "مرسدس‌بنز E350",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/178/مرسدس‌بنز-E350",
-   "retrieved_at": "2026-10-21T07:15:04Z",
+   "retrieved_at": "2026-10-21T08:09:17Z",
    "specs": {
     "engine_cc": 3498,
     "power_hp": 306,
@@ -1583,7 +1583,7 @@
    "name": "مرسدس‌بنز E300",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/179/مرسدس‌بنز-E300",
-   "retrieved_at": "2026-10-21T07:15:09Z",
+   "retrieved_at": "2026-10-21T08:09:16Z",
    "specs": {
     "engine_cc": 2996,
     "power_hp": 231,
@@ -1600,7 +1600,7 @@
    "name": "آوانته",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/18/هیوندای-آوانته",
-   "retrieved_at": "2026-10-21T07:10:36Z",
+   "retrieved_at": "2026-10-21T07:35:45Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 140,
@@ -1617,7 +1617,7 @@
    "name": "E350 کروک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/180/مرسدس-بنز-E350-کروک",
-   "retrieved_at": "2026-10-21T07:15:10Z",
+   "retrieved_at": "2026-10-21T08:09:21Z",
    "specs": {
     "engine_cc": 3498,
     "power_hp": 288,
@@ -1634,7 +1634,7 @@
    "name": "مرسدس‌بنز E350 کوپه",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/181/مرسدس‌بنز-E350-کوپه",
-   "retrieved_at": "2026-10-21T07:15:13Z",
+   "retrieved_at": "2026-10-21T08:09:21Z",
    "specs": {
     "engine_cc": 3498,
     "power_hp": 292,
@@ -1651,7 +1651,7 @@
    "name": "315",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/182/ام-وی-ام-315",
-   "retrieved_at": "2026-10-21T07:15:14Z",
+   "retrieved_at": "2026-10-21T08:09:21Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 109,
@@ -1668,7 +1668,7 @@
    "name": "J3",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جک/184/جک-J3",
-   "retrieved_at": "2026-10-21T07:15:13Z",
+   "retrieved_at": "2026-10-21T08:09:21Z",
    "specs": {
     "engine_cc": 1299,
     "power_hp": 93,
@@ -1685,7 +1685,7 @@
    "name": "RX350 فیس لیفت",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لکسوس/186/لکسوس-RX350-فیس-لیفت",
-   "retrieved_at": "2026-10-21T07:15:17Z",
+   "retrieved_at": "2026-10-21T08:09:24Z",
    "specs": {
     "engine_cc": 3458,
     "power_hp": 270,
@@ -1702,7 +1702,7 @@
    "name": "LX570",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لکسوس/187/لکسوس-LX570",
-   "retrieved_at": "2026-10-21T07:15:17Z",
+   "retrieved_at": "2026-10-21T08:09:26Z",
    "specs": {
     "engine_cc": 5700,
     "power_hp": 383,
@@ -1719,7 +1719,7 @@
    "name": "C200",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/189/مرسدس-بنز-C200",
-   "retrieved_at": "2026-10-21T07:15:18Z",
+   "retrieved_at": "2026-10-21T08:09:25Z",
    "specs": {
     "engine_cc": 1796,
     "power_hp": 184,
@@ -1736,7 +1736,7 @@
    "name": "کاین V6",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پورشه/19/پورشه-کاین-V6",
-   "retrieved_at": "2026-10-21T07:09:59Z",
+   "retrieved_at": "2026-10-21T07:35:34Z",
    "specs": {
     "engine_cc": 3600,
     "power_hp": 290,
@@ -1753,7 +1753,7 @@
    "name": "میتو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/آلفارومئو/190/آلفارومئو-میتو",
-   "retrieved_at": "2026-10-21T07:15:21Z",
+   "retrieved_at": "2026-10-21T08:09:24Z",
    "specs": {
     "engine_cc": 1368,
     "power_hp": 135,
@@ -1770,7 +1770,7 @@
    "name": "ب ام و X6 xDrive50i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/191/ب-ام-و-X6-xDrive50i",
-   "retrieved_at": "2026-10-21T07:15:22Z",
+   "retrieved_at": "2026-10-21T08:09:28Z",
    "specs": {
     "engine_cc": 4395,
     "power_hp": 408,
@@ -1787,7 +1787,7 @@
    "name": "ب ام و 320i کروک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/192/ب-ام-و-320i-کروک",
-   "retrieved_at": "2026-10-21T07:15:22Z",
+   "retrieved_at": "2026-10-21T08:09:27Z",
    "specs": {
     "engine_cc": 1995,
     "power_hp": 170,
@@ -1804,7 +1804,7 @@
    "name": "ب ام و 325i کروک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/193/ب-ام-و-325i-کروک",
-   "retrieved_at": "2026-10-21T07:15:26Z",
+   "retrieved_at": "2026-10-21T08:09:29Z",
    "specs": {
     "engine_cc": 2996,
     "power_hp": 218,
@@ -1821,7 +1821,7 @@
    "name": "620 1800",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لیفان/194/لیفان-620-1800",
-   "retrieved_at": "2026-10-21T07:15:42Z",
+   "retrieved_at": "2026-10-21T08:09:34Z",
    "specs": {
     "engine_cc": 1794,
     "power_hp": 131,
@@ -1837,7 +1837,7 @@
    "name": "323",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مزدا/195/مزدا-323",
-   "retrieved_at": "2026-10-21T07:15:46Z",
+   "retrieved_at": "2026-10-21T08:09:31Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 106,
@@ -1854,7 +1854,7 @@
    "name": "ب‌ام‌و Z4 sDrive30i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/196/ب‌ام‌و-Z4-sDrive30i",
-   "retrieved_at": "2026-10-21T07:15:35Z",
+   "retrieved_at": "2026-10-21T08:09:31Z",
    "specs": {
     "engine_cc": 2996,
     "power_hp": 258,
@@ -1871,7 +1871,7 @@
    "name": "ب‌ام‌و Z4 sDrive23i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/197/ب‌ام‌و-Z4-sDrive23i",
-   "retrieved_at": "2026-10-21T07:15:38Z",
+   "retrieved_at": "2026-10-21T08:09:32Z",
    "specs": {
     "engine_cc": 2497,
     "power_hp": 204,
@@ -1888,7 +1888,7 @@
    "name": "رانا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/198/رانا",
-   "retrieved_at": "2026-10-21T07:15:45Z",
+   "retrieved_at": "2026-10-21T08:09:38Z",
    "specs": {
     "engine_cc": 1600,
     "power_hp": 108,
@@ -1905,7 +1905,7 @@
    "name": "CT200h",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لکسوس/199/لکسوس-CT200h",
-   "retrieved_at": "2026-10-21T07:15:46Z",
+   "retrieved_at": "2026-10-21T08:09:36Z",
    "specs": {
     "engine_cc": 1800,
     "power_hp": 134,
@@ -1922,7 +1922,7 @@
    "name": "گرن توریسمو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مازراتی/200/مازراتی-گرن-توریسمو",
-   "retrieved_at": "2026-10-21T07:15:49Z",
+   "retrieved_at": "2026-10-21T08:09:35Z",
    "specs": {
     "engine_cc": 4224,
     "power_hp": 405,
@@ -1939,7 +1939,7 @@
    "name": "گرن توریسمو S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مازراتی/201/مازراتی-گرن-توریسمو-S",
-   "retrieved_at": "2026-10-21T07:15:51Z",
+   "retrieved_at": "2026-10-21T08:09:38Z",
    "specs": {
     "engine_cc": 4691,
     "power_hp": 440,
@@ -1956,7 +1956,7 @@
    "name": "کواتروپورته",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مازراتی/202/مازراتی-کواتروپورته",
-   "retrieved_at": "2026-10-21T07:15:50Z",
+   "retrieved_at": "2026-10-21T08:09:39Z",
    "specs": {
     "engine_cc": 4244,
     "power_hp": 400,
@@ -1973,7 +1973,7 @@
    "name": "کواتروپورته S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مازراتی/203/مازراتی-کواتروپورته-S",
-   "retrieved_at": "2026-10-21T07:15:53Z",
+   "retrieved_at": "2026-10-21T08:09:39Z",
    "specs": {
     "engine_cc": 4691,
     "power_hp": 439,
@@ -1990,7 +1990,7 @@
    "name": "کواتروپورته GT S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مازراتی/204/مازراتی-کواتروپورته-GT-S",
-   "retrieved_at": "2026-10-21T07:15:55Z",
+   "retrieved_at": "2026-10-21T08:09:41Z",
    "specs": {
     "engine_cc": 4691,
     "power_hp": 440,
@@ -2007,8 +2007,16 @@
    "name": "گرن کبریو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مازراتی/205/مازراتی-گرن-کبریو",
-   "retrieved_at": "2026-10-21T07:15:56Z",
-   "specs": {}
+   "retrieved_at": "2026-10-21T08:09:43Z",
+   "specs": {
+    "engine_cc": 4691,
+    "power_hp": 440,
+    "torque_nm": 489,
+    "transmission": "اتوماتیک",
+    "fuel": "بنزین",
+    "body": "کروک",
+    "weight_kg": 1887
+   }
   },
   {
    "id": "kb-206",
@@ -2016,7 +2024,7 @@
    "name": "گرن کبریو S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مازراتی/206/مازراتی-گرن-کبریو-S",
-   "retrieved_at": "2026-10-21T07:16:00Z",
+   "retrieved_at": "2026-10-21T08:10:15Z",
    "specs": {
     "engine_cc": 4691,
     "power_hp": 450,
@@ -2033,7 +2041,7 @@
    "name": "وانت دو کابین",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مزدا/207/مزدا-وانت-دو-کابین",
-   "retrieved_at": "2026-10-21T07:16:00Z",
+   "retrieved_at": "2026-10-21T08:09:44Z",
    "specs": {
     "engine_cc": 1999,
     "power_hp": 112,
@@ -2050,7 +2058,7 @@
    "name": "ب ام و 325i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/209/ب-ام-و-325i",
-   "retrieved_at": "2026-10-21T07:16:02Z",
+   "retrieved_at": "2026-10-21T08:09:46Z",
    "specs": {
     "engine_cc": 2996,
     "power_hp": 218,
@@ -2067,7 +2075,7 @@
    "name": "E230",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/21/مرسدس-بنز-E230",
-   "retrieved_at": "2026-10-21T07:09:59Z",
+   "retrieved_at": "2026-10-21T07:35:44Z",
    "specs": {
     "engine_cc": 2496,
     "power_hp": 204,
@@ -2084,7 +2092,7 @@
    "name": "ب ام و 330i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/210/ب-ام-و-330i",
-   "retrieved_at": "2026-10-21T07:16:02Z",
+   "retrieved_at": "2026-10-21T08:10:26Z",
    "specs": {
     "engine_cc": 2996,
     "power_hp": 272,
@@ -2101,7 +2109,7 @@
    "name": "کیا سراتو کوپ 1 6",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/211/کیا-سراتو-کوپ-1-6",
-   "retrieved_at": "2026-10-21T07:16:07Z",
+   "retrieved_at": "2026-10-21T08:10:22Z",
    "specs": {
     "engine_cc": 1591,
     "power_hp": 124,
@@ -2117,7 +2125,7 @@
    "name": "وینگل3 دوکابین",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/گریت-وال/212/گریت-وال-وینگل3-دوکابین",
-   "retrieved_at": "2026-10-21T07:16:06Z",
+   "retrieved_at": "2026-10-21T08:09:52Z",
    "specs": {
     "engine_cc": 2378,
     "power_hp": 124,
@@ -2132,7 +2140,7 @@
    "name": "کمری GL",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/213/تویوتا-کمری-GL",
-   "retrieved_at": "2026-10-21T07:16:09Z",
+   "retrieved_at": "2026-10-21T08:09:57Z",
    "specs": {
     "engine_cc": 2494,
     "power_hp": 181,
@@ -2149,7 +2157,7 @@
    "name": "کیا سورنتو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/214/کیا-سورنتو",
-   "retrieved_at": "2026-10-21T07:16:08Z",
+   "retrieved_at": "2026-10-21T08:10:28Z",
    "specs": {
     "engine_cc": 3470,
     "power_hp": 277,
@@ -2166,7 +2174,7 @@
    "name": "ES350",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لکسوس/215/لکسوس-ES350",
-   "retrieved_at": "2026-10-21T07:16:11Z",
+   "retrieved_at": "2026-10-21T08:10:19Z",
    "specs": {
     "engine_cc": 3500,
     "power_hp": 268,
@@ -2183,7 +2191,7 @@
    "name": "پارس تندر",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/216/پارس-تندر",
-   "retrieved_at": "2026-10-21T07:16:13Z",
+   "retrieved_at": "2026-10-21T08:10:24Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 105,
@@ -2200,7 +2208,7 @@
    "name": "GLK",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/217/مرسدس-بنز-GLK",
-   "retrieved_at": "2026-10-21T07:16:13Z",
+   "retrieved_at": "2026-10-21T08:10:26Z",
    "specs": {
     "engine_cc": 3498,
     "power_hp": 306,
@@ -2217,7 +2225,7 @@
    "name": "X60",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لیفان/218/لیفان-X60",
-   "retrieved_at": "2026-10-21T07:16:34Z",
+   "retrieved_at": "2026-10-21T08:10:29Z",
    "specs": {
     "engine_cc": 1794,
     "power_hp": 131,
@@ -2234,7 +2242,7 @@
    "name": "ب ام و 328i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/219/ب-ام-و-328i",
-   "retrieved_at": "2026-10-21T07:16:19Z",
+   "retrieved_at": "2026-10-21T08:10:34Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 245,
@@ -2251,7 +2259,7 @@
    "name": "SLK 200",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/22/مرسدس-بنز-SLK-200",
-   "retrieved_at": "2026-10-21T07:10:03Z",
+   "retrieved_at": "2026-10-21T07:35:48Z",
    "specs": {
     "engine_cc": 1796,
     "power_hp": 184,
@@ -2268,7 +2276,7 @@
    "name": "ب ام و 320i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/220/ب-ام-و-320i",
-   "retrieved_at": "2026-10-21T07:16:18Z",
+   "retrieved_at": "2026-10-21T08:10:30Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 184,
@@ -2285,7 +2293,7 @@
    "name": "ب ام و 520i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/221/ب-ام-و-520i",
-   "retrieved_at": "2026-10-21T07:16:18Z",
+   "retrieved_at": "2026-10-21T08:10:32Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 184,
@@ -2302,7 +2310,7 @@
    "name": "SL500",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/222/مرسدس-بنز-SL500",
-   "retrieved_at": "2026-10-21T07:16:26Z",
+   "retrieved_at": "2026-10-21T08:10:34Z",
    "specs": {
     "engine_cc": 4663,
     "power_hp": 435,
@@ -2319,7 +2327,7 @@
    "name": "ب ام و X3 xDrive20i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/223/ب-ام-و-X3-xDrive20i",
-   "retrieved_at": "2026-10-21T07:16:44Z",
+   "retrieved_at": "2026-10-21T08:10:36Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 184,
@@ -2336,7 +2344,7 @@
    "name": "ب ام و 528i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/224/ب-ام-و-528i",
-   "retrieved_at": "2026-10-21T07:16:29Z",
+   "retrieved_at": "2026-10-21T08:10:35Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 245,
@@ -2353,7 +2361,7 @@
    "name": "EC7 RV",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جیلی/225/جیلی-EC7-RV",
-   "retrieved_at": "2026-10-21T07:16:44Z",
+   "retrieved_at": "2026-10-21T08:10:38Z",
    "specs": {
     "engine_cc": 1792,
     "power_hp": 138,
@@ -2370,7 +2378,7 @@
    "name": "توجوی سدان",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جک/226/جک-توجوی-سدان",
-   "retrieved_at": "2026-10-21T07:16:33Z",
+   "retrieved_at": "2026-10-21T08:10:39Z",
    "specs": {
     "engine_cc": 1299,
     "power_hp": 93,
@@ -2387,7 +2395,7 @@
    "name": "لندکروزر GXR",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/227/تویوتا-لندکروزر-GXR",
-   "retrieved_at": "2026-10-21T07:16:46Z",
+   "retrieved_at": "2026-10-21T08:10:41Z",
    "specs": {
     "engine_cc": 3956,
     "power_hp": 240,
@@ -2404,7 +2412,7 @@
    "name": "لندکروزر VXR",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/228/تویوتا-لندکروزر-VXR",
-   "retrieved_at": "2026-10-21T07:16:42Z",
+   "retrieved_at": "2026-10-21T08:10:40Z",
    "specs": {
     "engine_cc": 4664,
     "power_hp": 284,
@@ -2420,7 +2428,7 @@
    "name": "ب ام و X1 sDrive18i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/229/ب-ام-و-X1-sDrive18i",
-   "retrieved_at": "2026-10-21T07:16:46Z",
+   "retrieved_at": "2026-10-21T08:10:43Z",
    "specs": {
     "engine_cc": 1995,
     "power_hp": 150,
@@ -2437,7 +2445,7 @@
    "name": "SL500 AMG",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/23/مرسدس-بنز-SL500-AMG",
-   "retrieved_at": "2026-10-21T07:10:16Z",
+   "retrieved_at": "2026-10-21T07:35:48Z",
    "specs": {
     "engine_cc": 5461,
     "power_hp": 388,
@@ -2454,7 +2462,7 @@
    "name": "ب ام و X1 xDrive20i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/230/ب-ام-و-X1-xDrive20i",
-   "retrieved_at": "2026-10-21T07:16:53Z",
+   "retrieved_at": "2026-10-21T08:10:44Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 184,
@@ -2471,7 +2479,7 @@
    "name": "ب ام و X1 xDrive28i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/231/ب-ام-و-X1-xDrive28i",
-   "retrieved_at": "2026-10-21T07:16:48Z",
+   "retrieved_at": "2026-10-21T08:10:44Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 245,
@@ -2488,7 +2496,7 @@
    "name": "i20 1400",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/232/هیوندای-i20-1400",
-   "retrieved_at": "2026-10-21T07:16:56Z",
+   "retrieved_at": "2026-10-21T08:10:44Z",
    "specs": {
     "engine_cc": 1396,
     "power_hp": 98,
@@ -2505,7 +2513,7 @@
    "name": "سانتافه",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/233/هیوندای-سانتافه",
-   "retrieved_at": "2026-10-21T07:16:57Z",
+   "retrieved_at": "2026-10-21T08:10:49Z",
    "specs": {
     "engine_cc": 2359,
     "power_hp": 188,
@@ -2521,7 +2529,7 @@
    "name": "C70 کروک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ولوو/234/ولوو-C70-کروک",
-   "retrieved_at": "2026-10-21T07:17:42Z",
+   "retrieved_at": "2026-10-21T08:10:50Z",
    "specs": {
     "engine_cc": 2521,
     "power_hp": 230,
@@ -2538,7 +2546,7 @@
    "name": "کوپر S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مینی/235/مینی-کوپر-S",
-   "retrieved_at": "2026-10-21T07:17:03Z",
+   "retrieved_at": "2026-10-21T08:10:47Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 189,
@@ -2555,7 +2563,7 @@
    "name": "کیا سول",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/236/کیا-سول",
-   "retrieved_at": "2026-10-21T07:17:47Z",
+   "retrieved_at": "2026-10-21T08:10:47Z",
    "specs": {
     "engine_cc": 1591,
     "power_hp": 122,
@@ -2572,7 +2580,7 @@
    "name": "سانگ‌یانگ رودیوس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/237/سانگ‌یانگ-رودیوس",
-   "retrieved_at": "2026-10-21T07:17:02Z",
+   "retrieved_at": "2026-10-21T08:10:50Z",
    "specs": {
     "engine_cc": 3199,
     "power_hp": 220,
@@ -2588,7 +2596,7 @@
    "name": "کیا سراتو 1600",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/238/کیا-سراتو-1600",
-   "retrieved_at": "2026-10-21T07:17:26Z",
+   "retrieved_at": "2026-10-21T08:10:51Z",
    "specs": {
     "engine_cc": 1600,
     "power_hp": 128,
@@ -2604,7 +2612,7 @@
    "name": "C30 T5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ولوو/239/ولوو-C30-T5",
-   "retrieved_at": "2026-10-21T07:17:07Z",
+   "retrieved_at": "2026-10-21T08:10:52Z",
    "specs": {
     "engine_cc": 2521,
     "power_hp": 230,
@@ -2621,7 +2629,7 @@
    "name": "CLS350 فیس قدیم",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/24/مرسدس-بنز-CLS350-فیس-قدیم",
-   "retrieved_at": "2026-10-21T07:10:06Z",
+   "retrieved_at": "2026-10-21T07:35:48Z",
    "specs": {
     "engine_cc": 3500,
     "power_hp": 292,
@@ -2638,7 +2646,7 @@
    "name": "GT86",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/240/تویوتا-GT86",
-   "retrieved_at": "2026-10-21T07:17:12Z",
+   "retrieved_at": "2026-10-21T08:11:45Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 200,
@@ -2655,7 +2663,7 @@
    "name": "J5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جک/241/جک-J5",
-   "retrieved_at": "2026-10-21T07:17:19Z",
+   "retrieved_at": "2026-10-21T08:11:25Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 111,
@@ -2672,7 +2680,7 @@
    "name": "بیتل ABT",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فولکس-واگن/242/فولکس-واگن-بیتل-ABT",
-   "retrieved_at": "2026-10-21T07:17:23Z",
+   "retrieved_at": "2026-10-21T08:11:42Z",
    "specs": {
     "engine_cc": 1984,
     "power_hp": 200,
@@ -2689,7 +2697,7 @@
    "name": "تندر 90 اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/243/رنو-تندر-90-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:17:45Z",
+   "retrieved_at": "2026-10-21T08:11:26Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 105,
@@ -2706,7 +2714,7 @@
    "name": "سیویک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هوندا/244/هوندا-سیویک",
-   "retrieved_at": "2026-10-21T07:17:31Z",
+   "retrieved_at": "2026-10-21T08:11:33Z",
    "specs": {
     "engine_cc": 1798,
     "power_hp": 139,
@@ -2723,7 +2731,7 @@
    "name": "آکورد",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هوندا/245/هوندا-آکورد",
-   "retrieved_at": "2026-10-21T07:17:35Z",
+   "retrieved_at": "2026-10-21T08:11:32Z",
    "specs": {
     "engine_cc": 2356,
     "power_hp": 185,
@@ -2740,7 +2748,7 @@
    "name": "کیا اپیروس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/246/کیا-اپیروس",
-   "retrieved_at": "2026-10-21T07:17:42Z",
+   "retrieved_at": "2026-10-21T08:11:37Z",
    "specs": {
     "engine_cc": 3778,
     "power_hp": 266,
@@ -2757,7 +2765,7 @@
    "name": "الانترا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/247/هیوندای-الانترا",
-   "retrieved_at": "2026-10-21T07:18:12Z",
+   "retrieved_at": "2026-10-21T08:11:41Z",
    "specs": {
     "engine_cc": 1797,
     "power_hp": 148,
@@ -2774,7 +2782,7 @@
    "name": "اکسنت",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/248/هیوندای-اکسنت",
-   "retrieved_at": "2026-10-21T07:17:47Z",
+   "retrieved_at": "2026-10-21T08:11:44Z",
    "specs": {
     "engine_cc": 1591,
     "power_hp": 122,
@@ -2791,7 +2799,7 @@
    "name": "XC60",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ولوو/249/ولوو-XC60",
-   "retrieved_at": "2026-10-21T07:17:49Z",
+   "retrieved_at": "2026-10-21T08:11:44Z",
    "specs": {
     "engine_cc": 1999,
     "power_hp": 240,
@@ -2808,7 +2816,7 @@
    "name": "S500",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/25/مرسدس-بنز-S500",
-   "retrieved_at": "2026-10-21T07:10:07Z",
+   "retrieved_at": "2026-10-21T07:35:49Z",
    "specs": {
     "engine_cc": 5461,
     "power_hp": 387,
@@ -2825,7 +2833,7 @@
    "name": "ام‌جی 350",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-جی/250/ام‌جی-350",
-   "retrieved_at": "2026-10-21T07:17:56Z",
+   "retrieved_at": "2026-10-21T08:11:46Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 107,
@@ -2842,7 +2850,7 @@
    "name": "650i گرون کوپه",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/251/بی-ام-و-650i-گرون-کوپه",
-   "retrieved_at": "2026-10-21T07:17:51Z",
+   "retrieved_at": "2026-10-21T08:11:48Z",
    "specs": {
     "engine_cc": 4395,
     "power_hp": 449,
@@ -2859,7 +2867,7 @@
    "name": "RAV4",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/252/تویوتا-RAV4",
-   "retrieved_at": "2026-10-21T07:17:53Z",
+   "retrieved_at": "2026-10-21T08:11:48Z",
    "specs": {
     "engine_cc": 2494,
     "power_hp": 177,
@@ -2876,7 +2884,7 @@
    "name": "یاریس صندوقدار",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/253/تویوتا-یاریس-صندوقدار",
-   "retrieved_at": "2026-10-21T07:17:56Z",
+   "retrieved_at": "2026-10-21T08:11:53Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 109,
@@ -2892,7 +2900,7 @@
    "name": "مرسدس‌بنز E200",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/254/مرسدس‌بنز-E200",
-   "retrieved_at": "2026-10-21T07:17:57Z",
+   "retrieved_at": "2026-10-21T08:11:50Z",
    "specs": {
     "engine_cc": 1991,
     "power_hp": 184,
@@ -2909,7 +2917,7 @@
    "name": "ولستر",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/255/هیوندای-ولستر",
-   "retrieved_at": "2026-10-21T07:18:02Z",
+   "retrieved_at": "2026-10-21T08:14:39Z",
    "specs": {
     "engine_cc": 1591,
     "power_hp": 138,
@@ -2926,7 +2934,7 @@
    "name": "سانگ‌یانگ اکتیون",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/257/سانگ‌یانگ-اکتیون",
-   "retrieved_at": "2026-10-21T07:18:03Z",
+   "retrieved_at": "2026-10-21T08:14:35Z",
    "specs": {
     "engine_cc": 2300,
     "power_hp": 148,
@@ -2943,7 +2951,7 @@
    "name": "مرسدس‌بنز S500",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/258/مرسدس‌بنز-S500",
-   "retrieved_at": "2026-10-21T07:18:40Z",
+   "retrieved_at": "2026-10-21T08:13:05Z",
    "specs": {
     "engine_cc": 4663,
     "power_hp": 455,
@@ -2960,7 +2968,7 @@
    "name": "ES250",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لکسوس/259/لکسوس-ES250",
-   "retrieved_at": "2026-10-21T07:18:11Z",
+   "retrieved_at": "2026-10-21T08:12:26Z",
    "specs": {
     "engine_cc": 2494,
     "power_hp": 184,
@@ -2977,7 +2985,7 @@
    "name": "کیا موهاوی V8",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/26/کیا-موهاوی-V8",
-   "retrieved_at": "2026-10-21T07:10:11Z",
+   "retrieved_at": "2026-10-21T07:36:02Z",
    "specs": {
     "engine_cc": 4627,
     "power_hp": 340,
@@ -2994,7 +3002,7 @@
    "name": "کیا کادنزا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/260/کیا-کادنزا",
-   "retrieved_at": "2026-10-21T07:18:25Z",
+   "retrieved_at": "2026-10-21T08:12:40Z",
    "specs": {
     "engine_cc": 3470,
     "power_hp": 290,
@@ -3011,7 +3019,7 @@
    "name": "J5 اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جک/261/جک-J5-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:18:19Z",
+   "retrieved_at": "2026-10-21T08:15:29Z",
    "specs": {
     "engine_cc": 1834,
     "power_hp": 140,
@@ -3028,7 +3036,7 @@
    "name": "داستر اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/262/رنو-داستر-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:18:23Z",
+   "retrieved_at": "2026-10-21T08:13:10Z",
    "specs": {
     "engine_cc": 1988,
     "power_hp": 135,
@@ -3043,7 +3051,7 @@
    "name": "لنسر 1600 دنده‌ای",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/میتسوبیشی/264/میتسوبیشی-لنسر-1600-دنده‌ای",
-   "retrieved_at": "2026-10-21T07:18:24Z",
+   "retrieved_at": "2026-10-21T08:13:34Z",
    "specs": {
     "engine_cc": 1600,
     "power_hp": 117,
@@ -3060,7 +3068,7 @@
    "name": "لنسر 1800",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/میتسوبیشی/265/میتسوبیشی-لنسر-1800",
-   "retrieved_at": "2026-10-21T07:18:29Z",
+   "retrieved_at": "2026-10-21T08:13:57Z",
    "specs": {
     "engine_cc": 1798,
     "power_hp": 140,
@@ -3077,7 +3085,7 @@
    "name": "کیا سراتو 2000",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/266/کیا-سراتو-2000",
-   "retrieved_at": "2026-10-21T07:18:37Z",
+   "retrieved_at": "2026-10-21T08:14:22Z",
    "specs": {
     "engine_cc": 1999,
     "power_hp": 153,
@@ -3094,7 +3102,7 @@
    "name": "امگرند X7",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جیلی/267/جیلی-امگرند-X7",
-   "retrieved_at": "2026-10-21T07:18:31Z",
+   "retrieved_at": "2026-10-21T08:15:37Z",
    "specs": {
     "engine_cc": 2378,
     "power_hp": 157,
@@ -3111,7 +3119,7 @@
    "name": "اسکالا کروک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/268/رنو-اسکالا-کروک",
-   "retrieved_at": "2026-10-21T07:18:33Z",
+   "retrieved_at": "2026-10-21T08:14:39Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 140,
@@ -3128,7 +3136,7 @@
    "name": "گریت‌وال وینگل 5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/گریت-وال/269/گریت‌وال-وینگل-5",
-   "retrieved_at": "2026-10-21T07:18:36Z",
+   "retrieved_at": "2026-10-21T08:14:43Z",
    "specs": {
     "engine_cc": 2378,
     "power_hp": 135,
@@ -3144,7 +3152,7 @@
    "name": "سوناتا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/27/هیوندای-سوناتا",
-   "retrieved_at": "2026-10-21T07:10:14Z",
+   "retrieved_at": "2026-10-21T07:35:54Z",
    "specs": {
     "engine_cc": 2400,
     "power_hp": 174,
@@ -3161,7 +3169,7 @@
    "name": "IS250",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لکسوس/270/لکسوس-IS250",
-   "retrieved_at": "2026-10-21T07:18:36Z",
+   "retrieved_at": "2026-10-21T08:14:42Z",
    "specs": {
     "engine_cc": 2499,
     "power_hp": 207,
@@ -3178,7 +3186,7 @@
    "name": "GS250",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لکسوس/271/لکسوس-GS250",
-   "retrieved_at": "2026-10-21T07:18:40Z",
+   "retrieved_at": "2026-10-21T08:15:16Z",
    "specs": {
     "engine_cc": 2499,
     "power_hp": 207,
@@ -3195,7 +3203,7 @@
    "name": "کرولا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/272/تویوتا-کرولا",
-   "retrieved_at": "2026-10-21T07:18:40Z",
+   "retrieved_at": "2026-10-21T08:15:35Z",
    "specs": {
     "engine_cc": 1987,
     "power_hp": 145,
@@ -3212,7 +3220,7 @@
    "name": "S300",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/273/سایپا-S300",
-   "retrieved_at": "2026-10-21T07:18:42Z",
+   "retrieved_at": "2026-10-21T08:15:20Z",
    "specs": {
     "engine_cc": 1590,
     "power_hp": 112,
@@ -3229,7 +3237,7 @@
    "name": "سفران 2000",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/274/رنو-سفران-2000",
-   "retrieved_at": "2026-10-21T07:18:54Z",
+   "retrieved_at": "2026-10-21T08:15:24Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 140,
@@ -3246,7 +3254,7 @@
    "name": "سفران 2500",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/275/رنو-سفران-2500",
-   "retrieved_at": "2026-10-21T07:18:43Z",
+   "retrieved_at": "2026-10-21T08:15:31Z",
    "specs": {
     "engine_cc": 2496,
     "power_hp": 177,
@@ -3263,7 +3271,7 @@
    "name": "سابرینا هاچ بک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بایک/276/بایک-سابرینا-هاچ-بک",
-   "retrieved_at": "2026-10-21T07:18:44Z",
+   "retrieved_at": "2026-10-21T08:15:40Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 113,
@@ -3280,7 +3288,7 @@
    "name": "یاریس هاچ‌بک 1500",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/278/تویوتا-یاریس-هاچ‌بک-1500",
-   "retrieved_at": "2026-10-21T07:18:48Z",
+   "retrieved_at": "2026-10-21T08:15:36Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 107,
@@ -3297,7 +3305,7 @@
    "name": "مرسدس‌بنز E250",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/279/مرسدس‌بنز-E250",
-   "retrieved_at": "2026-10-21T07:18:54Z",
+   "retrieved_at": "2026-10-21T08:15:39Z",
    "specs": {
     "engine_cc": 1991,
     "power_hp": 211,
@@ -3314,7 +3322,7 @@
    "name": "آزرا فیس قدیم",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/28/هیوندای-آزرا-فیس-قدیم",
-   "retrieved_at": "2026-10-21T07:10:17Z",
+   "retrieved_at": "2026-10-21T07:35:55Z",
    "specs": {
     "engine_cc": 3300,
     "power_hp": 235,
@@ -3331,7 +3339,7 @@
    "name": "لندمارک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لندمارک/280/لندمارک",
-   "retrieved_at": "2026-10-21T07:18:50Z",
+   "retrieved_at": "2026-10-21T08:15:41Z",
    "specs": {
     "engine_cc": 2378,
     "power_hp": 128,
@@ -3348,7 +3356,7 @@
    "name": "X33 اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/281/ام-وی-ام-X33-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:18:53Z",
+   "retrieved_at": "2026-10-21T08:15:42Z",
    "specs": {
     "engine_cc": 1971,
     "power_hp": 139,
@@ -3365,7 +3373,7 @@
    "name": "فولکس‌واگن پاسات",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فولکس-واگن/282/فولکس‌واگن-پاسات",
-   "retrieved_at": "2026-10-21T07:18:55Z",
+   "retrieved_at": "2026-10-21T08:15:44Z",
    "specs": {
     "engine_cc": 2475,
     "power_hp": 170,
@@ -3381,7 +3389,7 @@
    "name": "پیکاپ ایران خودرو دیزل",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/283/پیکاپ-ایران-خودرو-دیزل",
-   "retrieved_at": "2026-10-21T07:18:59Z",
+   "retrieved_at": "2026-10-21T08:15:47Z",
    "specs": {
     "engine_cc": 2776,
     "power_hp": 164,
@@ -3398,7 +3406,7 @@
    "name": "کیا سراتو کوپ",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/284/کیا-سراتو-کوپ",
-   "retrieved_at": "2026-10-21T07:19:31Z",
+   "retrieved_at": "2026-10-21T08:15:46Z",
    "specs": {
     "engine_cc": 1999,
     "power_hp": 173,
@@ -3415,7 +3423,7 @@
    "name": "i40",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/285/هیوندای-i40",
-   "retrieved_at": "2026-10-21T07:19:01Z",
+   "retrieved_at": "2026-10-21T08:15:45Z",
    "specs": {
     "engine_cc": 1999,
     "power_hp": 178,
@@ -3432,7 +3440,7 @@
    "name": "پیکاپ ریچ",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دانگ-فنگ/286/پیکاپ-ریچ",
-   "retrieved_at": "2026-10-21T07:19:02Z",
+   "retrieved_at": "2026-10-21T08:15:49Z",
    "specs": {
     "engine_cc": 2438,
     "power_hp": 132,
@@ -3449,7 +3457,7 @@
    "name": "آسا B50F",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فاو/287/آسا-B50F",
-   "retrieved_at": "2026-10-21T07:19:05Z",
+   "retrieved_at": "2026-10-21T08:15:50Z",
    "specs": {
     "engine_cc": 1798,
     "power_hp": 142,
@@ -3466,7 +3474,7 @@
    "name": "سوناتا LF",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/288/هیوندای-سوناتا-LF",
-   "retrieved_at": "2026-10-21T07:19:32Z",
+   "retrieved_at": "2026-10-21T08:15:50Z",
    "specs": {
     "engine_cc": 2359,
     "power_hp": 178,
@@ -3483,7 +3491,7 @@
    "name": "V40",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ولوو/289/ولوو-V40",
-   "retrieved_at": "2026-10-21T07:19:05Z",
+   "retrieved_at": "2026-10-21T08:15:52Z",
    "specs": {
     "engine_cc": 1984,
     "power_hp": 213,
@@ -3500,7 +3508,7 @@
    "name": "جنسیس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/29/هیوندای-جنسیس",
-   "retrieved_at": "2026-10-21T07:10:19Z",
+   "retrieved_at": "2026-10-21T07:35:57Z",
    "specs": {
     "engine_cc": 3778,
     "power_hp": 285,
@@ -3516,7 +3524,7 @@
    "name": "3",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-جی/290/ام-جی-3",
-   "retrieved_at": "2026-10-21T07:19:09Z",
+   "retrieved_at": "2026-10-21T08:15:56Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 107,
@@ -3533,7 +3541,7 @@
    "name": "V5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/برلیانس/291/برلیانس-V5",
-   "retrieved_at": "2026-10-21T07:19:09Z",
+   "retrieved_at": "2026-10-21T08:15:55Z",
    "specs": {
     "engine_cc": 1600,
     "power_hp": 112,
@@ -3550,7 +3558,7 @@
    "name": "315 جدید",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/292/ام-وی-ام-315-جدید",
-   "retrieved_at": "2026-10-21T07:19:14Z",
+   "retrieved_at": "2026-10-21T08:16:16Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 107,
@@ -3566,7 +3574,7 @@
    "name": "تیبا 2",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/293/تیبا-2",
-   "retrieved_at": "2026-10-21T07:19:14Z",
+   "retrieved_at": "2026-10-21T08:16:18Z",
    "specs": {
     "engine_cc": 1503,
     "power_hp": 87,
@@ -3582,7 +3590,7 @@
    "name": "ب ام و X3 xDrive28i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/294/ب-ام-و-X3-xDrive28i",
-   "retrieved_at": "2026-10-21T07:19:19Z",
+   "retrieved_at": "2026-10-21T08:16:00Z",
    "specs": {
     "engine_cc": 1994,
     "power_hp": 245,
@@ -3599,7 +3607,7 @@
    "name": "اوتلندر",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/میتسوبیشی/295/میتسوبیشی-اوتلندر",
-   "retrieved_at": "2026-10-21T07:19:18Z",
+   "retrieved_at": "2026-10-21T08:16:00Z",
    "specs": {
     "engine_cc": 2360,
     "power_hp": 166,
@@ -3616,7 +3624,7 @@
    "name": "بی‌ام‌و X4 28",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/296/بی‌ام‌و-X4-28",
-   "retrieved_at": "2026-10-21T07:19:23Z",
+   "retrieved_at": "2026-10-21T08:16:03Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 245,
@@ -3632,7 +3640,7 @@
    "name": "پیکاپ دوکابین",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/297/نیسان-پیکاپ-دوکابین",
-   "retrieved_at": "2026-10-21T07:19:23Z",
+   "retrieved_at": "2026-10-21T08:16:03Z",
    "specs": {
     "engine_cc": 2389,
     "power_hp": 133,
@@ -3649,7 +3657,7 @@
    "name": "دنا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/298/دنا",
-   "retrieved_at": "2026-10-21T07:19:31Z",
+   "retrieved_at": "2026-10-21T08:16:08Z",
    "specs": {
     "engine_cc": 1645,
     "power_hp": 115,
@@ -3665,7 +3673,7 @@
    "name": "بی‌ام‌و 428 کروک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/299/بی‌ام‌و-428-کروک",
-   "retrieved_at": "2026-10-21T07:19:30Z",
+   "retrieved_at": "2026-10-21T08:16:46Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 245,
@@ -3682,7 +3690,7 @@
    "name": "کیا اپتیما MG",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/30/کیا-اپتیما-MG",
-   "retrieved_at": "2026-10-21T07:10:22Z",
+   "retrieved_at": "2026-10-21T07:36:01Z",
    "specs": {
     "engine_cc": 2656,
     "power_hp": 191,
@@ -3699,7 +3707,7 @@
    "name": "کورسا دنده‌ای",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/اپل/300/اپل-کورسا-دنده‌ای",
-   "retrieved_at": "2026-10-21T07:19:34Z",
+   "retrieved_at": "2026-10-21T08:16:12Z",
    "specs": {
     "engine_cc": 1364,
     "power_hp": 99,
@@ -3715,7 +3723,7 @@
    "name": "CS35",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چانگان/301/چانگان-CS35",
-   "retrieved_at": "2026-10-21T07:19:37Z",
+   "retrieved_at": "2026-10-21T08:16:21Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 123,
@@ -3732,7 +3740,7 @@
    "name": "سانگ‌یانگ کوراندو اپتیموم",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/302/سانگ‌یانگ-کوراندو-اپتیموم",
-   "retrieved_at": "2026-10-21T07:19:34Z",
+   "retrieved_at": "2026-10-21T08:16:19Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 150,
@@ -3749,7 +3757,7 @@
    "name": "سانگ‌یانگ کوراندو پرمیوم",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/303/سانگ‌یانگ-کوراندو-پرمیوم",
-   "retrieved_at": "2026-10-21T07:19:44Z",
+   "retrieved_at": "2026-10-21T08:16:21Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 150,
@@ -3766,7 +3774,7 @@
    "name": "کیا سراتو 1600 سایپا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/304/کیا-سراتو-1600-سایپا",
-   "retrieved_at": "2026-10-21T07:19:37Z",
+   "retrieved_at": "2026-10-21T08:16:22Z",
    "specs": {
     "engine_cc": 1591,
     "power_hp": 124,
@@ -3783,7 +3791,7 @@
    "name": "کیا سراتو 2000 سایپا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/305/کیا-سراتو-2000-سایپا",
-   "retrieved_at": "2026-10-21T07:19:43Z",
+   "retrieved_at": "2026-10-21T08:16:26Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 156,
@@ -3800,7 +3808,7 @@
    "name": "S5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جک/306/جک-S5",
-   "retrieved_at": "2026-10-21T07:19:48Z",
+   "retrieved_at": "2026-10-21T08:16:27Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 174,
@@ -3817,7 +3825,7 @@
    "name": "فلوئنس دنده‌ ای",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/307/رنو-فلوئنس-دنده‌-ای",
-   "retrieved_at": "2026-10-21T07:19:45Z",
+   "retrieved_at": "2026-10-21T08:16:28Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 143,
@@ -3834,7 +3842,7 @@
    "name": "فارستر",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سوبارو/308/سوبارو-فارستر",
-   "retrieved_at": "2026-10-21T07:19:49Z",
+   "retrieved_at": "2026-10-21T08:16:40Z",
    "specs": {
     "engine_cc": 2498,
     "power_hp": 169,
@@ -3851,7 +3859,7 @@
    "name": "میراژ",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/میتسوبیشی/309/میتسوبیشی-میراژ",
-   "retrieved_at": "2026-10-21T07:19:49Z",
+   "retrieved_at": "2026-10-21T08:16:30Z",
    "specs": {
     "engine_cc": 1193,
     "power_hp": 77,
@@ -3868,7 +3876,7 @@
    "name": "کیا اسپورتیج EX",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/31/کیا-اسپورتیج-EX",
-   "retrieved_at": "2026-10-21T07:10:22Z",
+   "retrieved_at": "2026-10-21T07:36:05Z",
    "specs": {
     "engine_cc": 2656,
     "power_hp": 175,
@@ -3885,7 +3893,7 @@
    "name": "هاوال H6",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/گریت-وال/310/گریت-وال-هاوال-H6",
-   "retrieved_at": "2026-10-21T07:19:50Z",
+   "retrieved_at": "2026-10-21T08:16:33Z",
    "specs": {
     "engine_cc": 2378,
     "power_hp": 162,
@@ -3902,7 +3910,7 @@
    "name": "تندر پیکاپ",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/311/رنو-تندر-پیکاپ",
-   "retrieved_at": "2026-10-21T07:19:52Z",
+   "retrieved_at": "2026-10-21T08:16:33Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 105,
@@ -3919,7 +3927,7 @@
    "name": "550 اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/312/ام-وی-ام-550-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:19:56Z",
+   "retrieved_at": "2026-10-21T08:16:39Z",
    "specs": {
     "engine_cc": 1971,
     "power_hp": 139,
@@ -3936,7 +3944,7 @@
    "name": "کیا سورنتو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/313/کیا-سورنتو",
-   "retrieved_at": "2026-10-21T07:19:55Z",
+   "retrieved_at": "2026-10-21T08:16:43Z",
    "specs": {
     "engine_cc": 2359,
     "power_hp": 188,
@@ -3953,7 +3961,7 @@
    "name": "H330",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/برلیانس/314/برلیانس-H330",
-   "retrieved_at": "2026-10-21T07:20:09Z",
+   "retrieved_at": "2026-10-21T08:16:47Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 103,
@@ -3969,7 +3977,7 @@
    "name": "سیمبل",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/315/رنو-سیمبل",
-   "retrieved_at": "2026-10-21T07:19:55Z",
+   "retrieved_at": "2026-10-21T08:16:44Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 105,
@@ -3986,13 +3994,13 @@
    "name": "کمری هیبریدی XLE",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/317/تویوتا-کمری-هیبریدی-XLE",
-   "retrieved_at": "2026-10-21T07:20:03Z",
+   "retrieved_at": "2026-10-21T08:24:28Z",
    "specs": {
     "engine_cc": 2494,
     "power_hp": 203,
     "torque_nm": 213,
     "transmission": "CVT",
-    "fuel": "بنزین",
+    "fuel": "هیبرید",
     "body": "سدان",
     "weight_kg": 1581
    }
@@ -4003,7 +4011,7 @@
    "name": "GS",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-جی/318/ام-جی-GS",
-   "retrieved_at": "2026-10-21T07:20:25Z",
+   "retrieved_at": "2026-10-21T08:16:49Z",
    "specs": {
     "engine_cc": 1955,
     "power_hp": 217,
@@ -4020,7 +4028,7 @@
    "name": "آسترا سدان",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/اپل/319/اپل-آسترا-سدان",
-   "retrieved_at": "2026-10-21T07:20:06Z",
+   "retrieved_at": "2026-10-21T08:16:56Z",
    "specs": {
     "engine_cc": 1364,
     "power_hp": 140,
@@ -4037,7 +4045,7 @@
    "name": "کیا کارنیوال",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/32/کیا-کارنیوال",
-   "retrieved_at": "2026-10-21T07:10:25Z",
+   "retrieved_at": "2026-10-21T07:36:04Z",
    "specs": {
     "engine_cc": 2656,
     "power_hp": 189,
@@ -4054,7 +4062,7 @@
    "name": "ساندرو اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/320/رنو-ساندرو-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:20:17Z",
+   "retrieved_at": "2026-10-21T08:16:56Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 105,
@@ -4071,7 +4079,7 @@
    "name": "500",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فیات/321/فیات-500",
-   "retrieved_at": "2026-10-21T07:20:10Z",
+   "retrieved_at": "2026-10-21T08:16:52Z",
    "specs": {
     "engine_cc": 1242,
     "power_hp": 69,
@@ -4088,7 +4096,7 @@
    "name": "ایدو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چانگان/322/چانگان-ایدو",
-   "retrieved_at": "2026-10-21T07:20:54Z",
+   "retrieved_at": "2026-10-21T08:16:53Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 112,
@@ -4105,7 +4113,7 @@
    "name": "X50",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لیفان/323/لیفان-X50",
-   "retrieved_at": "2026-10-21T07:20:15Z",
+   "retrieved_at": "2026-10-21T08:16:59Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 102,
@@ -4122,7 +4130,7 @@
    "name": "تیوولی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/324/سانگ-یانگ-تیوولی",
-   "retrieved_at": "2026-10-21T07:20:20Z",
+   "retrieved_at": "2026-10-21T08:16:56Z",
    "specs": {
     "engine_cc": 1597,
     "power_hp": 128,
@@ -4139,7 +4147,7 @@
    "name": "NX200t",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لکسوس/325/لکسوس-NX200t",
-   "retrieved_at": "2026-10-21T07:20:21Z",
+   "retrieved_at": "2026-10-21T08:16:59Z",
    "specs": {
     "engine_cc": 1999,
     "power_hp": 235,
@@ -4156,7 +4164,7 @@
    "name": "NX300h",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لکسوس/326/لکسوس-NX300h",
-   "retrieved_at": "2026-10-21T07:20:27Z",
+   "retrieved_at": "2026-10-21T08:17:00Z",
    "specs": {
     "engine_cc": 2494,
     "power_hp": 194,
@@ -4173,7 +4181,7 @@
    "name": "تیگو 5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چری/327/تیگو-5",
-   "retrieved_at": "2026-10-21T07:20:25Z",
+   "retrieved_at": "2026-10-21T08:17:01Z",
    "specs": {
     "engine_cc": 1971,
     "power_hp": 139,
@@ -4190,7 +4198,7 @@
    "name": "اوتلندر 2016",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/میتسوبیشی/328/میتسوبیشی-اوتلندر-2016",
-   "retrieved_at": "2026-10-21T07:20:29Z",
+   "retrieved_at": "2026-10-21T08:17:03Z",
    "specs": {
     "engine_cc": 2360,
     "power_hp": 166,
@@ -4207,7 +4215,7 @@
    "name": "5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دی-اس/329/دی-اس-5",
-   "retrieved_at": "2026-10-21T07:20:30Z",
+   "retrieved_at": "2026-10-21T08:17:03Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 165,
@@ -4224,7 +4232,7 @@
    "name": "پاجرو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/میتسوبیشی/33/میتسوبیشی-پاجرو",
-   "retrieved_at": "2026-10-21T07:10:26Z",
+   "retrieved_at": "2026-10-21T07:36:04Z",
    "specs": {
     "engine_cc": 3800,
     "power_hp": 250,
@@ -4241,7 +4249,7 @@
    "name": "820",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لیفان/330/لیفان-820",
-   "retrieved_at": "2026-10-21T07:20:34Z",
+   "retrieved_at": "2026-10-21T08:17:09Z",
    "specs": {
     "engine_cc": 2373,
     "power_hp": 158,
@@ -4258,7 +4266,7 @@
    "name": "XC90",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ولوو/331/ولوو-XC90",
-   "retrieved_at": "2026-10-21T07:20:34Z",
+   "retrieved_at": "2026-10-21T08:17:05Z",
    "specs": {
     "engine_cc": 1969,
     "power_hp": 316,
@@ -4275,7 +4283,7 @@
    "name": "CR V",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هوندا/332/هوندا-CR-V",
-   "retrieved_at": "2026-10-21T07:20:34Z",
+   "retrieved_at": "2026-10-21T08:17:07Z",
    "specs": {
     "engine_cc": 2356,
     "power_hp": 185,
@@ -4292,7 +4300,7 @@
    "name": "110 جدید",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/333/ام-وی-ام-110-جدید",
-   "retrieved_at": "2026-10-21T07:20:38Z",
+   "retrieved_at": "2026-10-21T08:17:08Z",
    "specs": {
     "engine_cc": 998,
     "power_hp": 68,
@@ -4308,7 +4316,7 @@
    "name": "BYD S6",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-وای-دی/334/BYD-S6",
-   "retrieved_at": "2026-10-21T07:20:37Z",
+   "retrieved_at": "2026-10-21T08:17:08Z",
    "specs": {
     "engine_cc": 2362,
     "power_hp": 160,
@@ -4325,7 +4333,7 @@
    "name": "220i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/335/بی-ام-و-220i",
-   "retrieved_at": "2026-10-21T07:20:39Z",
+   "retrieved_at": "2026-10-21T08:17:13Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 181,
@@ -4342,7 +4350,7 @@
    "name": "کپچر",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/336/رنو-کپچر",
-   "retrieved_at": "2026-10-21T07:20:42Z",
+   "retrieved_at": "2026-10-21T08:17:31Z",
    "specs": {
     "engine_cc": 1197,
     "power_hp": 116,
@@ -4359,7 +4367,7 @@
    "name": "S7",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هایما/337/هایما-S7",
-   "retrieved_at": "2026-10-21T07:20:42Z",
+   "retrieved_at": "2026-10-21T08:17:14Z",
    "specs": {
     "engine_cc": 1995,
     "power_hp": 148,
@@ -4375,13 +4383,13 @@
    "name": "کمری هیبریدی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/338/تویوتا-کمری-هیبریدی",
-   "retrieved_at": "2026-10-21T07:20:44Z",
+   "retrieved_at": "2026-10-21T08:24:27Z",
    "specs": {
     "engine_cc": 2494,
     "power_hp": 205,
     "torque_nm": 213,
     "transmission": "CVT",
-    "fuel": "بنزین",
+    "fuel": "هیبرید",
     "body": "سدان",
     "weight_kg": 1635
    }
@@ -4392,7 +4400,7 @@
    "name": "ساندرو استپ وی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/339/رنو-ساندرو-استپ-وی",
-   "retrieved_at": "2026-10-21T07:20:47Z",
+   "retrieved_at": "2026-10-21T08:17:17Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 105,
@@ -4408,7 +4416,7 @@
    "name": "مورانو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/34/نیسان-مورانو",
-   "retrieved_at": "2026-10-21T07:10:29Z",
+   "retrieved_at": "2026-10-21T07:36:05Z",
    "specs": {
     "engine_cc": 3500,
     "power_hp": 266,
@@ -4425,7 +4433,7 @@
    "name": "توسان TL",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/340/هیوندای-توسان-TL",
-   "retrieved_at": "2026-10-21T07:20:48Z",
+   "retrieved_at": "2026-10-21T08:17:16Z",
    "specs": {
     "engine_cc": 1999,
     "power_hp": 155,
@@ -4442,7 +4450,7 @@
    "name": "کیا ریو 2016",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/341/کیا-ریو-2016",
-   "retrieved_at": "2026-10-21T07:20:49Z",
+   "retrieved_at": "2026-10-21T08:17:18Z",
    "specs": {
     "engine_cc": 1396,
     "power_hp": 107,
@@ -4459,7 +4467,7 @@
    "name": "X33S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/342/ام-وی-ام-X33S",
-   "retrieved_at": "2026-10-21T07:20:52Z",
+   "retrieved_at": "2026-10-21T08:17:20Z",
    "specs": {
     "engine_cc": 1971,
     "power_hp": 134,
@@ -4476,7 +4484,7 @@
    "name": "هایلوکس 2016",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/343/تویوتا-هایلوکس-2016",
-   "retrieved_at": "2026-10-21T07:20:55Z",
+   "retrieved_at": "2026-10-21T08:17:22Z",
    "specs": {
     "engine_cc": 2694,
     "power_hp": 164,
@@ -4493,7 +4501,7 @@
    "name": "ساینا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/344/ساینا",
-   "retrieved_at": "2026-10-21T07:21:02Z",
+   "retrieved_at": "2026-10-21T08:17:26Z",
    "specs": {
     "engine_cc": 1503,
     "power_hp": 87,
@@ -4510,7 +4518,7 @@
    "name": "4C",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/آلفارومئو/345/آلفارومئو-4C",
-   "retrieved_at": "2026-10-21T07:20:57Z",
+   "retrieved_at": "2026-10-21T08:17:24Z",
    "specs": {
     "engine_cc": 1742,
     "power_hp": 240,
@@ -4527,7 +4535,7 @@
    "name": "H320",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/برلیانس/346/برلیانس-H320",
-   "retrieved_at": "2026-10-21T07:20:57Z",
+   "retrieved_at": "2026-10-21T08:17:29Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 103,
@@ -4543,7 +4551,7 @@
    "name": "پریوس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/347/تویوتا-پریوس",
-   "retrieved_at": "2026-10-21T07:21:00Z",
+   "retrieved_at": "2026-10-21T08:17:28Z",
    "specs": {
     "engine_cc": 1798,
     "power_hp": 121,
@@ -4560,7 +4568,7 @@
    "name": "آریزو 5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چری/348/آریزو-5",
-   "retrieved_at": "2026-10-21T07:21:04Z",
+   "retrieved_at": "2026-10-21T08:17:31Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 116,
@@ -4577,7 +4585,7 @@
    "name": "آریسان",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/349/آریسان",
-   "retrieved_at": "2026-10-21T07:21:03Z",
+   "retrieved_at": "2026-10-21T08:17:36Z",
    "specs": {
     "engine_cc": 1696,
     "power_hp": 86,
@@ -4593,7 +4601,7 @@
    "name": "206 تیپ 6 اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/35/پژو-206-تیپ-6-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:10:30Z",
+   "retrieved_at": "2026-10-21T07:36:07Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 110,
@@ -4610,7 +4618,7 @@
    "name": "H30 کراس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دانگ-فنگ/350/H30-کراس",
-   "retrieved_at": "2026-10-21T07:21:04Z",
+   "retrieved_at": "2026-10-21T08:17:37Z",
    "specs": {
     "engine_cc": 1600,
     "power_hp": 105,
@@ -4627,7 +4635,7 @@
    "name": "718 باکستر",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پورشه/351/پورشه-718-باکستر",
-   "retrieved_at": "2026-10-21T07:21:05Z",
+   "retrieved_at": "2026-10-21T08:17:35Z",
    "specs": {
     "engine_cc": 1988,
     "power_hp": 300,
@@ -4644,7 +4652,7 @@
    "name": "718 باکستر S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پورشه/352/پورشه-718-باکستر-S",
-   "retrieved_at": "2026-10-21T07:21:06Z",
+   "retrieved_at": "2026-10-21T08:17:34Z",
    "specs": {
     "engine_cc": 2497,
     "power_hp": 350,
@@ -4661,7 +4669,7 @@
    "name": "S5 اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جک/353/جک-S5-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:21:07Z",
+   "retrieved_at": "2026-10-21T08:17:41Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 174,
@@ -4678,7 +4686,7 @@
    "name": "X1",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/354/بی-ام-و-X1",
-   "retrieved_at": "2026-10-21T07:21:08Z",
+   "retrieved_at": "2026-10-21T08:17:39Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 231,
@@ -4695,7 +4703,7 @@
    "name": "6",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دی-اس/355/دی-اس-6",
-   "retrieved_at": "2026-10-21T07:21:09Z",
+   "retrieved_at": "2026-10-21T08:17:42Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 165,
@@ -4712,7 +4720,7 @@
    "name": "911 کاررا S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پورشه/356/پورشه-911-کاررا-S",
-   "retrieved_at": "2026-10-21T07:21:14Z",
+   "retrieved_at": "2026-10-21T08:17:42Z",
    "specs": {
     "engine_cc": 3800,
     "power_hp": 400,
@@ -4729,7 +4737,7 @@
    "name": "تالیسمان",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/357/رنو-تالیسمان",
-   "retrieved_at": "2026-10-21T07:21:12Z",
+   "retrieved_at": "2026-10-21T08:17:44Z",
    "specs": {
     "engine_cc": 1618,
     "power_hp": 190,
@@ -4745,7 +4753,7 @@
    "name": "جوک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/358/نیسان-جوک",
-   "retrieved_at": "2026-10-21T07:21:12Z",
+   "retrieved_at": "2026-10-21T08:17:46Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 117,
@@ -4762,7 +4770,7 @@
    "name": "جوک اسپرت",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/359/نیسان-جوک-اسپرت",
-   "retrieved_at": "2026-10-21T07:21:13Z",
+   "retrieved_at": "2026-10-21T08:17:48Z",
    "specs": {
     "engine_cc": 1618,
     "power_hp": 190,
@@ -4779,7 +4787,7 @@
    "name": "206 صندوقدار",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/36/پژو-206-صندوقدار",
-   "retrieved_at": "2026-10-21T07:10:31Z",
+   "retrieved_at": "2026-10-21T07:36:08Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 110,
@@ -4796,7 +4804,7 @@
    "name": "دنا پلاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/360/دنا-پلاس",
-   "retrieved_at": "2026-10-21T07:21:40Z",
+   "retrieved_at": "2026-10-21T08:17:49Z",
    "specs": {
     "engine_cc": 1645,
     "power_hp": 113,
@@ -4813,7 +4821,7 @@
    "name": "ایکس تریل",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/361/نیسان-ایکس-تریل",
-   "retrieved_at": "2026-10-21T07:21:23Z",
+   "retrieved_at": "2026-10-21T08:17:52Z",
    "specs": {
     "engine_cc": 2488,
     "power_hp": 171,
@@ -4830,7 +4838,7 @@
    "name": "H220",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/برلیانس/362/برلیانس-H220",
-   "retrieved_at": "2026-10-21T07:21:18Z",
+   "retrieved_at": "2026-10-21T08:17:51Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 103,
@@ -4847,13 +4855,13 @@
    "name": "سوناتا هیبریدی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/363/هیوندای-سوناتا-هیبریدی",
-   "retrieved_at": "2026-10-21T07:21:19Z",
+   "retrieved_at": "2026-10-21T08:24:29Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 193,
     "torque_nm": 205,
     "transmission": "CVT",
-    "fuel": "بنزین",
+    "fuel": "هیبرید",
     "body": "سدان",
     "weight_kg": 1586
    }
@@ -4864,7 +4872,7 @@
    "name": "i20",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/364/هیوندای-i20",
-   "retrieved_at": "2026-10-21T07:21:22Z",
+   "retrieved_at": "2026-10-21T08:17:52Z",
    "specs": {
     "engine_cc": 1368,
     "power_hp": 98,
@@ -4881,7 +4889,7 @@
    "name": "730Li",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/365/بی-ام-و-730Li",
-   "retrieved_at": "2026-10-21T07:21:23Z",
+   "retrieved_at": "2026-10-21T08:17:56Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 258,
@@ -4897,7 +4905,7 @@
    "name": "i10",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/366/هیوندای-i10",
-   "retrieved_at": "2026-10-21T07:21:26Z",
+   "retrieved_at": "2026-10-21T08:17:54Z",
    "specs": {
     "engine_cc": 1248,
     "power_hp": 86,
@@ -4914,7 +4922,7 @@
    "name": "الیز S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لوتوس/367/لوتوس-الیز-S",
-   "retrieved_at": "2026-10-21T07:21:27Z",
+   "retrieved_at": "2026-10-21T08:17:55Z",
    "specs": {
     "engine_cc": 1796,
     "power_hp": 217,
@@ -4931,7 +4939,7 @@
    "name": "S7 توربو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هایما/368/هایما-S7-توربو",
-   "retrieved_at": "2026-10-21T07:21:30Z",
+   "retrieved_at": "2026-10-21T08:18:23Z",
    "specs": {
     "engine_cc": 1795,
     "power_hp": 170,
@@ -4948,7 +4956,7 @@
    "name": "X22",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/369/ام-وی-ام-X22",
-   "retrieved_at": "2026-10-21T07:21:40Z",
+   "retrieved_at": "2026-10-21T08:17:59Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 105,
@@ -4964,7 +4972,7 @@
    "name": "206SD V9",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/37/پژو-206SD-V9",
-   "retrieved_at": "2026-10-21T07:10:33Z",
+   "retrieved_at": "2026-10-21T07:36:08Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 110,
@@ -4981,7 +4989,7 @@
    "name": "تندر پلاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/370/تندر-پلاس",
-   "retrieved_at": "2026-10-21T07:21:31Z",
+   "retrieved_at": "2026-10-21T08:18:07Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 105,
@@ -4997,7 +5005,7 @@
    "name": "کولیوس جدید",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/371/رنو-کولیوس-جدید",
-   "retrieved_at": "2026-10-21T07:21:34Z",
+   "retrieved_at": "2026-10-21T08:18:01Z",
    "specs": {
     "engine_cc": 2488,
     "power_hp": 170,
@@ -5014,7 +5022,7 @@
    "name": "پادرا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/372/پادرا",
-   "retrieved_at": "2026-10-21T07:21:34Z",
+   "retrieved_at": "2026-10-21T08:18:03Z",
    "specs": {
     "engine_cc": 2389,
     "power_hp": 95,
@@ -5031,7 +5039,7 @@
    "name": "218i اکتیو تورر",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/373/بی-ام-و-218i-اکتیو-تورر",
-   "retrieved_at": "2026-10-21T07:21:37Z",
+   "retrieved_at": "2026-10-21T08:18:07Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 134,
@@ -5047,7 +5055,7 @@
    "name": "CHR توربو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/374/تویوتا-CHR-توربو",
-   "retrieved_at": "2026-10-21T07:21:41Z",
+   "retrieved_at": "2026-10-21T08:18:07Z",
    "specs": {
     "engine_cc": 1197,
     "power_hp": 115,
@@ -5063,7 +5071,7 @@
    "name": "بسترن B30",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فاو/375/بسترن-B30",
-   "retrieved_at": "2026-10-21T07:21:43Z",
+   "retrieved_at": "2026-10-21T08:18:11Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 107,
@@ -5079,7 +5087,7 @@
    "name": "508",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/376/پژو-508",
-   "retrieved_at": "2026-10-21T07:21:45Z",
+   "retrieved_at": "2026-10-21T08:18:15Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 163,
@@ -5096,7 +5104,7 @@
    "name": "2008",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/377/پژو-2008",
-   "retrieved_at": "2026-10-21T07:21:44Z",
+   "retrieved_at": "2026-10-21T08:18:13Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 163,
@@ -5113,7 +5121,7 @@
    "name": "530i مدل 2017",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/378/بی-ام-و-530i-مدل-2017",
-   "retrieved_at": "2026-10-21T07:21:45Z",
+   "retrieved_at": "2026-10-21T08:18:15Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 252,
@@ -5129,7 +5137,7 @@
    "name": "تیگو 7",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چری/379/تیگو-7",
-   "retrieved_at": "2026-10-21T07:21:47Z",
+   "retrieved_at": "2026-10-21T08:18:35Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 147,
@@ -5145,7 +5153,7 @@
    "name": "روآ",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/38/پژو-روآ",
-   "retrieved_at": "2026-10-21T07:10:56Z",
+   "retrieved_at": "2026-10-21T07:36:09Z",
    "specs": {
     "engine_cc": 1696,
     "power_hp": 86,
@@ -5162,7 +5170,7 @@
    "name": "301",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/380/پژو-301",
-   "retrieved_at": "2026-10-21T07:21:49Z",
+   "retrieved_at": "2026-10-21T08:18:21Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 114,
@@ -5179,7 +5187,7 @@
    "name": "S3",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جک/383/جک-S3",
-   "retrieved_at": "2026-10-21T07:21:51Z",
+   "retrieved_at": "2026-10-21T08:18:23Z",
    "specs": {
     "engine_cc": 1590,
     "power_hp": 107,
@@ -5196,7 +5204,7 @@
    "name": "3",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دی-اس/384/دی-اس-3",
-   "retrieved_at": "2026-10-21T07:21:49Z",
+   "retrieved_at": "2026-10-21T08:18:25Z",
    "specs": {
     "engine_cc": 1199,
     "power_hp": 110,
@@ -5213,7 +5221,7 @@
    "name": "H230",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/برلیانس/385/برلیانس-H230",
-   "retrieved_at": "2026-10-21T07:22:32Z",
+   "retrieved_at": "2026-10-21T08:18:29Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 103,
@@ -5230,7 +5238,7 @@
    "name": "میراژ 2017",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/میتسوبیشی/386/میتسوبیشی-میراژ-2017",
-   "retrieved_at": "2026-10-21T07:21:52Z",
+   "retrieved_at": "2026-10-21T08:18:27Z",
    "specs": {
     "engine_cc": 1193,
     "power_hp": 79,
@@ -5247,7 +5255,7 @@
    "name": "فولگس واگن تیگوان",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فولکس-واگن/387/فولگس-واگن-تیگوان",
-   "retrieved_at": "2026-10-21T07:22:03Z",
+   "retrieved_at": "2026-10-21T08:18:30Z",
    "specs": {
     "engine_cc": 1984,
     "power_hp": 180,
@@ -5264,7 +5272,7 @@
    "name": "پاسات",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فولکس-واگن/388/فولکس-واگن-پاسات",
-   "retrieved_at": "2026-10-21T07:21:57Z",
+   "retrieved_at": "2026-10-21T08:18:31Z",
    "specs": {
     "engine_cc": 1798,
     "power_hp": 180,
@@ -5281,7 +5289,7 @@
    "name": "ماکان",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پورشه/389/پورشه-ماکان",
-   "retrieved_at": "2026-10-21T07:21:59Z",
+   "retrieved_at": "2026-10-21T08:18:35Z",
    "specs": {
     "engine_cc": 1984,
     "power_hp": 252,
@@ -5298,7 +5306,7 @@
    "name": "405 GLX",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/39/پژو-405-GLX",
-   "retrieved_at": "2026-10-21T07:10:36Z",
+   "retrieved_at": "2026-10-21T07:36:11Z",
    "specs": {
     "engine_cc": 1761,
     "power_hp": 97,
@@ -5315,7 +5323,7 @@
    "name": "راو4 جدید",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/390/تویوتا-راو4-جدید",
-   "retrieved_at": "2026-10-21T07:22:01Z",
+   "retrieved_at": "2026-10-21T08:18:34Z",
    "specs": {
     "engine_cc": 2494,
     "power_hp": 176,
@@ -5332,7 +5340,7 @@
    "name": "360",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-جی/391/ام-جی-360",
-   "retrieved_at": "2026-10-21T07:22:03Z",
+   "retrieved_at": "2026-10-21T08:18:34Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 110,
@@ -5349,7 +5357,7 @@
    "name": "GC6",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جیلی/392/جیلی-GC6",
-   "retrieved_at": "2026-10-21T07:22:04Z",
+   "retrieved_at": "2026-10-21T08:18:37Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 105,
@@ -5366,7 +5374,7 @@
    "name": "هیوندا النترا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/393/هیوندا-النترا",
-   "retrieved_at": "2026-10-21T07:22:07Z",
+   "retrieved_at": "2026-10-21T08:18:37Z",
    "specs": {
     "engine_cc": 1999,
     "power_hp": 152,
@@ -5383,7 +5391,7 @@
    "name": "CLA45",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/394/مرسدس-بنز-CLA45",
-   "retrieved_at": "2026-10-21T07:22:08Z",
+   "retrieved_at": "2026-10-21T08:18:38Z",
    "specs": {
     "engine_cc": 1991,
     "power_hp": 381,
@@ -5399,7 +5407,7 @@
    "name": "پراید وانت",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/395/پراید-وانت",
-   "retrieved_at": "2026-10-21T07:22:10Z",
+   "retrieved_at": "2026-10-21T08:18:47Z",
    "specs": {
     "engine_cc": 1323,
     "power_hp": 71,
@@ -5416,7 +5424,7 @@
    "name": "پراید 111",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/396/پراید-111",
-   "retrieved_at": "2026-10-21T07:22:11Z",
+   "retrieved_at": "2026-10-21T08:18:42Z",
    "specs": {
     "engine_cc": 1323,
     "power_hp": 71,
@@ -5432,7 +5440,7 @@
    "name": "دنا پلاس توربو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/397/دنا-پلاس-توربو",
-   "retrieved_at": "2026-10-21T07:22:15Z",
+   "retrieved_at": "2026-10-21T08:18:46Z",
    "specs": {
     "engine_cc": 1650,
     "power_hp": 150,
@@ -5448,7 +5456,7 @@
    "name": "360 توربو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-جی/398/ام-جی-360-توربو",
-   "retrieved_at": "2026-10-21T07:22:13Z",
+   "retrieved_at": "2026-10-21T08:18:41Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 130,
@@ -5465,13 +5473,13 @@
    "name": "اوتلندر هیبریدی PHEV",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/میتسوبیشی/399/میتسوبیشی-اوتلندر-هیبریدی-PHEV",
-   "retrieved_at": "2026-10-21T07:22:14Z",
+   "retrieved_at": "2026-10-21T08:24:27Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 203,
     "torque_nm": 332,
     "transmission": "CVT",
-    "fuel": "بنزین",
+    "fuel": "هیبرید",
     "body": "کراس اوور",
     "weight_kg": 1845
    }
@@ -5482,7 +5490,7 @@
    "name": "ب ام و 120i کروک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/40/ب-ام-و-120i-کروک",
-   "retrieved_at": "2026-10-21T07:10:36Z",
+   "retrieved_at": "2026-10-21T07:36:11Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 170,
@@ -5499,7 +5507,7 @@
    "name": "رکستون G4",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/400/سانگ-یانگ-رکستون-G4",
-   "retrieved_at": "2026-10-21T07:22:17Z",
+   "retrieved_at": "2026-10-21T08:18:46Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 222,
@@ -5516,7 +5524,7 @@
    "name": "125i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/401/بی-ام-و-125i",
-   "retrieved_at": "2026-10-21T07:23:01Z",
+   "retrieved_at": "2026-10-21T08:18:52Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 224,
@@ -5533,7 +5541,7 @@
    "name": "C3 کراس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/برلیانس/402/برلیانس-C3-کراس",
-   "retrieved_at": "2026-10-21T07:22:18Z",
+   "retrieved_at": "2026-10-21T08:18:51Z",
    "specs": {
     "engine_cc": 1654,
     "power_hp": 114,
@@ -5550,7 +5558,7 @@
    "name": "H2",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هاوال/403/هاوال-H2",
-   "retrieved_at": "2026-10-21T07:22:20Z",
+   "retrieved_at": "2026-10-21T08:18:50Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 140,
@@ -5567,7 +5575,7 @@
    "name": "کیا اسپورتیج QL",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/404/کیا-اسپورتیج-QL",
-   "retrieved_at": "2026-10-21T07:22:22Z",
+   "retrieved_at": "2026-10-21T08:18:54Z",
    "specs": {
     "engine_cc": 2359,
     "power_hp": 181,
@@ -5584,7 +5592,7 @@
    "name": "آریزو 5 توربو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چری/405/چری-آریزو-5-توربو",
-   "retrieved_at": "2026-10-21T07:22:24Z",
+   "retrieved_at": "2026-10-21T08:18:53Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 147,
@@ -5601,7 +5609,7 @@
    "name": "کوییک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/406/کوییک",
-   "retrieved_at": "2026-10-21T07:22:30Z",
+   "retrieved_at": "2026-10-21T08:18:58Z",
    "specs": {
     "engine_cc": 1503,
     "power_hp": 87,
@@ -5618,7 +5626,7 @@
    "name": "F3 دنده ای",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-وای-دی/407/بی-وای-دی-F3-دنده-ای",
-   "retrieved_at": "2026-10-21T07:22:30Z",
+   "retrieved_at": "2026-10-21T08:18:58Z",
    "specs": {
     "engine_cc": 1500,
     "power_hp": 107,
@@ -5635,7 +5643,7 @@
    "name": "BX7",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بورگوارد/408/بورگوارد-BX7",
-   "retrieved_at": "2026-10-21T07:22:53Z",
+   "retrieved_at": "2026-10-21T08:18:57Z",
    "specs": {
     "engine_cc": 1981,
     "power_hp": 224,
@@ -5652,7 +5660,7 @@
    "name": "S5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هایما/409/هایما-S5",
-   "retrieved_at": "2026-10-21T07:22:34Z",
+   "retrieved_at": "2026-10-21T07:53:14Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 161,
@@ -5668,7 +5676,7 @@
    "name": "ب ام و 320i سدان",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/41/ب-ام-و-320i-سدان",
-   "retrieved_at": "2026-10-21T07:10:41Z",
+   "retrieved_at": "2026-10-21T07:36:11Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 170,
@@ -5685,7 +5693,7 @@
    "name": "پیکاپ آمیکو آسنا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/آمیکو/410/پیکاپ-آمیکو-آسنا",
-   "retrieved_at": "2026-10-21T07:22:36Z",
+   "retrieved_at": "2026-10-21T07:53:14Z",
    "specs": {
     "engine_cc": 2378,
     "power_hp": 143,
@@ -5702,7 +5710,7 @@
    "name": "ساوانا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فوتون/411/فوتون-ساوانا",
-   "retrieved_at": "2026-10-21T07:22:39Z",
+   "retrieved_at": "2026-10-21T07:53:14Z",
    "specs": {
     "engine_cc": 1981,
     "power_hp": 214,
@@ -5719,7 +5727,7 @@
    "name": "207i صندوقدار اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/412/پژو-207i-صندوقدار-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:22:39Z",
+   "retrieved_at": "2026-10-21T07:53:10Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 105,
@@ -5736,7 +5744,7 @@
    "name": "T3",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بیسو/413/بیسو-T3",
-   "retrieved_at": "2026-10-21T07:22:42Z",
+   "retrieved_at": "2026-10-21T07:53:16Z",
    "specs": {
     "engine_cc": 1298,
     "power_hp": 133,
@@ -5753,7 +5761,7 @@
    "name": "S30",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دانگ-فنگ/414/دانگ-فنگ-S30",
-   "retrieved_at": "2026-10-21T07:22:46Z",
+   "retrieved_at": "2026-10-21T07:53:19Z",
    "specs": {
     "engine_cc": 1600,
     "power_hp": 105,
@@ -5770,7 +5778,7 @@
    "name": "T5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بیسو/415/بیسو-T5",
-   "retrieved_at": "2026-10-21T07:22:47Z",
+   "retrieved_at": "2026-10-21T07:53:18Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 150,
@@ -5787,7 +5795,7 @@
    "name": "گلف GTI",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فولکس-واگن/416/فولکس-واگن-گلف-GTI",
-   "retrieved_at": "2026-10-21T07:22:49Z",
+   "retrieved_at": "2026-10-21T07:53:19Z",
    "specs": {
     "engine_cc": 1984,
     "power_hp": 230,
@@ -5804,7 +5812,7 @@
    "name": "C3",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سیتروئن/417/سیتروئن-C3",
-   "retrieved_at": "2026-10-21T07:22:54Z",
+   "retrieved_at": "2026-10-21T07:53:21Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 163,
@@ -5820,7 +5828,7 @@
    "name": "J4",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جک/418/جک-J4",
-   "retrieved_at": "2026-10-21T07:22:53Z",
+   "retrieved_at": "2026-10-21T07:53:23Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 104,
@@ -5837,7 +5845,7 @@
    "name": "سورن توربو ELX",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/419/سورن-توربو-ELX",
-   "retrieved_at": "2026-10-21T07:22:57Z",
+   "retrieved_at": "2026-10-21T07:53:23Z",
    "specs": {
     "engine_cc": 1650,
     "power_hp": 150,
@@ -5853,7 +5861,7 @@
    "name": "ب ام و335i کروک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/42/ب-ام-و335i-کروک",
-   "retrieved_at": "2026-10-21T07:10:39Z",
+   "retrieved_at": "2026-10-21T07:36:13Z",
    "specs": {
     "engine_cc": 3000,
     "power_hp": 306,
@@ -5870,7 +5878,7 @@
    "name": "آزرا کرمان موتور",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/420/هیوندای-آزرا-کرمان-موتور",
-   "retrieved_at": "2026-10-21T07:22:58Z",
+   "retrieved_at": "2026-10-21T07:53:22Z",
    "specs": {
     "engine_cc": 2360,
     "power_hp": 187,
@@ -5887,7 +5895,7 @@
    "name": "GC6 اکسلنت",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جیلی/421/جیلی-GC6-اکسلنت",
-   "retrieved_at": "2026-10-21T07:22:58Z",
+   "retrieved_at": "2026-10-21T07:53:25Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 105,
@@ -5904,7 +5912,7 @@
    "name": "آریزو 6",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چری/422/چری-آریزو-6",
-   "retrieved_at": "2026-10-21T07:23:01Z",
+   "retrieved_at": "2026-10-21T07:53:26Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 147,
@@ -5920,7 +5928,7 @@
    "name": "X25",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بایک/423/بایک-X25",
-   "retrieved_at": "2026-10-21T07:23:01Z",
+   "retrieved_at": "2026-10-21T07:53:34Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 114,
@@ -5937,7 +5945,7 @@
    "name": "7",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دی-اس/424/دی-اس-7",
-   "retrieved_at": "2026-10-21T07:23:01Z",
+   "retrieved_at": "2026-10-21T07:53:27Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 163,
@@ -5954,7 +5962,7 @@
    "name": "X7",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دامای/425/دامای-X7",
-   "retrieved_at": "2026-10-21T07:23:04Z",
+   "retrieved_at": "2026-10-21T07:53:32Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 190,
@@ -5971,7 +5979,7 @@
    "name": "BX5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بورگوارد/426/بورگوارد-BX5",
-   "retrieved_at": "2026-10-21T07:23:06Z",
+   "retrieved_at": "2026-10-21T07:53:32Z",
    "specs": {
     "engine_cc": 1797,
     "power_hp": 190,
@@ -5988,7 +5996,7 @@
    "name": "Z4 مدل 28i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/427/بی-ام-و-Z4-مدل-28i",
-   "retrieved_at": "2026-10-21T07:23:04Z",
+   "retrieved_at": "2026-10-21T07:53:34Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 245,
@@ -6004,7 +6012,7 @@
    "name": "318i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/428/بی-ام-و-318i",
-   "retrieved_at": "2026-10-21T07:23:05Z",
+   "retrieved_at": "2026-10-21T07:53:40Z",
    "specs": {
     "engine_cc": 1995,
     "power_hp": 143,
@@ -6021,7 +6029,7 @@
    "name": "لاگونا کوپه",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/429/رنو-لاگونا-کوپه",
-   "retrieved_at": "2026-10-21T07:23:08Z",
+   "retrieved_at": "2026-10-21T07:53:40Z",
    "specs": {
     "engine_cc": 3498,
     "power_hp": 240,
@@ -6038,7 +6046,7 @@
    "name": "ب ام و 530i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/43/ب-ام-و-530i",
-   "retrieved_at": "2026-10-21T07:10:39Z",
+   "retrieved_at": "2026-10-21T07:36:16Z",
    "specs": {
     "engine_cc": 3000,
     "power_hp": 272,
@@ -6055,7 +6063,7 @@
    "name": "H9",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هاوال/430/هاوال-H9",
-   "retrieved_at": "2026-10-21T07:23:12Z",
+   "retrieved_at": "2026-10-21T07:53:41Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 240,
@@ -6072,7 +6080,7 @@
    "name": "RX5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-جی/431/ام-جی-RX5",
-   "retrieved_at": "2026-10-21T07:23:09Z",
+   "retrieved_at": "2026-10-21T07:53:40Z",
    "specs": {
     "engine_cc": 1995,
     "power_hp": 217,
@@ -6089,7 +6097,7 @@
    "name": "لگاسی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سوبارو/432/سوبارو-لگاسی",
-   "retrieved_at": "2026-10-21T07:23:10Z",
+   "retrieved_at": "2026-10-21T07:53:47Z",
    "specs": {
     "engine_cc": 2457,
     "power_hp": 173,
@@ -6106,7 +6114,7 @@
    "name": "لندکروزر J100 مدل GXR",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/433/تویوتا-لندکروزر-J100-مدل-GXR",
-   "retrieved_at": "2026-10-21T07:23:15Z",
+   "retrieved_at": "2026-10-21T07:53:43Z",
    "specs": {
     "engine_cc": 4476,
     "power_hp": 215,
@@ -6123,7 +6131,7 @@
    "name": "330i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/434/بی-ام-و-330i",
-   "retrieved_at": "2026-10-21T07:23:13Z",
+   "retrieved_at": "2026-10-21T07:53:44Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 252,
@@ -6140,7 +6148,7 @@
    "name": "لئون 1 8 لیتری",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سئات/435/سئات-لئون-1-8-لیتری",
-   "retrieved_at": "2026-10-21T07:23:20Z",
+   "retrieved_at": "2026-10-21T07:53:50Z",
    "specs": {
     "engine_cc": 1798,
     "power_hp": 180,
@@ -6157,7 +6165,7 @@
    "name": "لئون 1 4 لیتری",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سئات/436/سئات-لئون-1-4-لیتری",
-   "retrieved_at": "2026-10-21T07:23:18Z",
+   "retrieved_at": "2026-10-21T07:53:48Z",
    "specs": {
     "engine_cc": 1395,
     "power_hp": 150,
@@ -6174,7 +6182,7 @@
    "name": "کمری سولارا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/437/تویوتا-کمری-سولارا",
-   "retrieved_at": "2026-10-21T07:23:18Z",
+   "retrieved_at": "2026-10-21T07:53:48Z",
    "specs": {
     "engine_cc": 3310,
     "power_hp": 210,
@@ -6191,7 +6199,7 @@
    "name": "موسو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/438/سانگ-یانگ-موسو",
-   "retrieved_at": "2026-10-21T07:23:42Z",
+   "retrieved_at": "2026-10-21T07:53:50Z",
    "specs": {
     "engine_cc": 3199,
     "power_hp": 220,
@@ -6208,7 +6216,7 @@
    "name": "X55",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/439/ام-وی-ام-X55",
-   "retrieved_at": "2026-10-21T07:23:25Z",
+   "retrieved_at": "2026-10-21T07:53:51Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 147,
@@ -6224,7 +6232,7 @@
    "name": "ب ام و کوپه 630i",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/44/ب-ام-و-کوپه-630i",
-   "retrieved_at": "2026-10-21T07:10:42Z",
+   "retrieved_at": "2026-10-21T07:36:15Z",
    "specs": {
     "engine_cc": 3000,
     "power_hp": 272,
@@ -6241,7 +6249,7 @@
    "name": "SX6",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فردا/440/فردا-SX6",
-   "retrieved_at": "2026-10-21T07:23:25Z",
+   "retrieved_at": "2026-10-21T07:53:55Z",
    "specs": {
     "engine_cc": 1500,
     "power_hp": 147,
@@ -6258,13 +6266,13 @@
    "name": "کیا اپتیما هیبریدی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/441/کیا-اپتیما-هیبریدی",
-   "retrieved_at": "2026-10-21T07:23:25Z",
+   "retrieved_at": "2026-10-21T08:24:31Z",
    "specs": {
     "engine_cc": 1999,
     "power_hp": 192,
     "torque_nm": 367,
     "transmission": "اتوماتیک",
-    "fuel": "بنزین",
+    "fuel": "هیبرید",
     "body": "سدان",
     "weight_kg": 1573
    }
@@ -6275,7 +6283,7 @@
    "name": "سورن پلاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/442/سورن-پلاس",
-   "retrieved_at": "2026-10-21T07:23:29Z",
+   "retrieved_at": "2026-10-21T07:53:57Z",
    "specs": {
     "engine_cc": 1645,
     "power_hp": 113,
@@ -6292,7 +6300,7 @@
    "name": "شاهین",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/444/سایپا-شاهین",
-   "retrieved_at": "2026-10-21T07:23:30Z",
+   "retrieved_at": "2026-10-21T07:54:02Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 110,
@@ -6309,7 +6317,7 @@
    "name": "911 کررا 4",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پورشه/445/پورشه-911-کررا-4",
-   "retrieved_at": "2026-10-21T07:23:34Z",
+   "retrieved_at": "2026-10-21T07:54:00Z",
    "specs": {
     "engine_cc": 3614,
     "power_hp": 345,
@@ -6326,7 +6334,7 @@
    "name": "i8",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/446/بی-ام-و-i8",
-   "retrieved_at": "2026-10-21T07:23:34Z",
+   "retrieved_at": "2026-10-21T07:54:03Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 357,
@@ -6343,7 +6351,7 @@
    "name": "رانا پلاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/447/رانا-پلاس",
-   "retrieved_at": "2026-10-21T07:23:40Z",
+   "retrieved_at": "2026-10-21T07:54:03Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 105,
@@ -6360,7 +6368,7 @@
    "name": "دنا پلاس توربو اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/448/دنا-پلاس-توربو-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:23:39Z",
+   "retrieved_at": "2026-10-21T07:54:09Z",
    "specs": {
     "engine_cc": 1645,
     "power_hp": 150,
@@ -6377,7 +6385,7 @@
    "name": "ب ام و740Li",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/45/ب-ام-و740Li",
-   "retrieved_at": "2026-10-21T07:10:47Z",
+   "retrieved_at": "2026-10-21T07:36:17Z",
    "specs": {
     "engine_cc": 3000,
     "power_hp": 326,
@@ -6394,7 +6402,7 @@
    "name": "کوییک R",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/450/کوییک-R",
-   "retrieved_at": "2026-10-21T07:23:40Z",
+   "retrieved_at": "2026-10-21T07:54:06Z",
    "specs": {
     "engine_cc": 1503,
     "power_hp": 87,
@@ -6411,7 +6419,7 @@
    "name": "کوییک R پلاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/451/کوییک-R-پلاس",
-   "retrieved_at": "2026-10-21T07:23:43Z",
+   "retrieved_at": "2026-10-21T07:54:07Z",
    "specs": {
     "engine_cc": 1503,
     "power_hp": 87,
@@ -6428,7 +6436,7 @@
    "name": "X5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هن-تنگ/452/هن-تنگ-X5",
-   "retrieved_at": "2026-10-21T07:23:53Z",
+   "retrieved_at": "2026-10-21T07:54:11Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 154,
@@ -6444,7 +6452,7 @@
    "name": "X7",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هن-تنگ/453/هن-تنگ-X7",
-   "retrieved_at": "2026-10-21T07:23:44Z",
+   "retrieved_at": "2026-10-21T07:54:09Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 190,
@@ -6461,7 +6469,7 @@
    "name": "کوپا T210",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كوپا/454/کوپا-T210",
-   "retrieved_at": "2026-10-21T07:23:45Z",
+   "retrieved_at": "2026-10-21T07:54:10Z",
    "specs": {
     "engine_cc": 1500,
     "power_hp": 156,
@@ -6478,12 +6486,12 @@
    "name": "سودا SA01",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كارمانیا/455/سودا-SA01",
-   "retrieved_at": "2026-10-21T07:23:47Z",
+   "retrieved_at": "2026-10-21T08:24:31Z",
    "specs": {
     "power_hp": 107,
     "torque_nm": 240,
     "transmission": "تکسرعته",
-    "fuel": "بنزین",
+    "fuel": "برقی",
     "body": "سدان",
     "weight_kg": 1390
    }
@@ -6494,7 +6502,7 @@
    "name": "پاتریوت",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/یواز/456/یواز-پاتریوت",
-   "retrieved_at": "2026-10-21T07:23:48Z",
+   "retrieved_at": "2026-10-21T07:54:13Z",
    "specs": {
     "engine_cc": 2693,
     "power_hp": 150,
@@ -6510,7 +6518,7 @@
    "name": "پیکاپ",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/یواز/457/یواز-پیکاپ",
-   "retrieved_at": "2026-10-21T07:24:25Z",
+   "retrieved_at": "2026-10-21T07:54:14Z",
    "specs": {
     "engine_cc": 2693,
     "power_hp": 150,
@@ -6526,7 +6534,7 @@
    "name": "پروفی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/یواز/458/یواز-پروفی",
-   "retrieved_at": "2026-10-21T07:23:50Z",
+   "retrieved_at": "2026-10-21T07:54:15Z",
    "specs": {
     "engine_cc": 2497,
     "power_hp": 149,
@@ -6543,7 +6551,7 @@
    "name": "X70",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لیفان/459/لیفان-X70",
-   "retrieved_at": "2026-10-21T07:24:00Z",
+   "retrieved_at": "2026-10-21T07:54:17Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 140,
@@ -6560,7 +6568,7 @@
    "name": "ب ام و 2 5si X3",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/46/ب-ام-و-2-5si-X3",
-   "retrieved_at": "2026-10-21T07:10:50Z",
+   "retrieved_at": "2026-10-21T07:36:20Z",
    "specs": {
     "engine_cc": 2497,
     "power_hp": 218,
@@ -6577,7 +6585,7 @@
    "name": "KMC T8 (جک T8)",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جک/460/KMC-T8-(جک-T8)",
-   "retrieved_at": "2026-10-21T07:23:57Z",
+   "retrieved_at": "2026-10-21T07:54:18Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 174,
@@ -6594,7 +6602,7 @@
    "name": "سیلو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دوو/461/دوو-سیلو",
-   "retrieved_at": "2026-10-21T07:23:58Z",
+   "retrieved_at": "2026-10-21T07:54:17Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 90,
@@ -6611,7 +6619,7 @@
    "name": "دیگنیتی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دیگنیتی/462/دیگنیتی",
-   "retrieved_at": "2026-10-21T07:24:01Z",
+   "retrieved_at": "2026-10-21T07:54:20Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 148,
@@ -6628,7 +6636,7 @@
    "name": "SX5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فردا/465/فردا-SX5",
-   "retrieved_at": "2026-10-21T07:24:07Z",
+   "retrieved_at": "2026-10-21T07:55:10Z",
    "specs": {
     "engine_cc": 1590,
     "power_hp": 123,
@@ -6645,7 +6653,7 @@
    "name": "تارا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/466/تارا",
-   "retrieved_at": "2026-10-21T07:24:14Z",
+   "retrieved_at": "2026-10-21T07:55:09Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 113,
@@ -6662,7 +6670,7 @@
    "name": "کی ام سی K7",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جک/467/کی-ام-سی-K7",
-   "retrieved_at": "2026-10-21T07:24:10Z",
+   "retrieved_at": "2026-10-21T07:55:07Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 171,
@@ -6679,7 +6687,7 @@
    "name": "فیدلیتی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فیدلیتی/468/فیدلیتی",
-   "retrieved_at": "2026-10-21T07:24:13Z",
+   "retrieved_at": "2026-10-21T07:55:12Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 155,
@@ -6696,7 +6704,7 @@
    "name": "207 پانوراما",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/469/پژو-207-پانوراما",
-   "retrieved_at": "2026-10-21T07:24:14Z",
+   "retrieved_at": "2026-10-21T07:55:12Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 105,
@@ -6713,7 +6721,7 @@
    "name": "405 SLX",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/47/پژو-405-SLX",
-   "retrieved_at": "2026-10-21T07:10:46Z",
+   "retrieved_at": "2026-10-21T07:36:21Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 108,
@@ -6730,7 +6738,7 @@
    "name": "S5 فیس لیفت",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جک/470/جک-S5-فیس-لیفت",
-   "retrieved_at": "2026-10-21T07:24:17Z",
+   "retrieved_at": "2026-10-21T07:55:14Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 174,
@@ -6747,7 +6755,7 @@
    "name": "دوکاتو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فیات/471/فیات-دوکاتو",
-   "retrieved_at": "2026-10-21T07:24:20Z",
+   "retrieved_at": "2026-10-21T07:55:14Z",
    "specs": {
     "engine_cc": 2287,
     "power_hp": 130,
@@ -6763,7 +6771,7 @@
    "name": "DX3",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سوئست/473/سوئست-DX3",
-   "retrieved_at": "2026-10-21T07:24:26Z",
+   "retrieved_at": "2026-10-21T07:55:14Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 154,
@@ -6780,7 +6788,7 @@
    "name": "آریا سایپا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/474/آریا-سایپا",
-   "retrieved_at": "2026-10-21T07:24:21Z",
+   "retrieved_at": "2026-10-21T07:55:17Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 138,
@@ -6797,7 +6805,7 @@
    "name": "وانت نیسان",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/زامیاد/475/وانت-نیسان",
-   "retrieved_at": "2026-10-21T07:24:26Z",
+   "retrieved_at": "2026-10-21T07:55:18Z",
    "specs": {
     "engine_cc": 2400,
     "power_hp": 100,
@@ -6814,7 +6822,7 @@
    "name": "511",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فردا/476/فردا-511",
-   "retrieved_at": "2026-10-21T07:24:26Z",
+   "retrieved_at": "2026-10-21T07:55:18Z",
    "specs": {
     "engine_cc": 1480,
     "power_hp": 106,
@@ -6830,7 +6838,7 @@
    "name": "پاترول",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/477/نیسان-پاترول",
-   "retrieved_at": "2026-10-21T07:24:29Z",
+   "retrieved_at": "2026-10-21T07:55:21Z",
    "specs": {
     "engine_cc": 2389,
     "power_hp": 103,
@@ -6846,7 +6854,7 @@
    "name": "تیگو 8 پرو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چری/478/چری-تیگو-8-پرو",
-   "retrieved_at": "2026-10-21T07:24:31Z",
+   "retrieved_at": "2026-10-21T07:55:55Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 197,
@@ -6863,7 +6871,7 @@
    "name": "X22 پرو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/479/ام-وی-ام-X22-پرو",
-   "retrieved_at": "2026-10-21T07:24:38Z",
+   "retrieved_at": "2026-10-21T07:56:12Z",
    "specs": {
     "engine_cc": 998,
     "power_hp": 102,
@@ -6880,7 +6888,7 @@
    "name": "پارس سال",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/48/پژو-پارس-سال",
-   "retrieved_at": "2026-10-21T07:10:50Z",
+   "retrieved_at": "2026-10-21T07:36:21Z",
    "specs": {
     "engine_cc": 1761,
     "power_hp": 100,
@@ -6897,7 +6905,7 @@
    "name": "کوییک S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/484/کوییک-S",
-   "retrieved_at": "2026-10-21T07:24:30Z",
+   "retrieved_at": "2026-10-21T07:56:02Z",
    "specs": {
     "engine_cc": 1503,
     "power_hp": 87,
@@ -6914,7 +6922,7 @@
    "name": "کوییک G",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/485/کوییک-G",
-   "retrieved_at": "2026-10-21T07:24:32Z",
+   "retrieved_at": "2026-10-21T07:55:51Z",
    "specs": {
     "engine_cc": 1503,
     "power_hp": 87,
@@ -6931,7 +6939,7 @@
    "name": "T5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فردا/486/فردا-T5",
-   "retrieved_at": "2026-10-21T07:24:35Z",
+   "retrieved_at": "2026-10-21T07:55:56Z",
    "specs": {
     "engine_cc": 1468,
     "power_hp": 156,
@@ -6948,7 +6956,7 @@
    "name": "تارا اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/487/تارا-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:24:36Z",
+   "retrieved_at": "2026-10-21T07:56:05Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 113,
@@ -6965,7 +6973,7 @@
    "name": "آریزو 5 جدید",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چری/488/آریزو-5-جدید",
-   "retrieved_at": "2026-10-21T07:24:36Z",
+   "retrieved_at": "2026-10-21T07:56:01Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 145,
@@ -6982,7 +6990,7 @@
    "name": "131",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/489/سایپا-131",
-   "retrieved_at": "2026-10-21T07:24:47Z",
+   "retrieved_at": "2026-10-21T07:56:05Z",
    "specs": {
     "engine_cc": 1323,
     "power_hp": 71,
@@ -6999,7 +7007,7 @@
    "name": "پارس ELX",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/49/پژو-پارس-ELX",
-   "retrieved_at": "2026-10-21T07:10:55Z",
+   "retrieved_at": "2026-10-21T07:36:23Z",
    "specs": {
     "engine_cc": 1761,
     "power_hp": 110,
@@ -7016,7 +7024,7 @@
    "name": "تیوولی فایتر",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/490/تیوولی-فایتر",
-   "retrieved_at": "2026-10-21T07:24:42Z",
+   "retrieved_at": "2026-10-21T07:56:07Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 163,
@@ -7033,7 +7041,7 @@
    "name": "H350",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/491/هیوندای-H350",
-   "retrieved_at": "2026-10-21T07:24:39Z",
+   "retrieved_at": "2026-10-21T07:56:09Z",
    "specs": {
     "engine_cc": 2497,
     "power_hp": 170,
@@ -7049,7 +7057,7 @@
    "name": "رکستون امپرور",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/492/رکستون-امپرور",
-   "retrieved_at": "2026-10-21T07:24:47Z",
+   "retrieved_at": "2026-10-21T07:56:09Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 222,
@@ -7065,7 +7073,7 @@
    "name": "S7 پلاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هایما/493/هایما-S7-پلاس",
-   "retrieved_at": "2026-10-21T07:25:01Z",
+   "retrieved_at": "2026-10-21T07:56:12Z",
    "specs": {
     "engine_cc": 1795,
     "power_hp": 170,
@@ -7082,7 +7090,7 @@
    "name": "تیگو 7 پرو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چری/494/تیگو-7-پرو",
-   "retrieved_at": "2026-10-21T07:24:48Z",
+   "retrieved_at": "2026-10-21T07:56:13Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 157,
@@ -7099,7 +7107,7 @@
    "name": "Y5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دایون/495/دایون-Y5",
-   "retrieved_at": "2026-10-21T07:24:51Z",
+   "retrieved_at": "2026-10-21T07:56:14Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 202,
@@ -7116,7 +7124,7 @@
    "name": "کلوت",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مکث-موتور/496/کلوت",
-   "retrieved_at": "2026-10-21T07:25:09Z",
+   "retrieved_at": "2026-10-21T07:56:16Z",
    "specs": {
     "engine_cc": 2378,
     "power_hp": 215,
@@ -7132,7 +7140,7 @@
    "name": "آسنا اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/آمیکو/497/آمیکو-آسنا-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:24:51Z",
+   "retrieved_at": "2026-10-21T07:56:15Z",
    "specs": {
     "engine_cc": 2378,
     "power_hp": 218,
@@ -7147,7 +7155,7 @@
    "name": "315 پلاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/498/ام-وی-ام-315-پلاس",
-   "retrieved_at": "2026-10-21T07:25:04Z",
+   "retrieved_at": "2026-10-21T07:56:18Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 107,
@@ -7163,7 +7171,7 @@
    "name": "آریزو 6 پرو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چری/499/آریزو-6-پرو",
-   "retrieved_at": "2026-10-21T07:24:57Z",
+   "retrieved_at": "2026-10-21T07:56:18Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 147,
@@ -7179,7 +7187,7 @@
    "name": "پارس اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/50/پژو-پارس-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:10:55Z",
+   "retrieved_at": "2026-10-21T07:36:24Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 108,
@@ -7196,7 +7204,7 @@
    "name": "X33 توربوشارژ",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/500/ام-وی-ام-X33-توربوشارژ",
-   "retrieved_at": "2026-10-21T07:25:02Z",
+   "retrieved_at": "2026-10-21T07:56:20Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 147,
@@ -7212,7 +7220,7 @@
    "name": "کمری گرند",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/501/تویوتا-کمری-گرند",
-   "retrieved_at": "2026-10-21T07:25:07Z",
+   "retrieved_at": "2026-10-21T07:56:22Z",
    "specs": {
     "engine_cc": 2995,
     "power_hp": 194,
@@ -7229,7 +7237,7 @@
    "name": "پاتریوت اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/یواز/502/یواز-پاتریوت-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:25:06Z",
+   "retrieved_at": "2026-10-21T07:56:21Z",
    "specs": {
     "engine_cc": 2693,
     "power_hp": 150,
@@ -7246,7 +7254,7 @@
    "name": "پرستیژ",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دیگنیتی/503/دیگنیتی-پرستیژ",
-   "retrieved_at": "2026-10-21T07:25:09Z",
+   "retrieved_at": "2026-10-21T07:56:21Z",
    "specs": {
     "engine_cc": 1967,
     "power_hp": 228,
@@ -7263,7 +7271,7 @@
    "name": "ایما",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لاماری/504/لاماری-ایما",
-   "retrieved_at": "2026-10-21T07:25:23Z",
+   "retrieved_at": "2026-10-21T07:56:24Z",
    "specs": {
     "engine_cc": 1481,
     "power_hp": 195,
@@ -7280,7 +7288,7 @@
    "name": "ون اینرودز",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دانگ-فنگ/505/ون-اینرودز",
-   "retrieved_at": "2026-10-21T07:25:10Z",
+   "retrieved_at": "2026-10-21T07:56:24Z",
    "specs": {
     "engine_cc": 1493,
     "power_hp": 105,
@@ -7297,7 +7305,7 @@
    "name": "7X",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هایما/506/هایما-7X",
-   "retrieved_at": "2026-10-21T07:25:13Z",
+   "retrieved_at": "2026-10-21T07:56:25Z",
    "specs": {
     "engine_cc": 1594,
     "power_hp": 192,
@@ -7314,7 +7322,7 @@
    "name": "8S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هایما/507/هایما-8S",
-   "retrieved_at": "2026-10-21T07:25:13Z",
+   "retrieved_at": "2026-10-21T07:56:25Z",
    "specs": {
     "engine_cc": 1594,
     "power_hp": 193,
@@ -7331,12 +7339,12 @@
    "name": "آریزو 5 برقی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چری/508/آریزو-5-برقی",
-   "retrieved_at": "2026-10-21T07:25:14Z",
+   "retrieved_at": "2026-10-21T08:24:32Z",
    "specs": {
     "power_hp": 122,
     "torque_nm": 276,
     "transmission": "تکسرعته",
-    "fuel": "بنزین",
+    "fuel": "برقی",
     "body": "سدان"
    }
   },
@@ -7346,7 +7354,7 @@
    "name": "پرستیژ",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فیدلیتی/509/فیدلیتی-پرستیژ",
-   "retrieved_at": "2026-10-21T07:25:16Z",
+   "retrieved_at": "2026-10-21T07:56:28Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 197,
@@ -7363,7 +7371,7 @@
    "name": "سمند LX سال",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/51/سمند-LX-سال",
-   "retrieved_at": "2026-10-21T07:10:56Z",
+   "retrieved_at": "2026-10-21T07:36:24Z",
    "specs": {
     "engine_cc": 1800,
     "power_hp": 100,
@@ -7379,7 +7387,7 @@
    "name": "X35",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تیگارد/510/تیگارد-X35",
-   "retrieved_at": "2026-10-21T07:25:39Z",
+   "retrieved_at": "2026-10-21T07:56:29Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 147,
@@ -7396,7 +7404,7 @@
    "name": "X55 پرو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/511/ام-وی-ام-X55-پرو",
-   "retrieved_at": "2026-10-21T07:25:18Z",
+   "retrieved_at": "2026-10-21T07:56:29Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 156,
@@ -7413,7 +7421,7 @@
    "name": "206 تیپ 3 سقف شیشه ای",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/512/پژو-206-تیپ-3-سقف-شیشه-ای",
-   "retrieved_at": "2026-10-21T07:25:41Z",
+   "retrieved_at": "2026-10-21T07:56:30Z",
    "specs": {
     "engine_cc": 1360,
     "power_hp": 75,
@@ -7430,7 +7438,7 @@
    "name": "207 دو رنگ MC",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/513/پژو-207-دو-رنگ-MC",
-   "retrieved_at": "2026-10-21T07:25:26Z",
+   "retrieved_at": "2026-10-21T07:56:31Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 113,
@@ -7447,7 +7455,7 @@
    "name": "پرایم",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ریسپکت/514/ریسپکت-پرایم",
-   "retrieved_at": "2026-10-21T07:25:49Z",
+   "retrieved_at": "2026-10-21T07:56:34Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 156,
@@ -7464,7 +7472,7 @@
    "name": "ری را",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/515/ری-را",
-   "retrieved_at": "2026-10-21T07:25:30Z",
+   "retrieved_at": "2026-10-21T07:56:33Z",
    "specs": {
     "engine_cc": 1645,
     "power_hp": 160,
@@ -7481,7 +7489,7 @@
    "name": "تاگا H",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پادرا/516/تاگا-H",
-   "retrieved_at": "2026-10-21T07:25:36Z",
+   "retrieved_at": "2026-10-21T07:56:35Z",
    "specs": {
     "engine_cc": 1765,
     "power_hp": 227,
@@ -7498,7 +7506,7 @@
    "name": "کی ام سی J7",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جک/517/کی-ام-سی-J7",
-   "retrieved_at": "2026-10-21T07:25:43Z",
+   "retrieved_at": "2026-10-21T07:57:27Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 172,
@@ -7515,7 +7523,7 @@
    "name": "تیارا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مکث-موتور/518/تیارا",
-   "retrieved_at": "2026-10-21T07:25:48Z",
+   "retrieved_at": "2026-10-21T07:57:51Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 155,
@@ -7532,7 +7540,7 @@
    "name": "کارون",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/زامیاد/519/کارون",
-   "retrieved_at": "2026-10-21T07:25:45Z",
+   "retrieved_at": "2026-10-21T07:57:08Z",
    "specs": {
     "engine_cc": 2389,
     "power_hp": 94,
@@ -7548,7 +7556,7 @@
    "name": "سمند LX اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/52/سمند-LX-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:11:01Z",
+   "retrieved_at": "2026-10-21T07:36:26Z",
    "specs": {
     "engine_cc": 1600,
     "power_hp": 104,
@@ -7564,7 +7572,7 @@
    "name": "UNI T",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چانگان/520/چانگان-UNI-T",
-   "retrieved_at": "2026-10-21T07:25:46Z",
+   "retrieved_at": "2026-10-21T07:57:46Z",
    "specs": {
     "engine_cc": 1494,
     "power_hp": 188,
@@ -7581,7 +7589,7 @@
    "name": "CS35 پلاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چانگان/521/چانگان-CS35-پلاس",
-   "retrieved_at": "2026-10-21T07:26:00Z",
+   "retrieved_at": "2026-10-21T07:57:12Z",
    "specs": {
     "engine_cc": 1392,
     "power_hp": 157,
@@ -7598,7 +7606,7 @@
    "name": "آریسان 2",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/522/آریسان-2",
-   "retrieved_at": "2026-10-21T07:25:50Z",
+   "retrieved_at": "2026-10-21T07:57:54Z",
    "specs": {
     "engine_cc": 1761,
     "power_hp": 104,
@@ -7614,7 +7622,7 @@
    "name": "اومودا 5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چری/523/اومودا-5",
-   "retrieved_at": "2026-10-21T07:25:58Z",
+   "retrieved_at": "2026-10-21T07:57:52Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 197,
@@ -7631,7 +7639,7 @@
    "name": "راین R3",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/خودروسازان-راین/524/راین-R3",
-   "retrieved_at": "2026-10-21T07:25:52Z",
+   "retrieved_at": "2026-10-21T07:57:50Z",
    "specs": {
     "engine_cc": 1298,
     "power_hp": 90,
@@ -7648,7 +7656,7 @@
    "name": "FMC M4",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فردا/525/FMC-M4",
-   "retrieved_at": "2026-10-21T07:25:57Z",
+   "retrieved_at": "2026-10-21T07:57:54Z",
    "specs": {
     "engine_cc": 1481,
     "power_hp": 195,
@@ -7665,7 +7673,7 @@
    "name": "زاگرس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/زامیاد/526/زامیاد-زاگرس",
-   "retrieved_at": "2026-10-21T07:26:01Z",
+   "retrieved_at": "2026-10-21T07:57:57Z",
    "specs": {
     "engine_cc": 2378,
     "power_hp": 136,
@@ -7682,13 +7690,13 @@
    "name": "تیگو 8 پرو هیبریدی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چری/527/تیگو-8-پرو-هیبریدی",
-   "retrieved_at": "2026-10-21T07:26:01Z",
+   "retrieved_at": "2026-10-21T08:24:32Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 326,
     "torque_nm": 510,
     "transmission": "DHT",
-    "fuel": "بنزین",
+    "fuel": "هیبرید",
     "body": "کراس اوور",
     "weight_kg": 1740
    }
@@ -7699,11 +7707,11 @@
    "name": "تارا برقی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/528/تارا-برقی",
-   "retrieved_at": "2026-10-21T07:26:00Z",
+   "retrieved_at": "2026-10-21T08:24:53Z",
    "specs": {
     "power_hp": 160,
     "torque_nm": 300,
-    "fuel": "بنزین",
+    "fuel": "برقی",
     "body": "سدان",
     "weight_kg": 1550
    }
@@ -7714,7 +7722,7 @@
    "name": "شاهین اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/529/شاهین-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:26:56Z",
+   "retrieved_at": "2026-10-21T07:57:59Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 110,
@@ -7731,7 +7739,7 @@
    "name": "407",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/53/پژو-407",
-   "retrieved_at": "2026-10-21T07:10:58Z",
+   "retrieved_at": "2026-10-21T07:36:27Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 143,
@@ -7748,7 +7756,7 @@
    "name": "دی مکس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایسوزو/530/ایسوزو-دی-مکس",
-   "retrieved_at": "2026-10-21T07:26:04Z",
+   "retrieved_at": "2026-10-21T07:57:59Z",
    "specs": {
     "engine_cc": 2999,
     "power_hp": 163,
@@ -7765,7 +7773,7 @@
    "name": "110",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/531/ام-وی-ام-110",
-   "retrieved_at": "2026-10-21T07:26:04Z",
+   "retrieved_at": "2026-10-21T07:58:00Z",
    "specs": {
     "engine_cc": 1083,
     "power_hp": 68,
@@ -7782,7 +7790,7 @@
    "name": "FX",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فونیکس/532/فونیکس-FX",
-   "retrieved_at": "2026-10-21T07:26:55Z",
+   "retrieved_at": "2026-10-21T07:58:01Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 197,
@@ -7799,7 +7807,7 @@
    "name": "پاترول چهار در",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/533/نیسان-پاترول-چهار-در",
-   "retrieved_at": "2026-10-21T07:26:54Z",
+   "retrieved_at": "2026-10-21T07:58:03Z",
    "specs": {
     "engine_cc": 3956,
     "power_hp": 140,
@@ -7816,7 +7824,7 @@
    "name": "207 پانوراما اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/534/پژو-207-پانوراما-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:26:53Z",
+   "retrieved_at": "2026-10-21T07:58:11Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 105,
@@ -7833,7 +7841,7 @@
    "name": "کاپرا 2",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كاپرا/535/کاپرا-2",
-   "retrieved_at": "2026-10-21T07:26:58Z",
+   "retrieved_at": "2026-10-21T07:58:04Z",
    "specs": {
     "engine_cc": 2378,
     "power_hp": 124,
@@ -7850,7 +7858,7 @@
    "name": "نیوفیس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فوتون/536/فوتون-نیوفیس",
-   "retrieved_at": "2026-10-21T07:26:58Z",
+   "retrieved_at": "2026-10-21T07:58:06Z",
    "specs": {
     "engine_cc": 2776,
     "power_hp": 174,
@@ -7867,7 +7875,7 @@
    "name": "دیار BJ40",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بایک/537/دیار-BJ40",
-   "retrieved_at": "2026-10-21T07:27:02Z",
+   "retrieved_at": "2026-10-21T07:58:08Z",
    "specs": {
     "engine_cc": 1981,
     "power_hp": 225,
@@ -7883,7 +7891,7 @@
    "name": "تونلند اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فوتون/538/فوتون-تونلند-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:27:03Z",
+   "retrieved_at": "2026-10-21T07:58:07Z",
    "specs": {
     "engine_cc": 2002,
     "power_hp": 238,
@@ -7900,7 +7908,7 @@
    "name": "اطلس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/539/اطلس",
-   "retrieved_at": "2026-10-21T07:27:04Z",
+   "retrieved_at": "2026-10-21T07:58:10Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 90,
@@ -7916,7 +7924,7 @@
    "name": "407 اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/54/پژو-407-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:11:00Z",
+   "retrieved_at": "2026-10-21T07:36:27Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 143,
@@ -7933,7 +7941,7 @@
    "name": "کیا سراتو 2023",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/540/کیا-سراتو-2023",
-   "retrieved_at": "2026-10-21T07:27:22Z",
+   "retrieved_at": "2026-10-21T07:58:11Z",
    "specs": {
     "engine_cc": 1999,
     "power_hp": 147,
@@ -7950,7 +7958,7 @@
    "name": "کیا سلتوس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/541/کیا-سلتوس",
-   "retrieved_at": "2026-10-21T07:27:05Z",
+   "retrieved_at": "2026-10-21T07:58:10Z",
    "specs": {
     "engine_cc": 1591,
     "power_hp": 123,
@@ -7967,7 +7975,7 @@
    "name": "کیا سونت",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/542/کیا-سونت",
-   "retrieved_at": "2026-10-21T07:27:06Z",
+   "retrieved_at": "2026-10-21T07:58:13Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 114,
@@ -7984,7 +7992,7 @@
    "name": "UNI K",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چانگان/543/چانگان-UNI-K",
-   "retrieved_at": "2026-10-21T07:27:08Z",
+   "retrieved_at": "2026-10-21T07:58:13Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 233,
@@ -8001,7 +8009,7 @@
    "name": "تیگو 8 پرو مکس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فونیکس/544/تیگو-8-پرو-مکس",
-   "retrieved_at": "2026-10-21T07:27:10Z",
+   "retrieved_at": "2026-10-21T07:58:14Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 254,
@@ -8018,7 +8026,7 @@
    "name": "کیا پگاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/545/کیا-پگاس",
-   "retrieved_at": "2026-10-21T07:27:09Z",
+   "retrieved_at": "2026-10-21T07:58:15Z",
    "specs": {
     "engine_cc": 1368,
     "power_hp": 94,
@@ -8035,7 +8043,7 @@
    "name": "تیپو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فیات/546/فیات-تیپو",
-   "retrieved_at": "2026-10-21T07:27:14Z",
+   "retrieved_at": "2026-10-21T07:58:16Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 110,
@@ -8052,7 +8060,7 @@
    "name": "کیا K5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/547/کیا-K5",
-   "retrieved_at": "2026-10-21T07:27:13Z",
+   "retrieved_at": "2026-10-21T07:58:16Z",
    "specs": {
     "engine_cc": 1999,
     "power_hp": 150,
@@ -8069,7 +8077,7 @@
    "name": "پیکاپ G9",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كاپرا/548/پیکاپ-G9",
-   "retrieved_at": "2026-10-21T07:27:14Z",
+   "retrieved_at": "2026-10-21T07:58:17Z",
    "specs": {
     "engine_cc": 1996,
     "power_hp": 220,
@@ -8086,7 +8094,7 @@
    "name": "CS55 پلاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چانگان/549/چانگان-CS55-پلاس",
-   "retrieved_at": "2026-10-21T07:27:18Z",
+   "retrieved_at": "2026-10-21T07:58:40Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 188,
@@ -8103,7 +8111,7 @@
    "name": "T300",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/زوتی/550/زوتی-T300",
-   "retrieved_at": "2026-10-21T07:27:21Z",
+   "retrieved_at": "2026-10-21T07:58:59Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 144,
@@ -8120,7 +8128,7 @@
    "name": "دنا جوانان",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/551/دنا-جوانان",
-   "retrieved_at": "2026-10-21T07:27:19Z",
+   "retrieved_at": "2026-10-21T07:58:21Z",
    "specs": {
     "engine_cc": 1645,
     "power_hp": 160,
@@ -8137,7 +8145,7 @@
    "name": "ساینا S",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/552/ساینا-S",
-   "retrieved_at": "2026-10-21T07:27:24Z",
+   "retrieved_at": "2026-10-21T07:58:23Z",
    "specs": {
     "engine_cc": 1503,
     "power_hp": 87,
@@ -8154,7 +8162,7 @@
    "name": "تانا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/553/تانا",
-   "retrieved_at": "2026-10-21T07:27:22Z",
+   "retrieved_at": "2026-10-21T07:58:26Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 154,
@@ -8170,7 +8178,7 @@
    "name": "SX5 پلاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فردا/554/فردا-SX5-پلاس",
-   "retrieved_at": "2026-10-21T07:27:25Z",
+   "retrieved_at": "2026-10-21T07:58:50Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 147,
@@ -8187,7 +8195,7 @@
    "name": "BAC X3 Pro",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/خودروسازان-بم/555/BAC-X3-Pro",
-   "retrieved_at": "2026-10-21T07:27:26Z",
+   "retrieved_at": "2026-10-21T07:58:57Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 102,
@@ -8204,7 +8212,7 @@
    "name": "کارمانیا KX7",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كارمانیا/556/کارمانیا-KX7",
-   "retrieved_at": "2026-10-21T07:27:27Z",
+   "retrieved_at": "2026-10-21T07:58:50Z",
    "specs": {
     "engine_cc": 1967,
     "power_hp": 231,
@@ -8221,7 +8229,7 @@
    "name": "دریم",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دیگنیتی/557/دیگنیتی-دریم",
-   "retrieved_at": "2026-10-21T07:27:31Z",
+   "retrieved_at": "2026-10-21T07:58:55Z",
    "specs": {
     "engine_cc": 1967,
     "power_hp": 231,
@@ -8238,7 +8246,7 @@
    "name": "آریزو 5 اسپرت",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/558/آریزو-5-اسپرت",
-   "retrieved_at": "2026-10-21T07:27:29Z",
+   "retrieved_at": "2026-10-21T07:58:55Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 147,
@@ -8255,13 +8263,13 @@
    "name": "هیبریدی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لاماری/559/لاماری-هیبریدی",
-   "retrieved_at": "2026-10-21T07:27:30Z",
+   "retrieved_at": "2026-10-21T08:24:35Z",
    "specs": {
     "engine_cc": 1493,
     "power_hp": 168,
     "torque_nm": 280,
     "transmission": "CVT",
-    "fuel": "بنزین",
+    "fuel": "هیبرید",
     "body": "کراس اوور",
     "weight_kg": 1700
    }
@@ -8272,7 +8280,7 @@
    "name": "IS300",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لکسوس/56/لکسوس-IS300",
-   "retrieved_at": "2026-10-21T07:11:00Z",
+   "retrieved_at": "2026-10-21T07:36:29Z",
    "specs": {
     "engine_cc": 2995,
     "power_hp": 228,
@@ -8289,7 +8297,7 @@
    "name": "النترا 2023",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/560/هیوندای-النترا-2023",
-   "retrieved_at": "2026-10-21T07:27:35Z",
+   "retrieved_at": "2026-10-21T07:58:59Z",
    "specs": {
     "engine_cc": 1591,
     "power_hp": 128,
@@ -8306,7 +8314,7 @@
    "name": "کوراندو توربو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/561/سانگ-یانگ-کوراندو-توربو",
-   "retrieved_at": "2026-10-21T07:27:32Z",
+   "retrieved_at": "2026-10-21T07:59:02Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 163,
@@ -8323,7 +8331,7 @@
    "name": "XB1",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فیدلیتی/562/فیدلیتی-XB1",
-   "retrieved_at": "2026-10-21T07:27:34Z",
+   "retrieved_at": "2026-10-21T07:59:01Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 321,
@@ -8340,7 +8348,7 @@
    "name": "آتکا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سئات/563/سئات-آتکا",
-   "retrieved_at": "2026-10-21T07:27:35Z",
+   "retrieved_at": "2026-10-21T07:59:35Z",
    "specs": {
     "engine_cc": 1984,
     "power_hp": 190,
@@ -8357,7 +8365,7 @@
    "name": "کادیلا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/564/سایپا-کادیلا",
-   "retrieved_at": "2026-10-21T07:27:56Z",
+   "retrieved_at": "2026-10-21T07:59:32Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 111,
@@ -8374,7 +8382,7 @@
    "name": "X33 کراس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/565/ام-وی-ام-X33-کراس",
-   "retrieved_at": "2026-10-21T07:27:39Z",
+   "retrieved_at": "2026-10-21T07:59:35Z",
    "specs": {
     "engine_cc": 998,
     "power_hp": 112,
@@ -8391,7 +8399,7 @@
    "name": "آریزو 8",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فونیکس/566/آریزو-8",
-   "retrieved_at": "2026-10-21T07:27:39Z",
+   "retrieved_at": "2026-10-21T07:59:26Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 254,
@@ -8407,7 +8415,7 @@
    "name": "X22 پرو دنده ای",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ام-وی-ام/567/ام-وی-ام-X22-پرو-دنده-ای",
-   "retrieved_at": "2026-10-21T07:27:40Z",
+   "retrieved_at": "2026-10-21T07:59:35Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 116,
@@ -8424,7 +8432,7 @@
    "name": "تورس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/568/تورس",
-   "retrieved_at": "2026-10-21T07:27:42Z",
+   "retrieved_at": "2026-10-21T07:59:37Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 163,
@@ -8441,7 +8449,7 @@
    "name": "کیا اسپورتیج 2023",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/569/کیا-اسپورتیج-2023",
-   "retrieved_at": "2026-10-21T07:27:42Z",
+   "retrieved_at": "2026-10-21T07:59:39Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 177,
@@ -8458,7 +8466,7 @@
    "name": "3 تیپ 3",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مزدا/57/مزدا-3-تیپ-3",
-   "retrieved_at": "2026-10-21T07:11:02Z",
+   "retrieved_at": "2026-10-21T07:36:29Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 147,
@@ -8475,7 +8483,7 @@
    "name": "تیگو 8 پرو e پلاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فونیکس/571/تیگو-8-پرو-e-پلاس",
-   "retrieved_at": "2026-10-21T07:27:43Z",
+   "retrieved_at": "2026-10-21T07:59:39Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 326,
@@ -8491,7 +8499,7 @@
    "name": "DL5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/زوتی/572/زوتی-DL5",
-   "retrieved_at": "2026-10-21T07:27:48Z",
+   "retrieved_at": "2026-10-21T07:59:39Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 144,
@@ -8508,7 +8516,7 @@
    "name": "آریزو 6 جی تی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فونیکس/573/آریزو-6-جی-تی",
-   "retrieved_at": "2026-10-21T07:27:47Z",
+   "retrieved_at": "2026-10-21T07:59:40Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 197,
@@ -8524,7 +8532,7 @@
    "name": "سهند",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/575/سهند",
-   "retrieved_at": "2026-10-21T07:27:50Z",
+   "retrieved_at": "2026-10-21T07:59:43Z",
    "specs": {
     "engine_cc": 1503,
     "power_hp": 90,
@@ -8541,7 +8549,7 @@
    "name": "VS7",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جتا/576/جتا-VS7",
-   "retrieved_at": "2026-10-21T07:27:55Z",
+   "retrieved_at": "2026-10-21T07:59:42Z",
    "specs": {
     "engine_cc": 1395,
     "power_hp": 148,
@@ -8558,7 +8566,7 @@
    "name": "VS5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جتا/577/جتا-VS5",
-   "retrieved_at": "2026-10-21T07:27:56Z",
+   "retrieved_at": "2026-10-21T07:59:43Z",
    "specs": {
     "engine_cc": 1395,
     "power_hp": 150,
@@ -8575,7 +8583,7 @@
    "name": "VA3",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جتا/578/جتا-VA3",
-   "retrieved_at": "2026-10-21T07:28:03Z",
+   "retrieved_at": "2026-10-21T07:59:47Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 112,
@@ -8592,7 +8600,7 @@
    "name": "KMC X5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جک/579/KMC-X5",
-   "retrieved_at": "2026-10-21T07:28:47Z",
+   "retrieved_at": "2026-10-21T07:59:46Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 172,
@@ -8609,7 +8617,7 @@
    "name": "206 تیپ 2",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/58/پژو-206-تیپ-2",
-   "retrieved_at": "2026-10-21T07:11:04Z",
+   "retrieved_at": "2026-10-21T07:36:32Z",
    "specs": {
     "engine_cc": 1360,
     "power_hp": 75,
@@ -8626,7 +8634,7 @@
    "name": "ایما X",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لاماری/580/لاماری-ایما-X",
-   "retrieved_at": "2026-10-21T07:28:04Z",
+   "retrieved_at": "2026-10-21T07:59:48Z",
    "specs": {
     "engine_cc": 1481,
     "power_hp": 195,
@@ -8643,7 +8651,7 @@
    "name": "KMC T9",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جک/581/KMC-T9",
-   "retrieved_at": "2026-10-21T07:28:08Z",
+   "retrieved_at": "2026-10-21T07:59:47Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 221,
@@ -8660,7 +8668,7 @@
    "name": "شاین مکس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دانگ-فنگ/582/شاین-مکس",
-   "retrieved_at": "2026-10-21T07:28:07Z",
+   "retrieved_at": "2026-10-21T07:59:50Z",
    "specs": {
     "engine_cc": 1476,
     "power_hp": 190,
@@ -8677,7 +8685,7 @@
    "name": "لئو MX8",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دانگ-فنگ/583/لئو-MX8",
-   "retrieved_at": "2026-10-21T07:28:09Z",
+   "retrieved_at": "2026-10-21T07:59:50Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 220,
@@ -8694,7 +8702,7 @@
    "name": "سیلک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/584/سایپا-سیلک",
-   "retrieved_at": "2026-10-21T07:28:10Z",
+   "retrieved_at": "2026-10-21T07:59:50Z",
    "specs": {
     "engine_cc": 1199,
     "power_hp": 116,
@@ -8711,7 +8719,7 @@
    "name": "تیگو 7 پرو e پلاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فونیکس/585/تیگو-7-پرو-e-پلاس",
-   "retrieved_at": "2026-10-21T07:28:14Z",
+   "retrieved_at": "2026-10-21T07:59:51Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 325,
@@ -8727,7 +8735,7 @@
    "name": "Y7",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دایون/586/دایون-Y7",
-   "retrieved_at": "2026-10-21T07:28:12Z",
+   "retrieved_at": "2026-10-21T07:59:53Z",
    "specs": {
     "engine_cc": 2378,
     "power_hp": 215,
@@ -8743,7 +8751,7 @@
    "name": "بستیون T77",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فاو/587/بستیون-T77",
-   "retrieved_at": "2026-10-21T07:28:24Z",
+   "retrieved_at": "2026-10-21T07:59:56Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 166,
@@ -8760,7 +8768,7 @@
    "name": "H5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هونگچی/588/هونگچی-H5",
-   "retrieved_at": "2026-10-21T07:28:19Z",
+   "retrieved_at": "2026-10-21T07:59:55Z",
    "specs": {
     "engine_cc": 1989,
     "power_hp": 222,
@@ -8777,7 +8785,7 @@
    "name": "کرتا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/589/هیوندای-کرتا",
-   "retrieved_at": "2026-10-21T07:28:18Z",
+   "retrieved_at": "2026-10-21T07:59:54Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 115,
@@ -8794,7 +8802,7 @@
    "name": "ویتارا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سوزوکی/59/سوزوکی-ویتارا",
-   "retrieved_at": "2026-10-21T07:11:03Z",
+   "retrieved_at": "2026-10-21T07:36:31Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 135,
@@ -8811,12 +8819,12 @@
    "name": "E QM5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هونگچی/590/هونگچی-E-QM5",
-   "retrieved_at": "2026-10-21T07:28:27Z",
+   "retrieved_at": "2026-10-21T08:24:43Z",
    "specs": {
     "power_hp": 190,
     "torque_nm": 320,
     "transmission": "تکسرعته",
-    "fuel": "بنزین",
+    "fuel": "برقی",
     "body": "سدان",
     "weight_kg": 1900
    }
@@ -8827,7 +8835,7 @@
    "name": "آزکارا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جیلی/592/جیلی-آزکارا",
-   "retrieved_at": "2026-10-21T07:28:29Z",
+   "retrieved_at": "2026-10-21T08:00:01Z",
    "specs": {
     "engine_cc": 1477,
     "power_hp": 190,
@@ -8844,12 +8852,12 @@
    "name": "ET5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/اسکای-ول/593/اسکای-ول-ET5",
-   "retrieved_at": "2026-10-21T07:28:30Z",
+   "retrieved_at": "2026-10-21T08:24:37Z",
    "specs": {
     "power_hp": 203,
     "torque_nm": 320,
     "transmission": "تکسرعته",
-    "fuel": "بنزین",
+    "fuel": "برقی",
     "body": "کراس اوور",
     "weight_kg": 1880
    }
@@ -8860,7 +8868,7 @@
    "name": "شاهین پلاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/594/شاهین-پلاس",
-   "retrieved_at": "2026-10-21T07:28:32Z",
+   "retrieved_at": "2026-10-21T08:00:44Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 115,
@@ -8877,7 +8885,7 @@
    "name": "TXL",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/اکستریم/595/اکستریم-TXL",
-   "retrieved_at": "2026-10-21T07:28:33Z",
+   "retrieved_at": "2026-10-21T08:00:54Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 261,
@@ -8894,7 +8902,7 @@
    "name": "RX",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/اکستریم/596/اکستریم-RX",
-   "retrieved_at": "2026-10-21T07:28:37Z",
+   "retrieved_at": "2026-10-21T08:00:47Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 261,
@@ -8911,7 +8919,7 @@
    "name": "تیگو 7 پرو مکس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فونیکس/597/تیگو-7-پرو-مکس",
-   "retrieved_at": "2026-10-21T07:28:35Z",
+   "retrieved_at": "2026-10-21T08:00:49Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 197,
@@ -8928,7 +8936,7 @@
    "name": "VX",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/اکستریم/598/اکستریم-VX",
-   "retrieved_at": "2026-10-21T07:28:40Z",
+   "retrieved_at": "2026-10-21T08:00:51Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 261,
@@ -8945,7 +8953,7 @@
    "name": "LX",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/اکستریم/599/اکستریم-LX",
-   "retrieved_at": "2026-10-21T07:28:41Z",
+   "retrieved_at": "2026-10-21T08:00:52Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 197,
@@ -8962,7 +8970,7 @@
    "name": "ویتارا اتوماتیک 2000",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سوزوکی/60/سوزوکی-ویتارا-اتوماتیک-2000",
-   "retrieved_at": "2026-10-21T07:11:05Z",
+   "retrieved_at": "2026-10-21T07:36:32Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 135,
@@ -8979,7 +8987,7 @@
    "name": "تیوولی اسپشیال",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/600/تیوولی-اسپشیال",
-   "retrieved_at": "2026-10-21T07:28:41Z",
+   "retrieved_at": "2026-10-21T08:01:01Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 163,
@@ -8996,7 +9004,7 @@
    "name": "کوییک GX",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/601/کوییک-GX",
-   "retrieved_at": "2026-10-21T07:28:43Z",
+   "retrieved_at": "2026-10-21T08:00:58Z",
    "specs": {
     "engine_cc": 1503,
     "power_hp": 91,
@@ -9013,7 +9021,7 @@
    "name": "کرولا 2023",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/602/تویوتا-کرولا-2023",
-   "retrieved_at": "2026-10-21T07:28:46Z",
+   "retrieved_at": "2026-10-21T08:00:55Z",
    "specs": {
     "engine_cc": 1197,
     "power_hp": 116,
@@ -9030,7 +9038,7 @@
    "name": "کیکس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/604/نیسان-کیکس",
-   "retrieved_at": "2026-10-21T07:28:47Z",
+   "retrieved_at": "2026-10-21T08:00:58Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 122,
@@ -9047,7 +9055,7 @@
    "name": "ایکس تریل 2023",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/605/نیسان-ایکس-تریل-2023",
-   "retrieved_at": "2026-10-21T07:28:49Z",
+   "retrieved_at": "2026-10-21T08:01:02Z",
    "specs": {
     "engine_cc": 2488,
     "power_hp": 181,
@@ -9064,7 +9072,7 @@
    "name": "سیلفی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/606/نیسان-سیلفی",
-   "retrieved_at": "2026-10-21T07:28:50Z",
+   "retrieved_at": "2026-10-21T08:01:02Z",
    "specs": {
     "engine_cc": 1198,
     "power_hp": 136,
@@ -9081,7 +9089,7 @@
    "name": "V Online",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ونوسیا/607/ونوسیا-V-Online",
-   "retrieved_at": "2026-10-21T07:28:52Z",
+   "retrieved_at": "2026-10-21T08:01:07Z",
    "specs": {
     "engine_cc": 1476,
     "power_hp": 160,
@@ -9098,11 +9106,11 @@
    "name": "J7 برقی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جک/608/جک-J7-برقی",
-   "retrieved_at": "2026-10-21T07:28:52Z",
+   "retrieved_at": "2026-10-21T08:24:38Z",
    "specs": {
     "power_hp": 190,
     "torque_nm": 340,
-    "fuel": "بنزین",
+    "fuel": "برقی",
     "body": "سدان",
     "weight_kg": 1650
    }
@@ -9113,7 +9121,7 @@
    "name": "وستا اسپرت",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لادا/609/لادا-وستا-اسپرت",
-   "retrieved_at": "2026-10-21T07:28:59Z",
+   "retrieved_at": "2026-10-21T08:01:07Z",
    "specs": {
     "engine_cc": 1774,
     "power_hp": 145,
@@ -9130,7 +9138,7 @@
    "name": "تندر 90 E0",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/61/تندر-90-E0",
-   "retrieved_at": "2026-10-21T07:11:17Z",
+   "retrieved_at": "2026-10-21T07:36:33Z",
    "specs": {
     "engine_cc": 1600,
     "power_hp": 105,
@@ -9147,7 +9155,7 @@
    "name": "سیاز",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سوزوکی/610/سوزوکی-سیاز",
-   "retrieved_at": "2026-10-21T07:28:56Z",
+   "retrieved_at": "2026-10-21T08:01:10Z",
    "specs": {
     "engine_cc": 1462,
     "power_hp": 103,
@@ -9164,7 +9172,7 @@
    "name": "گرانتا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لادا/611/لادا-گرانتا",
-   "retrieved_at": "2026-10-21T07:28:57Z",
+   "retrieved_at": "2026-10-21T08:01:09Z",
    "specs": {
     "engine_cc": 1596,
     "power_hp": 90,
@@ -9181,7 +9189,7 @@
    "name": "نیوا تراول",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لادا/612/لادا-نیوا-تراول",
-   "retrieved_at": "2026-10-21T07:28:58Z",
+   "retrieved_at": "2026-10-21T08:01:10Z",
    "specs": {
     "engine_cc": 1690,
     "power_hp": 80,
@@ -9198,7 +9206,7 @@
    "name": "جیمنی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سوزوکی/614/سوزوکی-جیمنی",
-   "retrieved_at": "2026-10-21T07:29:02Z",
+   "retrieved_at": "2026-10-21T08:01:54Z",
    "specs": {
     "engine_cc": 1462,
     "power_hp": 104,
@@ -9215,7 +9223,7 @@
    "name": "بالنو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سوزوکی/615/سوزوکی-بالنو",
-   "retrieved_at": "2026-10-21T07:29:03Z",
+   "retrieved_at": "2026-10-21T08:01:13Z",
    "specs": {
     "engine_cc": 1462,
     "power_hp": 105,
@@ -9232,7 +9240,7 @@
    "name": "7",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لوکانو/617/لوکانو-7",
-   "retrieved_at": "2026-10-21T07:29:54Z",
+   "retrieved_at": "2026-10-21T08:01:13Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 197,
@@ -9249,7 +9257,7 @@
    "name": "تیارا پرایم",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مکث-موتور/618/تیارا-پرایم",
-   "retrieved_at": "2026-10-21T07:29:07Z",
+   "retrieved_at": "2026-10-21T08:01:57Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 188,
@@ -9266,7 +9274,7 @@
    "name": "اکسنت 2023",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/619/هیوندای-اکسنت-2023",
-   "retrieved_at": "2026-10-21T07:29:09Z",
+   "retrieved_at": "2026-10-21T08:01:54Z",
    "specs": {
     "engine_cc": 1591,
     "power_hp": 121,
@@ -9283,7 +9291,7 @@
    "name": "ES350 3500",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لکسوس/62/لکسوس-ES350-3500",
-   "retrieved_at": "2026-10-21T07:11:07Z",
+   "retrieved_at": "2026-10-21T07:36:34Z",
    "specs": {
     "engine_cc": 3500,
     "power_hp": 272,
@@ -9300,7 +9308,7 @@
    "name": "وزل",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هوندا/620/هوندا-وزل",
-   "retrieved_at": "2026-10-21T07:29:11Z",
+   "retrieved_at": "2026-10-21T08:01:56Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 124,
@@ -9317,7 +9325,7 @@
    "name": "استار",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ونوسیا/622/ونوسیا-استار",
-   "retrieved_at": "2026-10-21T07:29:13Z",
+   "retrieved_at": "2026-10-21T08:01:57Z",
    "specs": {
     "engine_cc": 1480,
     "power_hp": 188,
@@ -9334,12 +9342,12 @@
    "name": "D60EV پلاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ونوسیا/623/ونوسیا-D60EV-پلاس",
-   "retrieved_at": "2026-10-21T07:29:19Z",
+   "retrieved_at": "2026-10-21T08:24:40Z",
    "specs": {
     "power_hp": 161,
     "torque_nm": 280,
     "transmission": "تکسرعته",
-    "fuel": "بنزین",
+    "fuel": "برقی",
     "body": "سدان",
     "weight_kg": 1540
    }
@@ -9350,7 +9358,7 @@
    "name": "D60 پلاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ونوسیا/624/ونوسیا-D60-پلاس",
-   "retrieved_at": "2026-10-21T07:29:16Z",
+   "retrieved_at": "2026-10-21T08:02:00Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 120,
@@ -9367,13 +9375,13 @@
    "name": "لوین هیبرید",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/625/تویوتا-لوین-هیبرید",
-   "retrieved_at": "2026-10-21T07:29:58Z",
+   "retrieved_at": "2026-10-21T08:24:52Z",
    "specs": {
     "engine_cc": 1798,
     "power_hp": 140,
     "torque_nm": 142,
     "transmission": "CVT",
-    "fuel": "بنزین",
+    "fuel": "هیبرید",
     "body": "سدان",
     "weight_kg": 1420
    }
@@ -9384,7 +9392,7 @@
    "name": "کمری 2023",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/626/تویوتا-کمری-2023",
-   "retrieved_at": "2026-10-21T07:29:31Z",
+   "retrieved_at": "2026-10-21T08:02:01Z",
    "specs": {
     "engine_cc": 2487,
     "power_hp": 215,
@@ -9401,7 +9409,7 @@
    "name": "هایلندر",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/627/تویوتا-هایلندر",
-   "retrieved_at": "2026-10-21T07:29:27Z",
+   "retrieved_at": "2026-10-21T08:02:03Z",
    "specs": {
     "engine_cc": 2487,
     "power_hp": 242,
@@ -9418,7 +9426,7 @@
    "name": "سانی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/628/نیسان-سانی",
-   "retrieved_at": "2026-10-21T07:29:30Z",
+   "retrieved_at": "2026-10-21T08:02:44Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 108,
@@ -9435,7 +9443,7 @@
    "name": "توسان 2023",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/629/هیوندای-توسان-2023",
-   "retrieved_at": "2026-10-21T07:29:33Z",
+   "retrieved_at": "2026-10-21T08:02:04Z",
    "specs": {
     "engine_cc": 1999,
     "power_hp": 154,
@@ -9452,7 +9460,7 @@
    "name": "GS460",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لکسوس/63/لکسوس-GS460",
-   "retrieved_at": "2026-10-21T07:11:07Z",
+   "retrieved_at": "2026-10-21T07:36:34Z",
    "specs": {
     "engine_cc": 4600,
     "power_hp": 357,
@@ -9469,7 +9477,7 @@
    "name": "QM6",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سامسونگ/630/سامسونگ-QM6",
-   "retrieved_at": "2026-10-21T07:29:36Z",
+   "retrieved_at": "2026-10-21T08:02:06Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 150,
@@ -9486,7 +9494,7 @@
    "name": "XM3",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سامسونگ/631/سامسونگ-XM3",
-   "retrieved_at": "2026-10-21T07:29:41Z",
+   "retrieved_at": "2026-10-21T08:02:08Z",
    "specs": {
     "engine_cc": 1600,
     "power_hp": 142,
@@ -9502,7 +9510,7 @@
    "name": "لوین توربو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/632/تویوتا-لوین-توربو",
-   "retrieved_at": "2026-10-21T07:29:41Z",
+   "retrieved_at": "2026-10-21T08:02:14Z",
    "specs": {
     "engine_cc": 1197,
     "power_hp": 116,
@@ -9519,7 +9527,7 @@
    "name": "قشقایی 2023",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/633/نیسان-قشقایی-2023",
-   "retrieved_at": "2026-10-21T07:29:46Z",
+   "retrieved_at": "2026-10-21T08:03:10Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 139,
@@ -9536,7 +9544,7 @@
    "name": "تیدا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/634/نیسان-تیدا",
-   "retrieved_at": "2026-10-21T07:29:46Z",
+   "retrieved_at": "2026-10-21T08:03:11Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 122,
@@ -9552,7 +9560,7 @@
    "name": "L7 پلاس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تیگارد/635/تیگارد-L7-پلاس",
-   "retrieved_at": "2026-10-21T07:29:49Z",
+   "retrieved_at": "2026-10-21T08:03:11Z",
    "specs": {
     "engine_cc": 2400,
     "power_hp": 150,
@@ -9568,7 +9576,7 @@
    "name": "BJ60",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بایک/636/بایک-BJ60",
-   "retrieved_at": "2026-10-21T07:29:52Z",
+   "retrieved_at": "2026-10-21T08:03:12Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 267,
@@ -9585,7 +9593,7 @@
    "name": "سیلفی 1600",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/637/نیسان-سیلفی-1600",
-   "retrieved_at": "2026-10-21T07:29:54Z",
+   "retrieved_at": "2026-10-21T08:03:16Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 135,
@@ -9602,7 +9610,7 @@
    "name": "جیمنی 5 در",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سوزوکی/638/سوزوکی-جیمنی-5-در",
-   "retrieved_at": "2026-10-21T07:30:00Z",
+   "retrieved_at": "2026-10-21T08:03:15Z",
    "specs": {
     "engine_cc": 1500,
     "power_hp": 101,
@@ -9619,13 +9627,13 @@
    "name": "گرند ویتارا هیبرید",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سوزوکی/639/سوزوکی-گرند-ویتارا-هیبرید",
-   "retrieved_at": "2026-10-21T07:30:01Z",
+   "retrieved_at": "2026-10-21T08:24:44Z",
    "specs": {
     "engine_cc": 1496,
     "power_hp": 102,
     "torque_nm": 137,
     "transmission": "اتوماتیک",
-    "fuel": "بنزین",
+    "fuel": "هیبرید",
     "body": "کراس اوور",
     "weight_kg": 1270
    }
@@ -9636,7 +9644,7 @@
    "name": "یاریس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/64/تویوتا-یاریس",
-   "retrieved_at": "2026-10-21T07:11:08Z",
+   "retrieved_at": "2026-10-21T07:36:35Z",
    "specs": {
     "engine_cc": 1298,
     "power_hp": 87,
@@ -9653,7 +9661,7 @@
    "name": "فرانکس",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سوزوکی/640/سوزوکی-فرانکس",
-   "retrieved_at": "2026-10-21T07:30:01Z",
+   "retrieved_at": "2026-10-21T08:05:32Z",
    "specs": {
     "engine_cc": 1462,
     "power_hp": 101,
@@ -9670,10 +9678,11 @@
    "name": "Q4 e tron",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/آئودی/641/آئودی-Q4-e-tron",
-   "retrieved_at": "2026-10-21T07:30:04Z",
+   "retrieved_at": "2026-10-21T08:24:46Z",
    "specs": {
     "power_hp": 313,
     "transmission": "تکسرعته",
+    "fuel": "برقی",
     "body": "کراس اوور",
     "weight_kg": 2255
    }
@@ -9684,7 +9693,7 @@
    "name": "eRX5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رووی/642/رووی-eRX5",
-   "retrieved_at": "2026-10-21T07:30:04Z",
+   "retrieved_at": "2026-10-21T08:03:23Z",
    "specs": {
     "engine_cc": 1496,
     "power_hp": 241,
@@ -9701,7 +9710,7 @@
    "name": "300",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تانک/643/تانک-300",
-   "retrieved_at": "2026-10-21T07:30:04Z",
+   "retrieved_at": "2026-10-21T08:04:06Z",
    "specs": {
     "engine_cc": 1967,
     "power_hp": 227,
@@ -9718,7 +9727,7 @@
    "name": "موسو خان",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سانگ-یانگ/644/سانگ-یانگ-موسو-خان",
-   "retrieved_at": "2026-10-21T07:30:10Z",
+   "retrieved_at": "2026-10-21T08:04:37Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 222,
@@ -9735,13 +9744,13 @@
    "name": "شاین مکس هیبرید",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/دانگ-فنگ/645/دانگ-فنگ-شاین-مکس-هیبرید",
-   "retrieved_at": "2026-10-21T07:30:15Z",
+   "retrieved_at": "2026-10-21T08:24:48Z",
    "specs": {
     "engine_cc": 1476,
     "power_hp": 174,
     "torque_nm": 300,
     "transmission": "CVT",
-    "fuel": "بنزین",
+    "fuel": "هیبرید",
     "body": "سدان",
     "weight_kg": 1560
    }
@@ -9752,13 +9761,13 @@
    "name": "سانگ پلاس هیبرید",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-وای-دی/646/بی-وای-دی-سانگ-پلاس-هیبرید",
-   "retrieved_at": "2026-10-21T07:31:03Z",
+   "retrieved_at": "2026-10-21T08:24:50Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 287,
     "torque_nm": 126,
     "transmission": "CVT",
-    "fuel": "بنزین",
+    "fuel": "هیبرید",
     "body": "کراس اوور",
     "weight_kg": 1770
    }
@@ -9769,7 +9778,7 @@
    "name": "سیتی",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هوندا/647/هوندا-سیتی",
-   "retrieved_at": "2026-10-21T07:30:19Z",
+   "retrieved_at": "2026-10-21T08:05:16Z",
    "specs": {
     "engine_cc": 1497,
     "power_hp": 121,
@@ -9786,7 +9795,7 @@
    "name": "کیوآن A05",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/چانگان/648/چانگان-کیوآن-A05",
-   "retrieved_at": "2026-10-21T07:31:15Z",
+   "retrieved_at": "2026-10-21T08:04:43Z",
    "specs": {
     "engine_cc": 1493,
     "power_hp": 110,
@@ -9803,7 +9812,7 @@
    "name": "تراولر T2",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/جتور/649/جتور-تراولر-T2",
-   "retrieved_at": "2026-10-21T07:30:59Z",
+   "retrieved_at": "2026-10-21T08:05:17Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 597,
@@ -9820,7 +9829,7 @@
    "name": "206SD V1",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/65/پژو-206SD-V1",
-   "retrieved_at": "2026-10-21T07:11:09Z",
+   "retrieved_at": "2026-10-21T07:36:39Z",
    "specs": {
     "engine_cc": 1600,
     "power_hp": 110,
@@ -9837,7 +9846,7 @@
    "name": "ترا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مانیان/650/مانیان-ترا",
-   "retrieved_at": "2026-10-21T07:30:25Z",
+   "retrieved_at": "2026-10-21T08:05:19Z",
    "specs": {
     "engine_cc": 1997,
     "power_hp": 228,
@@ -9854,12 +9863,12 @@
    "name": "Q5 e tron",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/آئودی/652/آئودی-Q5-e-tron",
-   "retrieved_at": "2026-10-21T07:30:28Z",
+   "retrieved_at": "2026-10-21T08:24:52Z",
    "specs": {
     "power_hp": 204,
     "torque_nm": 310,
     "transmission": "تکسرعته",
-    "fuel": "بنزین",
+    "fuel": "برقی",
     "body": "کراس اوور",
     "weight_kg": 2325
    }
@@ -9870,11 +9879,11 @@
    "name": "ENS1",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هوندا/653/هوندا-ENS1",
-   "retrieved_at": "2026-10-21T07:30:32Z",
+   "retrieved_at": "2026-10-21T08:25:12Z",
    "specs": {
     "power_hp": 201,
     "transmission": "تکسرعته",
-    "fuel": "بنزین",
+    "fuel": "برقی",
     "body": "کراس اوور",
     "weight_kg": 1679
    }
@@ -9885,13 +9894,13 @@
    "name": "H6 هیبرید",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هاوال/654/هاوال-H6-هیبرید",
-   "retrieved_at": "2026-10-21T07:30:39Z",
+   "retrieved_at": "2026-10-21T08:24:56Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 174,
     "torque_nm": 230,
     "transmission": "DHT",
-    "fuel": "بنزین",
+    "fuel": "هیبرید",
     "body": "کراس اوور",
     "weight_kg": 1720
    }
@@ -9902,11 +9911,11 @@
    "name": "ID4 Crozz",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فولکس-واگن/655/فولکس-واگن-ID4-Crozz",
-   "retrieved_at": "2026-10-21T07:30:43Z",
+   "retrieved_at": "2026-10-21T08:24:56Z",
    "specs": {
     "power_hp": 168,
     "transmission": "تکسرعته",
-    "fuel": "بنزین",
+    "fuel": "برقی",
     "body": "کراس اوور",
     "weight_kg": 1945
    }
@@ -9917,7 +9926,7 @@
    "name": "C300",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مارس/656/مارس-C300",
-   "retrieved_at": "2026-10-21T07:30:46Z",
+   "retrieved_at": "2026-10-21T08:05:29Z",
    "specs": {
     "engine_cc": 1476,
     "power_hp": 190,
@@ -9934,7 +9943,7 @@
    "name": "موکا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/اپل/657/اپل-موکا",
-   "retrieved_at": "2026-10-21T07:30:50Z",
+   "retrieved_at": "2026-10-21T08:05:31Z",
    "specs": {
     "engine_cc": 1200,
     "power_hp": 130,
@@ -9950,7 +9959,7 @@
    "name": "کورسا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/اپل/658/اپل-کورسا",
-   "retrieved_at": "2026-10-21T07:30:54Z",
+   "retrieved_at": "2026-10-21T08:05:32Z",
    "specs": {
     "engine_cc": 1199,
     "power_hp": 100,
@@ -9967,13 +9976,13 @@
    "name": "HR V هیبرید",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هوندا/659/هوندا-HR-V-هیبرید",
-   "retrieved_at": "2026-10-21T07:31:06Z",
+   "retrieved_at": "2026-10-21T08:24:57Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 237,
     "torque_nm": 131,
     "transmission": "CVT",
-    "fuel": "بنزین",
+    "fuel": "هیبرید",
     "body": "کراس اوور",
     "weight_kg": 1452
    }
@@ -9984,7 +9993,7 @@
    "name": "206SD V2",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پژو/66/پژو-206SD-V2",
-   "retrieved_at": "2026-10-21T07:11:13Z",
+   "retrieved_at": "2026-10-21T07:36:37Z",
    "specs": {
     "engine_cc": 1587,
     "power_hp": 110,
@@ -10001,7 +10010,7 @@
    "name": "CLK350",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/67/مرسدس-بنز-CLK350",
-   "retrieved_at": "2026-10-21T07:11:11Z",
+   "retrieved_at": "2026-10-21T07:36:37Z",
    "specs": {
     "engine_cc": 3500,
     "power_hp": 272,
@@ -10017,7 +10026,7 @@
    "name": "ب ام و 330i کوپه",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/68/ب-ام-و-330i-کوپه",
-   "retrieved_at": "2026-10-21T07:11:35Z",
+   "retrieved_at": "2026-10-21T07:36:38Z",
    "specs": {
     "engine_cc": 3000,
     "power_hp": 272,
@@ -10034,7 +10043,7 @@
    "name": "ب ام و 630i کروک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/69/ب-ام-و-630i-کروک",
-   "retrieved_at": "2026-10-21T07:11:15Z",
+   "retrieved_at": "2026-10-21T07:36:43Z",
    "specs": {
     "engine_cc": 3000,
     "power_hp": 272,
@@ -10051,7 +10060,7 @@
    "name": "ماکسیما اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/7/نیسان-ماکسیما-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:09:47Z",
+   "retrieved_at": "2026-10-21T07:34:22Z",
    "specs": {
     "engine_cc": 3000,
     "power_hp": 227,
@@ -10068,7 +10077,7 @@
    "name": "ب ام و X3 3 0si",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/بی-ام-و/70/ب-ام-و-X3-3-0si",
-   "retrieved_at": "2026-10-21T07:11:19Z",
+   "retrieved_at": "2026-10-21T07:36:44Z",
    "specs": {
     "engine_cc": 2996,
     "power_hp": 272,
@@ -10084,7 +10093,7 @@
    "name": "C350",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/مرسدس-بنز/71/مرسدس-بنز-C350",
-   "retrieved_at": "2026-10-21T07:11:19Z",
+   "retrieved_at": "2026-10-21T07:36:42Z",
    "specs": {
     "engine_cc": 3500,
     "power_hp": 272,
@@ -10101,7 +10110,7 @@
    "name": "جنسیس کوپه فیس قدیم",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/72/هیوندای-جنسیس-کوپه-فیس-قدیم",
-   "retrieved_at": "2026-10-21T07:11:21Z",
+   "retrieved_at": "2026-10-21T07:36:48Z",
    "specs": {
     "engine_cc": 3800,
     "power_hp": 306,
@@ -10118,7 +10127,7 @@
    "name": "سمند سورن ELX",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/ایران-خودرو/73/سمند-سورن-ELX",
-   "retrieved_at": "2026-10-21T07:11:23Z",
+   "retrieved_at": "2026-10-21T07:36:53Z",
    "specs": {
     "engine_cc": 1650,
     "power_hp": 115,
@@ -10134,7 +10143,7 @@
    "name": "RX350",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لکسوس/74/لکسوس-RX350",
-   "retrieved_at": "2026-10-21T07:11:24Z",
+   "retrieved_at": "2026-10-21T07:36:53Z",
    "specs": {
     "engine_cc": 3500,
     "power_hp": 275,
@@ -10151,7 +10160,7 @@
    "name": "یاریس هاچ بک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/75/تویوتا-یاریس-هاچ-بک",
-   "retrieved_at": "2026-10-21T07:12:10Z",
+   "retrieved_at": "2026-10-21T07:36:53Z",
    "specs": {
     "engine_cc": 1300,
     "power_hp": 84,
@@ -10168,7 +10177,7 @@
    "name": "کرولا Xli 1 8",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/76/تویوتا-کرولا-Xli-1-8",
-   "retrieved_at": "2026-10-21T07:11:28Z",
+   "retrieved_at": "2026-10-21T07:37:20Z",
    "specs": {
     "engine_cc": 1794,
     "power_hp": 130,
@@ -10185,7 +10194,7 @@
    "name": "GEN2",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پروتون/77/-پروتون-GEN2",
-   "retrieved_at": "2026-10-21T07:11:30Z",
+   "retrieved_at": "2026-10-21T07:37:08Z",
    "specs": {
     "engine_cc": 1600,
     "power_hp": 110,
@@ -10202,7 +10211,7 @@
    "name": "LS460L",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/لکسوس/78/لکسوس-LS460L",
-   "retrieved_at": "2026-10-21T07:11:31Z",
+   "retrieved_at": "2026-10-21T07:37:01Z",
    "specs": {
     "engine_cc": 4600,
     "power_hp": 380,
@@ -10219,7 +10228,7 @@
    "name": "گل",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/فولکس-واگن/79/فولکس-واگن-گل",
-   "retrieved_at": "2026-10-21T07:11:35Z",
+   "retrieved_at": "2026-10-21T07:37:09Z",
    "specs": {
     "engine_cc": 1800,
     "power_hp": 100,
@@ -10236,7 +10245,7 @@
    "name": "TT",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/آئودی/8/آئودی-TT",
-   "retrieved_at": "2026-10-21T07:09:46Z",
+   "retrieved_at": "2026-10-21T07:34:18Z",
    "specs": {
     "engine_cc": 1984,
     "power_hp": 211,
@@ -10253,7 +10262,7 @@
    "name": "کیا سراتو کوپ",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/80/کیا-سراتو-کوپ",
-   "retrieved_at": "2026-10-21T07:11:36Z",
+   "retrieved_at": "2026-10-21T07:37:09Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 156,
@@ -10270,7 +10279,7 @@
    "name": "کیا سورنتو XM",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/81/کیا-سورنتو-XM",
-   "retrieved_at": "2026-10-21T07:11:40Z",
+   "retrieved_at": "2026-10-21T07:37:13Z",
    "specs": {
     "engine_cc": 3500,
     "power_hp": 273,
@@ -10287,7 +10296,7 @@
    "name": "کمری GLX",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/82/تویوتا-کمری-GLX",
-   "retrieved_at": "2026-10-21T07:11:39Z",
+   "retrieved_at": "2026-10-21T07:37:13Z",
    "specs": {
     "engine_cc": 2362,
     "power_hp": 157,
@@ -10303,7 +10312,7 @@
    "name": "آریون",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/83/تویوتا-آریون",
-   "retrieved_at": "2026-10-21T07:11:41Z",
+   "retrieved_at": "2026-10-21T07:37:13Z",
    "specs": {
     "engine_cc": 3456,
     "power_hp": 268,
@@ -10320,7 +10329,7 @@
    "name": "RAV4 فیس قدیم",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/84/تویوتا-RAV4-فیس-قدیم",
-   "retrieved_at": "2026-10-21T07:11:45Z",
+   "retrieved_at": "2026-10-21T07:37:16Z",
    "specs": {
     "engine_cc": 2362,
     "power_hp": 179,
@@ -10337,7 +10346,7 @@
    "name": "لندکروز GXR",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/تویوتا/85/تویوتا-لندکروز-GXR",
-   "retrieved_at": "2026-10-21T07:12:04Z",
+   "retrieved_at": "2026-10-21T07:37:16Z",
    "specs": {
     "engine_cc": 3956,
     "power_hp": 240,
@@ -10354,7 +10363,7 @@
    "name": "i30",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/86/هیوندای-i30",
-   "retrieved_at": "2026-10-21T07:11:45Z",
+   "retrieved_at": "2026-10-21T07:37:16Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 143,
@@ -10371,7 +10380,7 @@
    "name": "سنتافه",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/87/هیوندای-سنتافه",
-   "retrieved_at": "2026-10-21T07:11:49Z",
+   "retrieved_at": "2026-10-21T07:37:18Z",
    "specs": {
     "engine_cc": 3500,
     "power_hp": 280,
@@ -10388,7 +10397,7 @@
    "name": "ix55",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/هیوندای/88/هیوندای-ix55",
-   "retrieved_at": "2026-10-21T07:11:51Z",
+   "retrieved_at": "2026-10-21T07:37:19Z",
    "specs": {
     "engine_cc": 3800,
     "power_hp": 260,
@@ -10405,7 +10414,7 @@
    "name": "کیا سراتو",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/89/کیا-سراتو",
-   "retrieved_at": "2026-10-21T07:11:53Z",
+   "retrieved_at": "2026-10-21T07:37:20Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 154,
@@ -10422,7 +10431,7 @@
    "name": "GEN2 اتوماتیک",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/پروتون/9/پروتون-GEN2-اتوماتیک",
-   "retrieved_at": "2026-10-21T07:09:48Z",
+   "retrieved_at": "2026-10-21T07:34:19Z",
    "specs": {
     "engine_cc": 1600,
     "power_hp": 110,
@@ -10439,7 +10448,7 @@
    "name": "تندر 90 E1",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/90/تندر-90-E1",
-   "retrieved_at": "2026-10-21T07:11:58Z",
+   "retrieved_at": "2026-10-21T07:37:22Z",
    "specs": {
     "engine_cc": 1600,
     "power_hp": 105,
@@ -10456,7 +10465,7 @@
    "name": "تندر 90 E2",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/91/تندر-90-E2",
-   "retrieved_at": "2026-10-21T07:11:59Z",
+   "retrieved_at": "2026-10-21T07:37:30Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 105,
@@ -10473,7 +10482,7 @@
    "name": "مگان 1600",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/92/رنو-مگان-1600",
-   "retrieved_at": "2026-10-21T07:12:03Z",
+   "retrieved_at": "2026-10-21T07:37:29Z",
    "specs": {
     "engine_cc": 1598,
     "power_hp": 115,
@@ -10490,7 +10499,7 @@
    "name": "مگان 2000",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/رنو/93/رنو-مگان-2000",
-   "retrieved_at": "2026-10-21T07:12:13Z",
+   "retrieved_at": "2026-10-21T07:37:32Z",
    "specs": {
     "engine_cc": 1998,
     "power_hp": 136,
@@ -10507,7 +10516,7 @@
    "name": "رونیز",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/نیسان/94/نیسان-رونیز",
-   "retrieved_at": "2026-10-21T07:12:08Z",
+   "retrieved_at": "2026-10-21T07:37:32Z",
    "specs": {
     "engine_cc": 2400,
     "power_hp": 160,
@@ -10524,7 +10533,7 @@
    "name": "پراید صبا",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/95/پراید-صبا",
-   "retrieved_at": "2026-10-21T07:12:10Z",
+   "retrieved_at": "2026-10-21T07:37:33Z",
    "specs": {
     "engine_cc": 1323,
     "power_hp": 63,
@@ -10540,7 +10549,7 @@
    "name": "پراید 141",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/96/پراید-141",
-   "retrieved_at": "2026-10-21T07:12:15Z",
+   "retrieved_at": "2026-10-21T07:37:33Z",
    "specs": {
     "engine_cc": 1323,
     "power_hp": 63,
@@ -10555,7 +10564,7 @@
    "name": "پراید 132",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سایپا/97/پراید-132",
-   "retrieved_at": "2026-10-21T07:12:15Z",
+   "retrieved_at": "2026-10-21T07:37:53Z",
    "specs": {
     "engine_cc": 1323,
     "power_hp": 52,
@@ -10571,7 +10580,7 @@
    "name": "کیا ریو LS",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/كیا/98/کیا-ریو-LS",
-   "retrieved_at": "2026-10-21T07:12:16Z",
+   "retrieved_at": "2026-10-21T07:37:54Z",
    "specs": {
     "engine_cc": 1500,
     "power_hp": 97,
@@ -10588,7 +10597,7 @@
    "name": "زانتیا SX2000",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/سیتروئن/99/سیتروئن-زانتیا-SX2000",
-   "retrieved_at": "2026-10-21T07:12:21Z",
+   "retrieved_at": "2026-10-21T07:37:58Z",
    "specs": {
     "engine_cc": 2000,
     "power_hp": 135,
@@ -10604,7 +10613,7 @@
    "name": "A5",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/KMC/591/KMC-A5",
-   "retrieved_at": "2026-10-21T07:28:27Z",
+   "retrieved_at": "2026-10-21T08:00:46Z",
    "specs": {
     "engine_cc": 1499,
     "power_hp": 137,
@@ -10621,7 +10630,7 @@
    "name": "JS6",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/KMC/603/KMC-JS6",
-   "retrieved_at": "2026-10-21T07:28:52Z",
+   "retrieved_at": "2026-10-21T08:01:06Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 204,
@@ -10638,7 +10647,7 @@
    "name": "G01",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/SWM/463/SWM-G01",
-   "retrieved_at": "2026-10-21T07:24:04Z",
+   "retrieved_at": "2026-10-21T07:54:30Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 155,
@@ -10655,7 +10664,7 @@
    "name": "G01 F",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/SWM/464/SWM-G01-F",
-   "retrieved_at": "2026-10-21T07:24:04Z",
+   "retrieved_at": "2026-10-21T07:54:21Z",
    "specs": {
     "engine_cc": 1498,
     "power_hp": 155,
@@ -10672,7 +10681,7 @@
    "name": "G05",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/SWM/472/SWM-G05",
-   "retrieved_at": "2026-10-21T07:24:18Z",
+   "retrieved_at": "2026-10-21T07:55:14Z",
    "specs": {
     "engine_cc": 1500,
     "power_hp": 156,
@@ -10689,7 +10698,7 @@
    "name": "U75 Plus",
    "chain": null,
    "source_url": "https://www.khodrobank.com/cars/VGV/574/VGV-U75-Plus",
-   "retrieved_at": "2026-10-21T07:28:06Z",
+   "retrieved_at": "2026-10-21T07:59:42Z",
    "specs": {
     "engine_cc": 1967,
     "power_hp": 224,
