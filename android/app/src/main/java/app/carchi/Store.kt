@@ -6,6 +6,12 @@ import kotlinx.serialization.json.Json
 import java.io.File
 import java.io.FileOutputStream
 
+/** نسخه فعلی فایل داده؛ با هر تغییر ناسازگار یکی بالا می‌رود. */
+const val CURRENT_SCHEMA = 3
+
+/** شناسه مدل برای خودروهایی که در کاتالوگ نیستند. */
+const val CUSTOM_MODEL_ID = "custom"
+
 @Serializable
 data class Car(
     val id: String = "car1",
@@ -13,19 +19,50 @@ data class Car(
     val year: Int,
     val km: Int,
     val startedAt: Long,
-)
+    /** فقط وقتی [modelId] برابر [CUSTOM_MODEL_ID] است پر می‌شود. */
+    val customBrand: String = "",
+    val customModel: String = "",
+) {
+    val isCustom: Boolean get() = modelId == CUSTOM_MODEL_ID
+}
 
 @Serializable
 data class Service(val km: Int, val date: Long)
 
 @Serializable
 data class Event(
-    val partId: String,
     val km: Int,
     val date: Long,
+    /** برای رکورد دستی می‌تواند خالی باشد و [title] جای آن را بگیرد. */
+    val partId: String? = null,
     val cost: Int = 0,
+    /** done | fix | manual */
     val type: String = "done",
+    val id: String = "",
+    val title: String? = null,
+    val note: String? = null,
 )
+
+/** عنوان قابل‌نمایش رکورد؛ رکورد دستی ممکن است فقط عنوان آزاد داشته باشد. */
+fun Event.displayTitle(catalog: Catalog): String =
+    title?.takeIf { it.isNotBlank() }
+        ?: partId?.let { catalog.part(it)?.name }
+        ?: "سرویس"
+
+/** عنوان خودرو برای مدل کاتالوگی یا خودروی دستی. */
+fun Car.displayName(model: ModelSpec?): String {
+    if (model != null) {
+        return listOf(model.brand, model.name)
+            .filter { it.isNotBlank() }
+            .joinToString(" ")
+    }
+    return listOf(customBrand, customModel)
+        .filter { it.isNotBlank() }
+        .joinToString(" ")
+        .ifBlank { "خودروی من" }
+}
+
+fun newEventId(): String = "ev-${java.util.UUID.randomUUID()}"
 
 /** تنظیمات یادآوری؛ کاملاً در اختیار کاربر. */
 @Serializable
@@ -47,7 +84,7 @@ data class IntervalOverride(
 
 @Serializable
 data class AppState(
-    val schema: Int = 2,
+    val schema: Int = CURRENT_SCHEMA,
     val car: Car? = null,
     val services: Map<String, Service> = emptyMap(),
     val events: List<Event> = emptyList(),
@@ -165,16 +202,30 @@ class Store(context: Context) {
 
     /** مهاجرت فقط رو‌به‌جلو. نسخه ناشناس را دست نمی‌زنیم. */
     private fun migrate(old: AppState): AppState {
-        if (old.schema > 2) {
+        if (old.schema > CURRENT_SCHEMA) {
             readOnly = true
             return old
         }
-        // «فرض اول» یک جزئیات داخلی بود؛ در تاریخچه کاربر جایی ندارد.
-        val next = old.copy(
-            schema = 2,
-            events = old.events.filterNot { it.type == "baseline" },
-        )
+        val next = migratedState(old)
         if (next != old) migrated = true
         return next
     }
+}
+
+/**
+ * تبدیل خالص state قدیمی به نسخه فعلی:
+ * - «فرض اول» یک جزئیات داخلی بود؛ در تاریخچه کاربر جایی ندارد.
+ * - رکوردهای قدیمی شناسه نداشتند؛ شناسه پایدار می‌سازیم تا فهرست‌ها کلید داشته باشند.
+ */
+fun migratedState(old: AppState): AppState {
+    val events = old.events
+        .filterNot { it.type == "baseline" }
+        .mapIndexed { index, event ->
+            if (event.id.isNotBlank()) {
+                event
+            } else {
+                event.copy(id = "e-${event.date}-${event.km}-${event.partId ?: "manual"}-$index")
+            }
+        }
+    return old.copy(schema = CURRENT_SCHEMA, events = events)
 }

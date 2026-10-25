@@ -45,7 +45,22 @@ sealed interface Sheet {
     data class Fix(val id: String) : Sheet
     data class Interval(val id: String) : Sheet
     data object Reminder : Sheet
+    /** ثبت سرویس با تاریخ، هزینه و یادداشت؛ [partId] خالی یعنی عنوان آزاد. */
+    data class AddRecord(val partId: String? = null) : Sheet
 }
+
+/** ورودی فرم ثبت سرویس دستی. */
+data class RecordDraft(
+    val partId: String?,
+    val title: String?,
+    val km: Int,
+    val date: Long,
+    val cost: Int,
+    val note: String?,
+    val markAsLast: Boolean,
+)
+
+private const val DAY_MS = 86_400_000L
 
 @Composable
 private fun SheetColumn(content: @Composable ColumnScope.() -> Unit) {
@@ -107,6 +122,7 @@ fun PartSheet(
     manualUrl: String?,
     manualTitle: String?,
     onDone: () -> Unit,
+    onAddRecord: () -> Unit,
     onFix: () -> Unit,
     onInterval: () -> Unit,
 ) {
@@ -179,6 +195,8 @@ fun PartSheet(
         Spacer(Modifier.height(16.dp))
         PrimaryButton("انجام شد", onDone)
         Spacer(Modifier.height(8.dp))
+        ActionTile("ثبت با تاریخ، هزینه و یادداشت", onClick = onAddRecord)
+        Spacer(Modifier.height(8.dp))
         ActionTile("آخرین سرویس را اصلاح کن", onClick = onFix)
         Spacer(Modifier.height(8.dp))
         ActionTile("تنظیم بازه تعویض", onClick = onInterval)
@@ -228,6 +246,157 @@ fun DoneSheet(currentKm: Int, onSave: (Int, Int) -> Unit) {
                         error = "کمتر از کیلومتر فعلی است. اگر مطمئنی دوباره بزن."
                     }
                     else -> onSave(parsedKm, parseNumber(cost) ?: 0)
+                }
+            },
+        )
+    }
+}
+
+/* ---------------- ثبت سرویس دستی ---------------- */
+
+@Composable
+fun AddRecordSheet(
+    parts: List<Part>,
+    initialPartId: String?,
+    currentKm: Int,
+    onSave: (RecordDraft) -> Unit,
+) {
+    val today = remember { todayJalali() }
+    val otherLabel = "سایر (عنوان آزاد)"
+    var partId by remember { mutableStateOf(initialPartId) }
+    var title by remember { mutableStateOf("") }
+    var km by remember { mutableStateOf(currentKm.toString()) }
+    var cost by remember { mutableStateOf("") }
+    var note by remember { mutableStateOf("") }
+    var markAsLast by remember { mutableStateOf(true) }
+    var date by remember { mutableStateOf(today) }
+    var error by remember { mutableStateOf<String?>(null) }
+
+    val selectedName = parts.firstOrNull { it.id == partId }?.name ?: otherLabel
+
+    fun setDate(year: Int = date.year, month: Int = date.month, day: Int = date.day) {
+        date = JalaliDate(year, month, day.coerceAtMost(daysInJalaliMonth(year, month)))
+        error = null
+    }
+
+    SheetColumn {
+        Text("ثبت سرویس", fontSize = 19.sp, fontWeight = FontWeight.Bold)
+        Spacer(Modifier.height(4.dp))
+        Text(
+            "این رکورد در تاریخچه با تگ «دستی» می‌ماند؛ وضعیت قطعه فقط وقتی به‌روز می‌شود که گزینه آخرین سرویس روشن باشد.",
+            fontSize = 12.sp,
+            color = Muted,
+        )
+        Spacer(Modifier.height(14.dp))
+
+        PickerField(
+            label = "قطعه",
+            value = selectedName,
+            options = parts.map { it.name } + otherLabel,
+            onSelect = { label ->
+                partId = parts.firstOrNull { it.name == label }?.id
+                error = null
+            },
+        )
+
+        if (partId == null) {
+            Spacer(Modifier.height(12.dp))
+            SearchField(
+                value = title,
+                onValueChange = { title = it; error = null },
+                label = "عنوان سرویس",
+                placeholder = "مثلاً تعمیر گیربکس یا تنظیم موتور",
+            )
+        }
+
+        Spacer(Modifier.height(12.dp))
+        Text("تاریخ", fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = Ink)
+        Spacer(Modifier.height(6.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            PickerField(
+                label = "روز",
+                value = date.day.fa(),
+                options = (1..daysInJalaliMonth(date.year, date.month)).map { it.fa() },
+                modifier = Modifier.weight(0.8f),
+                onSelect = { setDate(day = parseNumber(it) ?: date.day) },
+            )
+            PickerField(
+                label = "ماه",
+                value = JALALI_MONTHS[date.month - 1],
+                options = JALALI_MONTHS.toList(),
+                modifier = Modifier.weight(1.2f),
+                onSelect = { name ->
+                    val month = JALALI_MONTHS.indexOf(name) + 1
+                    if (month > 0) setDate(month = month)
+                },
+            )
+            PickerField(
+                label = "سال",
+                value = date.year.faYear(),
+                options = ((today.year - 15)..today.year).reversed().map { it.faYear() },
+                modifier = Modifier.weight(1f),
+                onSelect = { value -> parseNumber(value)?.let { setDate(year = it) } },
+            )
+        }
+
+        Spacer(Modifier.height(12.dp))
+        NumberField(
+            value = km,
+            onValueChange = { km = it; error = null },
+            label = "کیلومتر در زمان سرویس",
+        )
+        Spacer(Modifier.height(12.dp))
+        NumberField(
+            value = cost,
+            onValueChange = { cost = it },
+            label = "هزینه (اختیاری)",
+            placeholder = "تومان",
+        )
+        Spacer(Modifier.height(12.dp))
+        SearchField(
+            value = note,
+            onValueChange = { note = it },
+            label = "یادداشت (اختیاری)",
+            placeholder = "مثلاً روغن ۵W-30 از تعمیرگاه خیابان ولیعصر",
+        )
+
+        if (partId != null) {
+            Spacer(Modifier.height(6.dp))
+            SwitchRow(
+                title = "این آخرین سرویس این قطعه است",
+                subtitle = "وضعیت و موعد بعدی از همین رکورد حساب می‌شود.",
+                checked = markAsLast,
+                onCheckedChange = { markAsLast = it },
+            )
+        }
+
+        error?.let {
+            Spacer(Modifier.height(8.dp))
+            Text(it, color = OverColor, fontSize = 13.sp)
+        }
+
+        Spacer(Modifier.height(16.dp))
+        PrimaryButton(
+            text = "ذخیره رکورد",
+            onClick = {
+                val parsedKm = parseNumber(km)
+                val dateMs = jalaliToMillis(date.year, date.month, date.day)
+                when {
+                    partId == null && title.isBlank() -> error = "عنوان سرویس را بنویس"
+                    parsedKm == null -> error = "کیلومتر را درست وارد کن"
+                    dateMs == null -> error = "تاریخ معتبر نیست"
+                    dateMs > System.currentTimeMillis() + DAY_MS -> error = "تاریخ نمی‌تواند در آینده باشد"
+                    else -> onSave(
+                        RecordDraft(
+                            partId = partId,
+                            title = title.trim().ifBlank { null },
+                            km = parsedKm,
+                            date = dateMs,
+                            cost = parseNumber(cost) ?: 0,
+                            note = note.trim().ifBlank { null },
+                            markAsLast = markAsLast,
+                        ),
+                    )
                 }
             },
         )
@@ -549,6 +718,7 @@ private fun PreviewPartSheet() {
             manualUrl = previewCatalog.model("tara")?.manualUrl,
             manualTitle = previewCatalog.model("tara")?.manualTitle,
             onDone = {},
+            onAddRecord = {},
             onFix = {},
             onInterval = {},
         )
@@ -585,4 +755,17 @@ private fun PreviewReminderSheet() {
 @Composable
 private fun PreviewDoneSheet() {
     PreviewShell { DoneSheet(30000) { _, _ -> } }
+}
+
+@Preview(showBackground = true, backgroundColor = 0xFFF4F5F7, locale = "fa", widthDp = 400, heightDp = 900)
+@Composable
+private fun PreviewAddRecordSheet() {
+    PreviewShell {
+        AddRecordSheet(
+            parts = previewCatalog.parts,
+            initialPartId = "oil",
+            currentKm = 30000,
+            onSave = {},
+        )
+    }
 }

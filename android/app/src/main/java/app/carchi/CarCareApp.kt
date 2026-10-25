@@ -103,6 +103,7 @@ fun CarCareApp() {
                         readOnly = readOnly,
                         onTab = { tab = it },
                         onSheet = { sheet = it },
+                        onAddRecord = { sheet = Sheet.AddRecord() },
                         onOpenReminders = { sheet = Sheet.Reminder },
                         onExport = { uri ->
                             val ok = runCatching {
@@ -123,7 +124,7 @@ fun CarCareApp() {
                                     ?.use { it.readText() }
                             }.getOrNull()
                                 ?.let { store.decode(it) }
-                                ?.takeIf { it.schema <= 2 }
+                                ?.takeIf { it.schema <= CURRENT_SCHEMA }
                                 ?.let { alignCatalog(store.normalize(it), catalog) }
                                 ?.copy(lastNotified = emptyMap())
                             when {
@@ -173,6 +174,7 @@ fun CarCareApp() {
                                     manualUrl = model?.manualUrl,
                                     manualTitle = model?.manualTitle,
                                     onDone = { sheet = Sheet.Done(current.id) },
+                                    onAddRecord = { sheet = Sheet.AddRecord(current.id) },
                                     onFix = { sheet = Sheet.Fix(current.id) },
                                     onInterval = { sheet = Sheet.Interval(current.id) },
                                 )
@@ -186,12 +188,58 @@ fun CarCareApp() {
                                         state.copy(
                                             car = car!!.copy(km = maxOf(car.km, km)),
                                             services = state.services + (current.id to Service(km, now)),
-                                            events = state.events + Event(current.id, km, now, cost, "done"),
+                                            events = state.events + Event(
+                                                partId = current.id,
+                                                km = km,
+                                                date = now,
+                                                cost = cost,
+                                                type = "done",
+                                                id = newEventId(),
+                                            ),
                                         ),
                                     )
                                     if (ok) {
                                         sheet = null
                                         tab = 0
+                                    }
+                                },
+                            )
+
+                            is Sheet.AddRecord -> AddRecordSheet(
+                                parts = rowsFor(state, catalog).map { it.part },
+                                initialPartId = current.partId,
+                                currentKm = car?.km ?: 0,
+                                onSave = { draft ->
+                                    val c = car
+                                    if (c != null) {
+                                        var services = state.services
+                                        val pid = draft.partId
+                                        if (draft.markAsLast && pid != null) {
+                                            val existing = services[pid]
+                                            if (existing == null || draft.date >= existing.date) {
+                                                services = services + (pid to Service(draft.km, draft.date))
+                                            }
+                                        }
+                                        val ok = persist(
+                                            state.copy(
+                                                car = c.copy(km = maxOf(c.km, draft.km)),
+                                                services = services,
+                                                events = state.events + Event(
+                                                    partId = pid,
+                                                    km = draft.km,
+                                                    date = draft.date,
+                                                    cost = draft.cost,
+                                                    type = "manual",
+                                                    id = newEventId(),
+                                                    title = draft.title,
+                                                    note = draft.note,
+                                                ),
+                                            ),
+                                        )
+                                        if (ok) {
+                                            sheet = null
+                                            tab = 1
+                                        }
                                     }
                                 },
                             )
@@ -204,7 +252,13 @@ fun CarCareApp() {
                                     val ok = persist(
                                         state.copy(
                                             services = state.services + (current.id to Service(km, now)),
-                                            events = state.events + Event(current.id, km, now, 0, "fix"),
+                                            events = state.events + Event(
+                                                partId = current.id,
+                                                km = km,
+                                                date = now,
+                                                type = "fix",
+                                                id = newEventId(),
+                                            ),
                                         ),
                                     )
                                     if (ok) sheet = null
@@ -259,13 +313,14 @@ fun CarCareApp() {
                 }
 
                 pendingImport?.let { incoming ->
-                    val m = catalog.model(incoming.car?.modelId)
+                    val incomingCar = incoming.car
+                    val name = incomingCar?.displayName(catalog.model(incomingCar.modelId)).orEmpty()
                     AlertDialog(
                         onDismissRequest = { pendingImport = null },
                         title = { Text("جایگزینی داده‌ها؟") },
                         text = {
                             Text(
-                                "داده فعلی با «${m?.brand ?: ""} ${m?.name ?: ""}» و " +
+                                "داده فعلی با «$name» و " +
                                     "${incoming.events.size.fa()} رکورد تاریخچه جایگزین می‌شود. " +
                                     "نسخه فعلی در بکاپ می‌ماند.",
                                 fontSize = 13.sp,

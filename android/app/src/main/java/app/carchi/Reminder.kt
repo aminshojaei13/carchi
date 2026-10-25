@@ -42,7 +42,7 @@ class ReminderWorker(appContext: Context, params: WorkerParameters) : Worker(app
         val ctx = applicationContext
         val state = Store(ctx).load()
         val car = state.car ?: return Result.success()
-        if (state.schema > 2) return Result.success()
+        if (state.schema > CURRENT_SCHEMA) return Result.success()
 
         val prefs = state.reminders
         if (!prefs.enabled) return Result.success()

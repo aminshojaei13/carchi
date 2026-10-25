@@ -116,6 +116,22 @@ class CatalogTest {
     }
 
     @Test
+    fun unknownModelHidesTimingBelt() {
+        val state = AppState(
+            car = Car(
+                modelId = CUSTOM_MODEL_ID,
+                year = 1399,
+                km = 1000,
+                startedAt = 0L,
+                customBrand = "تویوتا",
+                customModel = "راوفور",
+            ),
+        )
+        val ids = rowsFor(state, catalog()).map { it.part.id }
+        assertTrue("timing" !in ids)
+    }
+
+    @Test
     fun bundledCatalogParsesAndHasOfficialIntervals() {
         val text = java.io.File("src/main/assets/catalog.json").readText()
         val bundled = kotlinx.serialization.json.Json { ignoreUnknownKeys = true }

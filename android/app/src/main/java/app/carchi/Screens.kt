@@ -3,6 +3,7 @@ package app.carchi
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -11,7 +12,9 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Surface
@@ -24,8 +27,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
@@ -40,6 +46,9 @@ fun OnboardingScreen(catalog: Catalog, onDone: (Car) -> Unit) {
     var brand by remember { mutableStateOf<String?>(null) }
     var modelId by remember { mutableStateOf<String?>(null) }
     var query by remember { mutableStateOf("") }
+    var custom by remember { mutableStateOf(false) }
+    var customBrand by remember { mutableStateOf("") }
+    var customModel by remember { mutableStateOf("") }
     var year by remember { mutableStateOf("") }
     var km by remember { mutableStateOf("") }
     var error by remember { mutableStateOf<String?>(null) }
@@ -58,9 +67,22 @@ fun OnboardingScreen(catalog: Catalog, onDone: (Car) -> Unit) {
 
     ScreenColumn {
         Spacer(Modifier.height(24.dp))
-        Text("ماشینت را ثبت کن", fontSize = 24.sp, fontWeight = FontWeight.Bold, color = Ink)
-        Spacer(Modifier.height(6.dp))
-        Text("سه فیلد. کمتر از یک دقیقه.", fontSize = 14.sp, color = Muted)
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Image(
+                painter = painterResource(R.drawable.app_logo),
+                contentDescription = null,
+                modifier = Modifier
+                    .size(64.dp)
+                    .clip(RoundedCornerShape(18.dp)),
+                contentScale = ContentScale.Crop,
+            )
+            Spacer(Modifier.width(14.dp))
+            Column {
+                Text("ماشینت را ثبت کن", fontSize = 24.sp, fontWeight = FontWeight.Bold, color = Ink)
+                Spacer(Modifier.height(4.dp))
+                Text("سه فیلد. کمتر از یک دقیقه.", fontSize = 14.sp, color = Muted)
+            }
+        }
 
         Spacer(Modifier.height(24.dp))
 
@@ -88,6 +110,7 @@ fun OnboardingScreen(catalog: Catalog, onDone: (Car) -> Unit) {
                                 .clickable {
                                     brand = model.brand
                                     modelId = model.id
+                                    custom = false
                                     query = ""
                                     error = null
                                 }
@@ -109,20 +132,52 @@ fun OnboardingScreen(catalog: Catalog, onDone: (Car) -> Unit) {
         }
 
         Spacer(Modifier.height(14.dp))
-        PickerField(
-            label = "برند",
-            value = brand,
-            options = brands,
-            onSelect = { brand = it; modelId = null; error = null },
-        )
-        Spacer(Modifier.height(14.dp))
-        PickerField(
-            label = "مدل",
-            value = models.firstOrNull { it.id == modelId }?.name,
-            options = models.map { it.name },
-            enabled = brand != null,
-            onSelect = { label -> modelId = models.firstOrNull { it.name == label }?.id; error = null },
-        )
+        ActionTile(
+            text = if (custom) "بازگشت به انتخاب از فهرست" else "خودروی من در فهرست نیست",
+            tone = if (custom) Muted else Brand,
+        ) {
+            custom = !custom
+            error = null
+        }
+
+        if (custom) {
+            Spacer(Modifier.height(14.dp))
+            SearchField(
+                value = customBrand,
+                onValueChange = { customBrand = it; error = null },
+                label = "برند خودرو",
+                placeholder = "مثلاً تویوتا",
+            )
+            Spacer(Modifier.height(12.dp))
+            SearchField(
+                value = customModel,
+                onValueChange = { customModel = it; error = null },
+                label = "مدل خودرو",
+                placeholder = "مثلاً راوفور ۲۰۱۹",
+            )
+            Spacer(Modifier.height(8.dp))
+            Text(
+                "برای خودروهای خارج از کاتالوگ، بازه‌ها تخمینی‌اند و تسمه تایم نمایش داده نمی‌شود.",
+                fontSize = 11.sp,
+                color = Muted,
+            )
+        } else {
+            Spacer(Modifier.height(14.dp))
+            PickerField(
+                label = "برند",
+                value = brand,
+                options = brands,
+                onSelect = { brand = it; modelId = null; error = null },
+            )
+            Spacer(Modifier.height(14.dp))
+            PickerField(
+                label = "مدل",
+                value = models.firstOrNull { it.id == modelId }?.name,
+                options = models.map { it.name },
+                enabled = brand != null,
+                onSelect = { label -> modelId = models.firstOrNull { it.name == label }?.id; error = null },
+            )
+        }
         Spacer(Modifier.height(14.dp))
         NumberField(
             value = year,
@@ -151,15 +206,19 @@ fun OnboardingScreen(catalog: Catalog, onDone: (Car) -> Unit) {
                 val y = parseNumber(year)
                 val k = parseNumber(km)
                 when {
-                    modelId == null -> error = "مدل را انتخاب کن"
+                    custom && customBrand.isBlank() -> error = "نام برند را بنویس"
+                    custom && customModel.isBlank() -> error = "نام مدل را بنویس"
+                    !custom && modelId == null -> error = "مدل را انتخاب کن"
                     y == null || y < 1300 || y > 1420 -> error = "سال ساخت را درست وارد کن"
                     k == null || k < 0 -> error = "کیلومتر را درست وارد کن"
                     else -> onDone(
                         Car(
-                            modelId = modelId!!,
+                            modelId = if (custom) CUSTOM_MODEL_ID else modelId!!,
                             year = y,
                             km = k,
                             startedAt = System.currentTimeMillis(),
+                            customBrand = if (custom) customBrand.trim() else "",
+                            customModel = if (custom) customModel.trim() else "",
                         ),
                     )
                 }
@@ -188,6 +247,7 @@ fun DashboardScreen(
     readOnly: Boolean,
     onTab: (Int) -> Unit,
     onSheet: (Sheet) -> Unit,
+    onAddRecord: () -> Unit,
     onOpenReminders: () -> Unit,
     onExport: (Uri) -> Unit,
     onImport: (Uri) -> Unit,
@@ -199,7 +259,7 @@ fun DashboardScreen(
 
     ScreenColumn {
         CarHeader(
-            title = "${model?.brand ?: ""} ${model?.name ?: ""} · ${car.year.faYear()}",
+            title = "${car.displayName(model)} · ${car.year.faYear()}",
             km = car.km,
             onKm = { onSheet(Sheet.Km) },
         )
@@ -222,7 +282,7 @@ fun DashboardScreen(
                 onPart = { onSheet(Sheet.Part(it)) },
                 onOpenReminders = onOpenReminders,
             )
-            1 -> HistorySection(state, catalog)
+            1 -> HistorySection(state, catalog, onAddRecord)
             else -> SettingsScreen(
                 state = state,
                 catalog = catalog,
@@ -399,9 +459,12 @@ private fun PartRow(row: Row, onClick: () -> Unit) {
 }
 
 @Composable
-fun HistorySection(state: AppState, catalog: Catalog) {
-    val events = state.events.reversed()
+fun HistorySection(state: AppState, catalog: Catalog, onAddRecord: () -> Unit) {
+    val events = state.events.sortedByDescending { it.date }
     val totalCost = events.sumOf { it.cost }
+
+    PrimaryButton("ثبت سرویس", onClick = onAddRecord)
+    Spacer(Modifier.height(10.dp))
 
     if (totalCost > 0) {
         CarchiCard {
@@ -435,11 +498,17 @@ fun HistorySection(state: AppState, catalog: Catalog) {
                         Dot(Brand)
                         Spacer(Modifier.width(12.dp))
                         Column {
-                            Text(
-                                catalog.parts.firstOrNull { it.id == event.partId }?.name ?: event.partId,
-                                fontSize = 14.sp,
-                                fontWeight = FontWeight.SemiBold,
-                            )
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Text(
+                                    event.displayTitle(catalog),
+                                    fontSize = 14.sp,
+                                    fontWeight = FontWeight.SemiBold,
+                                )
+                                if (event.type == "manual" || event.partId == null) {
+                                    Spacer(Modifier.width(6.dp))
+                                    Tag("دستی", fg = Brand, bg = BrandSoft)
+                                }
+                            }
                             Text(
                                 buildString {
                                     append(event.km.fa())
@@ -454,6 +523,10 @@ fun HistorySection(state: AppState, catalog: Catalog) {
                                 fontSize = 12.sp,
                                 color = Muted,
                             )
+                            event.note?.let {
+                                Spacer(Modifier.height(2.dp))
+                                Text(it, fontSize = 11.sp, color = Muted)
+                            }
                         }
                     }
                     if (index != events.lastIndex) HorizontalDivider(color = Line)
@@ -489,56 +562,65 @@ fun SettingsScreen(
     val model = catalog.model(car?.modelId)
 
     SectionCard("خودروی من") {
-        if (car == null || model == null) {
+        if (car == null) {
             Text("اطلاعات خودرو در دسترس نیست.", fontSize = 13.sp, color = Muted)
         } else {
             Text(
-                "${model.brand} ${model.name} · ${car.year.faYear()}",
+                "${car.displayName(model)} · ${car.year.faYear()}",
                 fontSize = 15.sp,
                 fontWeight = FontWeight.SemiBold,
                 color = Ink,
             )
-            val specs = model.specs
-            if (specs == null) {
+            if (model == null) {
                 Spacer(Modifier.height(6.dp))
                 Text(
-                    "مشخصات فنی برای این مدل ثبت نشده است؛ بازه‌های تعویض تخمینی‌اند.",
+                    "این خودرو در کاتالوگ نیست؛ بازه‌های تعویض تخمینی‌اند و تسمه تایم نمایش داده نمی‌شود.",
                     fontSize = 11.sp,
                     color = Muted,
                 )
             } else {
-                Spacer(Modifier.height(6.dp))
-                specs.engineCc?.let { InfoRow("حجم موتور", "${it.fa()} سی‌سی") }
-                specs.powerHp?.let { InfoRow("قدرت", "${it.fa()} اسب بخار") }
-                specs.torqueNm?.let { InfoRow("گشتاور", "${it.fa()} نیوتون‌متر") }
-                specs.transmission?.let { InfoRow("گیربکس", it) }
-                specs.fuel?.let { InfoRow("سوخت", it) }
-                specs.body?.let { InfoRow("بدنه", it) }
-                specs.weightKg?.let { InfoRow("وزن", "${it.fa()} کیلوگرم") }
-                model.specsNote?.let {
-                    Spacer(Modifier.height(4.dp))
-                    Text(it, fontSize = 10.5.sp, color = Muted)
-                }
-            }
-
-            Spacer(Modifier.height(10.dp))
-            val officialCount = model.officialParts.size
-            Text(
-                if (officialCount > 0) {
-                    "بازه رسمی برای ${officialCount.fa()} قطعه از دفترچه سازنده ثبت شده است."
+                val specs = model.specs
+                if (specs == null) {
+                    Spacer(Modifier.height(6.dp))
+                    Text(
+                        "مشخصات فنی برای این مدل ثبت نشده است؛ بازه‌های تعویض تخمینی‌اند.",
+                        fontSize = 11.sp,
+                        color = Muted,
+                    )
                 } else {
-                    "برای این مدل بازه رسمی ثبت نشده؛ همه بازه‌ها تخمینی‌اند."
-                },
-                fontSize = 11.sp,
-                color = Muted,
-            )
-            model.manualTitle?.let {
-                Spacer(Modifier.height(6.dp))
-                Text("منبع: $it", fontSize = 10.5.sp, color = Muted)
-            }
-            model.manualUrl?.let { url ->
-                Spacer(Modifier.height(8.dp))
-                ActionTile("باز کردن PDF دفترچه") { openManual(ctx, url) }
+                    Spacer(Modifier.height(6.dp))
+                    specs.engineCc?.let { InfoRow("حجم موتور", "${it.fa()} سی‌سی") }
+                    specs.powerHp?.let { InfoRow("قدرت", "${it.fa()} اسب بخار") }
+                    specs.torqueNm?.let { InfoRow("گشتاور", "${it.fa()} نیوتون‌متر") }
+                    specs.transmission?.let { InfoRow("گیربکس", it) }
+                    specs.fuel?.let { InfoRow("سوخت", it) }
+                    specs.body?.let { InfoRow("بدنه", it) }
+                    specs.weightKg?.let { InfoRow("وزن", "${it.fa()} کیلوگرم") }
+                    model.specsNote?.let {
+                        Spacer(Modifier.height(4.dp))
+                        Text(it, fontSize = 10.5.sp, color = Muted)
+                    }
+                }
+
+                Spacer(Modifier.height(10.dp))
+                val officialCount = model.officialParts.size
+                Text(
+                    if (officialCount > 0) {
+                        "بازه رسمی برای ${officialCount.fa()} قطعه از دفترچه سازنده ثبت شده است."
+                    } else {
+                        "برای این مدل بازه رسمی ثبت نشده؛ همه بازه‌ها تخمینی‌اند."
+                    },
+                    fontSize = 11.sp,
+                    color = Muted,
+                )
+                model.manualTitle?.let {
+                    Spacer(Modifier.height(6.dp))
+                    Text("منبع: $it", fontSize = 10.5.sp, color = Muted)
+                }
+                model.manualUrl?.let { url ->
+                    Spacer(Modifier.height(8.dp))
+                    ActionTile("باز کردن PDF دفترچه") { openManual(ctx, url) }
+                }
             }
         }
     }
@@ -630,6 +712,7 @@ private fun PreviewDashboardStatus() {
             readOnly = false,
             onTab = {},
             onSheet = {},
+            onAddRecord = {},
             onOpenReminders = {},
             onExport = {},
             onImport = {},
@@ -649,6 +732,7 @@ private fun PreviewDashboardHistory() {
             readOnly = false,
             onTab = {},
             onSheet = {},
+            onAddRecord = {},
             onOpenReminders = {},
             onExport = {},
             onImport = {},

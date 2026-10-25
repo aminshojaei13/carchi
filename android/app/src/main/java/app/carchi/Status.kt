@@ -23,7 +23,8 @@ fun rowsFor(state: AppState, catalog: Catalog): List<Row> {
     val car = state.car ?: return emptyList()
     val model = catalog.model(car.modelId)
     val chain = model?.chain == true
-    val timingKnown = model?.timingKnown != false
+    // مدل ناشناخته (خودروی دستی) یعنی نوع تسمه معلوم نیست؛ بازه حدسی نشان نده.
+    val timingKnown = model != null && model.timingKnown
     val now = System.currentTimeMillis()
 
     return catalog.effectiveParts(car.modelId, state.overrides)

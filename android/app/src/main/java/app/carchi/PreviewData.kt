@@ -40,7 +40,7 @@ fun PreviewShell(content: @Composable () -> Unit) {
 }
 
 internal val previewCatalog = Catalog(
-    version = 3,
+    version = 4,
     models = listOf(
         ModelSpec(
             id = "tara",
@@ -104,11 +104,43 @@ internal val previewState = AppState(
         "brakeF" to Service(1000, System.currentTimeMillis() - 400 * DAY),
     ),
     events = listOf(
-        Event("oil", 24000, System.currentTimeMillis() - 30 * DAY, 1_800_000),
-        Event("brakeF", 1000, System.currentTimeMillis() - 400 * DAY, 4_500_000),
+        Event(
+            partId = "oil",
+            km = 24000,
+            date = System.currentTimeMillis() - 30 * DAY,
+            cost = 1_800_000,
+            id = "ev-oil",
+        ),
+        Event(
+            partId = "brakeF",
+            km = 1000,
+            date = System.currentTimeMillis() - 400 * DAY,
+            cost = 4_500_000,
+            id = "ev-brake",
+        ),
+        Event(
+            km = 29000,
+            date = System.currentTimeMillis() - 3 * DAY,
+            cost = 350_000,
+            type = "manual",
+            id = "ev-manual",
+            title = "تنظیم موتور",
+            note = "تعمیرگاه ولیعصر",
+        ),
     ),
     reminders = ReminderPrefs(enabled = true, hour = 9, minute = 30),
-    catalogVersion = 3,
+    catalogVersion = 4,
+)
+
+internal val previewCustomState = previewState.copy(
+    car = Car(
+        modelId = CUSTOM_MODEL_ID,
+        year = 1399,
+        km = 80000,
+        startedAt = System.currentTimeMillis() - 200 * DAY,
+        customBrand = "تویوتا",
+        customModel = "راوفور",
+    ),
 )
 
 internal fun previewRows() = rowsFor(previewState, previewCatalog)
