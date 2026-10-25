@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 MANUAL_INDEX = ROOT / "data" / "manual-index.json"
 MANUAL_EXTRACTS = ROOT / "data" / "manual-extracts.json"
 MODELS = ROOT / "data" / "models.json"
+KHODRO45 = ROOT / "data" / "khodro45-models.json"
 CATALOG = ROOT / "android" / "app" / "src" / "main" / "assets" / "catalog.json"
 
 # ---------------------------------------------------------------------------
@@ -232,6 +233,12 @@ POPULAR_BRANDS = [
     "تویوتا",
     "نیسان",
     "ام جی",
+    "بی ام و",
+    "مرسدس بنز",
+    "بی وای دی",
+    "هوندا",
+    "فولکس واگن",
+    "مزدا",
 ]
 
 BRAND_EN = {
@@ -484,6 +491,21 @@ def main() -> int:
             "manualUrl": entry.get("manual_url"),
         }
 
+    # --- افزودن مدل‌های khodro45 (قیمت روز) ---
+    if KHODRO45.exists():
+        for entry in load_json(KHODRO45).get("models", []):
+            mid = entry.get("id")
+            if not mid or mid in models:
+                continue
+            models[mid] = {
+                "id": mid,
+                "brand": entry["brand"],
+                "name": entry["name"],
+                # نوع تسمه تایم این مدل‌ها معلوم نیست؛ بازه حدسی نمایش داده نشود.
+                "timingKnown": False,
+            }
+            used_ids.add(mid)
+
     # --- وصل کردن دفترچه به مدل‌های فعلی ---
     for key, ids in MERGE_INTO.items():
         entry = index_by_key.get(key)
@@ -549,6 +571,11 @@ def main() -> int:
             continue
         key = slug_source.get(mid)
         if key is None:
+            # مدل‌های khodro45 یا فعلی: فقط تطبیق دقیق برند و نام.
+            kb, note = exact_specs(model["brand"], model["name"], kb_models)
+            if kb:
+                model["specs"] = specs_json(kb, note)
+                model["specsNote"] = f"مشخصات فنی: {note}"
             continue
         if key in SPEC_ALIASES:
             kb_id, note = SPEC_ALIASES[key]
@@ -587,7 +614,7 @@ def main() -> int:
                 m.pop(field, None)
 
     catalog = {
-        "version": 3,
+        "version": 4,
         "models": ordered,
         "parts": BASE_PARTS,
     }

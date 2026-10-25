@@ -17,7 +17,7 @@ class CatalogTest {
         timingKnown: Boolean = true,
         official: List<OfficialInterval> = emptyList(),
     ) = Catalog(
-        version = 3,
+        version = 4,
         models = listOf(
             ModelSpec(
                 id = "test",
@@ -121,8 +121,8 @@ class CatalogTest {
         val bundled = kotlinx.serialization.json.Json { ignoreUnknownKeys = true }
             .decodeFromString(Catalog.serializer(), text)
 
-        assertEquals(3, bundled.version)
-        assertTrue(bundled.models.size >= 180)
+        assertEquals(4, bundled.version)
+        assertTrue(bundled.models.size >= 450)
 
         val tara = bundled.model("tara")
         assertTrue(tara != null)
@@ -133,6 +133,23 @@ class CatalogTest {
         assertEquals(10000, parts.getValue("oil").km)
         assertEquals(12, parts.getValue("oil").months)
         assertEquals(80000, parts.getValue("timing").km)
+    }
+
+    @Test
+    fun bundledCatalogIncludesKhodro45ModelsWithoutDuplicates() {
+        val text = java.io.File("src/main/assets/catalog.json").readText()
+        val bundled = kotlinx.serialization.json.Json { ignoreUnknownKeys = true }
+            .decodeFromString(Catalog.serializer(), text)
+
+        val keys = bundled.models.map { it.brand to it.name }
+        assertEquals(keys.size, keys.toSet().size)
+
+        val haima = bundled.model("k45-haima-x7")
+        assertTrue(haima != null)
+        assertEquals("هایما", haima!!.brand)
+        assertEquals("7X", haima.name)
+        assertTrue(!haima.timingKnown)
+        assertTrue(haima.specs?.engineCc != null)
     }
 
     @Test

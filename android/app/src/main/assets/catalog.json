@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "models": [
     {
       "id": "tara",
@@ -221,6 +221,12 @@
         "source": "https://www.khodrobank.com/cars/ایران-خودرو/447/رانا-پلاس"
       },
       "specsNote": "مشخصات فنی: مطابق رانا پلاس"
+    },
+    {
+      "id": "k45-reera-ef7p",
+      "brand": "ایران خودرو",
+      "name": "ری را EF7P",
+      "timingKnown": false
     },
     {
       "id": "samandEF",
@@ -548,6 +554,30 @@
       "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/70a55a18-f34b-4c5e-ad8b-229411b4cca0/saipa-ario-1400.pdf"
     },
     {
+      "id": "k45-atlas-g",
+      "brand": "سایپا",
+      "name": "اطلس G",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-atlas-gl",
+      "brand": "سایپا",
+      "name": "اطلس GL",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-atlas-s",
+      "brand": "سایپا",
+      "name": "اطلس S",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-atlas-at",
+      "brand": "سایپا",
+      "name": "اطلس اتوماتیک",
+      "timingKnown": false
+    },
+    {
       "id": "tiba",
       "brand": "سایپا",
       "name": "تیبا صندوقدار",
@@ -632,6 +662,24 @@
         "source": "https://www.khodrobank.com/cars/سایپا/552/ساینا-S"
       },
       "specsNote": "مشخصات فنی: مطابق ساینا S"
+    },
+    {
+      "id": "k45-sahand-g",
+      "brand": "سایپا",
+      "name": "سهند G",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-sahand-s",
+      "brand": "سایپا",
+      "name": "سهند S",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-sahand-plusat",
+      "brand": "سایپا",
+      "name": "سهند پلاس اتوماتیک E",
+      "timingKnown": false
     },
     {
       "id": "pride111",
@@ -1294,6 +1342,40 @@
       "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: پارس LX"
     },
     {
+      "id": "k45-haima-x7",
+      "brand": "هایما",
+      "name": "7X",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1594,
+        "powerHp": 192,
+        "torqueNm": 293,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "ون",
+        "weightKg": 1670,
+        "source": "https://www.khodrobank.com/cars/هایما/506/هایما-7X"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-haima-8s",
+      "brand": "هایما",
+      "name": "8S",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1594,
+        "powerHp": 193,
+        "torqueNm": 293,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1560,
+        "source": "https://www.khodrobank.com/cars/هایما/507/هایما-8S"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
       "id": "haimaS5",
       "brand": "هایما",
       "name": "S5",
@@ -1346,6 +1428,12 @@
       "timingKnown": false,
       "manualTitle": "دفترچه رسمی هایما S5 جدید — بهمن 1400",
       "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/ff1bac80-8231-4f92-8723-174a5a68e8db/haima-s5-AT6-1400-11.pdf"
+    },
+    {
+      "id": "k45-haima-s5pro",
+      "brand": "هایما",
+      "name": "S5 پرو",
+      "timingKnown": false
     },
     {
       "id": "haimaS7",
@@ -1402,6 +1490,12 @@
         "source": "https://www.khodrobank.com/cars/چری/405/چری-آریزو-5-توربو"
       },
       "specsNote": "مشخصات فنی: مطابق آریزو ۵ توربو"
+    },
+    {
+      "id": "k45-chery-arrizo5tfl",
+      "brand": "چری",
+      "name": "آریزو 5T اسپرت FL",
+      "timingKnown": false
     },
     {
       "id": "arrizo6",
@@ -1615,6 +1709,23 @@
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
     {
+      "id": "k45-mvm-x33cross",
+      "brand": "ام وی ام",
+      "name": "X33 کراس",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 998,
+        "powerHp": 112,
+        "torqueNm": 150,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1314,
+        "source": "https://www.khodrobank.com/cars/ام-وی-ام/565/ام-وی-ام-X33-کراس"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
       "id": "mvmX33s",
       "brand": "ام وی ام",
       "name": "X33S-CVT",
@@ -1634,6 +1745,12 @@
       "specsNote": "مشخصات فنی: مطابق X33S"
     },
     {
+      "id": "k45-mvm-x5",
+      "brand": "ام وی ام",
+      "name": "X5",
+      "timingKnown": false
+    },
+    {
       "id": "mvmX55",
       "brand": "ام وی ام",
       "name": "X55",
@@ -1650,6 +1767,41 @@
         "source": "https://www.khodrobank.com/cars/ام-وی-ام/439/ام-وی-ام-X55"
       },
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-mvm-x55pro",
+      "brand": "ام وی ام",
+      "name": "X55 پرو",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1498,
+        "powerHp": 156,
+        "torqueNm": 230,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1439,
+        "source": "https://www.khodrobank.com/cars/ام-وی-ام/511/ام-وی-ام-X55-پرو"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-mvm-x77",
+      "brand": "ام وی ام",
+      "name": "X77",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-mvm-arrizo5ev",
+      "brand": "ام وی ام",
+      "name": "آریزو 5ev",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-renault-arkanaxm3",
+      "brand": "رنو",
+      "name": "آرکانا XM3",
+      "timingKnown": false
     },
     {
       "id": "renault-askala",
@@ -1884,6 +2036,36 @@
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
     {
+      "id": "k45-renault-grandkoleos",
+      "brand": "رنو",
+      "name": "گرند کولیوس",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-kia-ev5",
+      "brand": "کیا",
+      "name": "EV5",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-kia-k3",
+      "brand": "کیا",
+      "name": "K3",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-kia-k5",
+      "brand": "کیا",
+      "name": "K5",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-kia-stonic",
+      "brand": "کیا",
+      "name": "استونیک",
+      "timingKnown": false
+    },
+    {
       "id": "kia-aspvrtyj-ql",
       "brand": "کیا",
       "name": "اسپورتیج QL",
@@ -1997,6 +2179,12 @@
       "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: سراتو ۱۶۰۰"
     },
     {
+      "id": "k45-kia-seltos",
+      "brand": "کیا",
+      "name": "سلتوس",
+      "timingKnown": false
+    },
+    {
       "id": "kia-svrntv-um",
       "brand": "کیا",
       "name": "سورنتو UM",
@@ -2014,6 +2202,12 @@
         "source": "https://www.khodrobank.com/cars/كیا/313/کیا-سورنتو"
       },
       "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: سورنتو"
+    },
+    {
+      "id": "k45-kia-sonet",
+      "brand": "کیا",
+      "name": "سونت",
+      "timingKnown": false
     },
     {
       "id": "kia-pykantv-ta",
@@ -2130,6 +2324,12 @@
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
     {
+      "id": "k45-hyundai-tucsonl",
+      "brand": "هیوندای",
+      "name": "توسان L",
+      "timingKnown": false
+    },
+    {
       "id": "hyundai-tvsan-tl",
       "brand": "هیوندای",
       "name": "توسان TL",
@@ -2165,6 +2365,23 @@
         "source": "https://www.khodrobank.com/cars/هیوندای/233/هیوندای-سانتافه"
       },
       "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: سانتافه"
+    },
+    {
+      "id": "k45-hyundai-sonata",
+      "brand": "هیوندای",
+      "name": "سوناتا",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 2400,
+        "powerHp": 174,
+        "torqueNm": 228,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1493,
+        "source": "https://www.khodrobank.com/cars/هیوندای/27/هیوندای-سوناتا"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
     {
       "id": "hyundai-svnata-lf",
@@ -2224,6 +2441,42 @@
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
     {
+      "id": "k45-hyundai-palisade",
+      "brand": "هیوندای",
+      "name": "پالیسید",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-hyundai-kona",
+      "brand": "هیوندای",
+      "name": "کونا",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-toyota-bz3",
+      "brand": "تویوتا",
+      "name": "bZ3",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-toyota-bz3x",
+      "brand": "تویوتا",
+      "name": "bZ3X",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-toyota-bz4x",
+      "brand": "تویوتا",
+      "name": "bZ4X",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-toyota-bz5",
+      "brand": "تویوتا",
+      "name": "bZ5",
+      "timingKnown": false
+    },
+    {
       "id": "toyota-chr-tvrbv",
       "brand": "تویوتا",
       "name": "CHR توربو",
@@ -2250,12 +2503,71 @@
       "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/c396d3db-436e-4ca1-9907-27ecd5088e21/toyota-chr-hybrid.pdf"
     },
     {
+      "id": "k45-toyota-avalon",
+      "brand": "تویوتا",
+      "name": "آوالون هیبرید",
+      "timingKnown": false
+    },
+    {
       "id": "toyota-ravfvr-xa40",
       "brand": "تویوتا",
       "name": "راوفور XA40",
       "timingKnown": false,
       "manualTitle": "دفترچه رسمی تویوتا راوفور XA40 — راهنما",
       "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/ff5dad43-f956-46f9-8f2a-6762288d876c/toyota-rav4.pdf"
+    },
+    {
+      "id": "k45-toyota-rav4hev",
+      "brand": "تویوتا",
+      "name": "راوفور هیبرید",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-toyota-frontlander",
+      "brand": "تویوتا",
+      "name": "فرانت لندر",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-toyota-4runner",
+      "brand": "تویوتا",
+      "name": "فوررانر",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-toyota-4runnerhybrid",
+      "brand": "تویوتا",
+      "name": "فوررانر هیبرید",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-toyota-landcruiser4door",
+      "brand": "تویوتا",
+      "name": "لندکروز چهار در",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-toyota-levin",
+      "brand": "تویوتا",
+      "name": "لوین",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-toyota-levinhybrid",
+      "brand": "تویوتا",
+      "name": "لوین هیبرید",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1798,
+        "powerHp": 140,
+        "torqueNm": 142,
+        "transmission": "CVT",
+        "fuel": "هیبرید",
+        "body": "سدان",
+        "weightKg": 1420,
+        "source": "https://www.khodrobank.com/cars/تویوتا/625/تویوتا-لوین-هیبرید"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
     {
       "id": "toyota-hays",
@@ -2275,6 +2587,30 @@
         "source": "https://www.khodrobank.com/cars/تویوتا/177/تویوتا-هایس"
       },
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-toyota-highlanderhybrid",
+      "brand": "تویوتا",
+      "name": "هایلندر هیبرید",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-toyota-wildlander",
+      "brand": "تویوتا",
+      "name": "وایلدلندر",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-toyota-venza",
+      "brand": "تویوتا",
+      "name": "ونزا",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-toyota-prado4door",
+      "brand": "تویوتا",
+      "name": "پرادو چهار در",
+      "timingKnown": false
     },
     {
       "id": "toyota-pryvs",
@@ -2315,6 +2651,30 @@
       "specsNote": "مشخصات فنی: نزدیک‌ترین نسل: کرولا"
     },
     {
+      "id": "k45-toyota-corollahybrid",
+      "brand": "تویوتا",
+      "name": "کرولا هیبرید",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-toyota-corollacross",
+      "brand": "تویوتا",
+      "name": "کرولا کراس",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-toyota-corollacrosshybrid",
+      "brand": "تویوتا",
+      "name": "کرولا کراس هیبرید",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-toyota-camry",
+      "brand": "تویوتا",
+      "name": "کمری",
+      "timingKnown": false
+    },
+    {
       "id": "toyota-kmry-hybryd",
       "brand": "تویوتا",
       "name": "کمری هیبرید",
@@ -2334,6 +2694,30 @@
       "specsNote": "مشخصات فنی: مطابق کمری هیبریدی"
     },
     {
+      "id": "k45-toyota-yarissedan",
+      "brand": "تویوتا",
+      "name": "یاریس صندوق دار",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-nissan-n6",
+      "brand": "نیسان",
+      "name": "N6",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-nissan-n7",
+      "brand": "نیسان",
+      "name": "N7",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-nissan-altima",
+      "brand": "نیسان",
+      "name": "آلتیما",
+      "timingKnown": false
+    },
+    {
       "id": "nissan-ayks-tryl",
       "brand": "نیسان",
       "name": "ایکس تریل",
@@ -2351,6 +2735,24 @@
         "source": "https://www.khodrobank.com/cars/نیسان/361/نیسان-ایکس-تریل"
       },
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-nissan-xtrailepower",
+      "brand": "نیسان",
+      "name": "ایکس تریل e-POWER",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-nissan-terra",
+      "brand": "نیسان",
+      "name": "ترا",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-nissan-terrapickup",
+      "brand": "نیسان",
+      "name": "ترا پیکاپ",
+      "timingKnown": false
     },
     {
       "id": "nissan-tyana",
@@ -2399,12 +2801,52 @@
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
     {
+      "id": "k45-nissan-sunny",
+      "brand": "نیسان",
+      "name": "سانی",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1498,
+        "powerHp": 108,
+        "torqueNm": 134,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1070,
+        "source": "https://www.khodrobank.com/cars/نیسان/628/نیسان-سانی"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
       "id": "nissan-sranza",
       "brand": "نیسان",
       "name": "سرانزا",
       "timingKnown": false,
       "manualTitle": "دفترچه رسمی نیسان سرانزا — راهنما",
       "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/6fd155d1-95b1-482b-bb94-fa9a074fe537/nissan-seranza.pdf"
+    },
+    {
+      "id": "k45-nissan-slphy",
+      "brand": "نیسان",
+      "name": "سیلفی",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1198,
+        "powerHp": 136,
+        "torqueNm": 300,
+        "transmission": "تکسرعته",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1480,
+        "source": "https://www.khodrobank.com/cars/نیسان/606/نیسان-سیلفی"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-nissan-sylphyepower",
+      "brand": "نیسان",
+      "name": "سیلفی e-POWER",
+      "timingKnown": false
     },
     {
       "id": "nissan-ghshghayy",
@@ -2483,6 +2925,18 @@
       "specsNote": "مشخصات فنی: مطابق مورانو"
     },
     {
+      "id": "k45-nissan-navara",
+      "brand": "نیسان",
+      "name": "ناوارا",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-nissan-patrol",
+      "brand": "نیسان",
+      "name": "پاترول وارداتی",
+      "timingKnown": false
+    },
+    {
       "id": "nissan-pykap",
       "brand": "نیسان",
       "name": "پیکاپ",
@@ -2500,6 +2954,23 @@
         "source": "https://www.khodrobank.com/cars/نیسان/297/نیسان-پیکاپ-دوکابین"
       },
       "specsNote": "مشخصات فنی: مطابق پیکاپ دوکابین"
+    },
+    {
+      "id": "k45-nissan-kicks",
+      "brand": "نیسان",
+      "name": "کیکس",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1498,
+        "powerHp": 122,
+        "torqueNm": 143,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1166,
+        "source": "https://www.khodrobank.com/cars/نیسان/604/نیسان-کیکس"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
     {
       "id": "mg-350",
@@ -2538,6 +3009,18 @@
         "source": "https://www.khodrobank.com/cars/ام-جی/391/ام-جی-360"
       },
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-mg-4ev",
+      "brand": "ام جی",
+      "name": "4EV",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-mg-5",
+      "brand": "ام جی",
+      "name": "5",
+      "timingKnown": false
     },
     {
       "id": "mg-6",
@@ -2597,6 +3080,585 @@
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
     {
+      "id": "k45-mg-gt",
+      "brand": "ام جی",
+      "name": "GT",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-bmw-ix1",
+      "brand": "بی ام و",
+      "name": "iX1",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-bmw-ix3",
+      "brand": "بی ام و",
+      "name": "iX3",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-bmw-x1",
+      "brand": "بی ام و",
+      "name": "X1",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1998,
+        "powerHp": 231,
+        "torqueNm": 350,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1540,
+        "source": "https://www.khodrobank.com/cars/بی-ام-و/354/بی-ام-و-X1"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "by-am-v-x1-atagh-e84",
+      "brand": "بی ام و",
+      "name": "X1 اتاق E84",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و X1 اتاق E84 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/43c668d0-caf4-4235-982c-f028c5cad5c4/bmw-x1-e84.pdf"
+    },
+    {
+      "id": "k45-bmw-x2",
+      "brand": "بی ام و",
+      "name": "X2",
+      "timingKnown": false
+    },
+    {
+      "id": "by-am-v-x3-atagh-f25",
+      "brand": "بی ام و",
+      "name": "X3 اتاق F25",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و X3 اتاق F25 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/373b5118-cc06-4453-8749-5f3bc6eb1d9a/bmw-x3-f25.pdf"
+    },
+    {
+      "id": "by-am-v-x4-atagh-f26",
+      "brand": "بی ام و",
+      "name": "X4 اتاق F26",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و X4 اتاق F26 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/76fca22f-2cf9-4b3c-9cec-f571b01d755d/bmw-x4-f26.pdf"
+    },
+    {
+      "id": "by-am-v-x5-atagh-e70",
+      "brand": "بی ام و",
+      "name": "X5 اتاق E70",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و X5 اتاق E70 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/08a656fa-a0b3-4890-964c-d4300404bb5a/bmw-x5-e70.pdf"
+    },
+    {
+      "id": "by-am-v-x6-atagh-e71",
+      "brand": "بی ام و",
+      "name": "X6 اتاق E71",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و X6 اتاق E71 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/bed1b241-d402-4706-8147-4f9b4d19c39b/bmw-x6-e71.pdf"
+    },
+    {
+      "id": "by-am-v-z4-atagh-e89",
+      "brand": "بی ام و",
+      "name": "Z4 اتاق E89",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و Z4 اتاق E89 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/3aa40970-7c69-44b8-a622-e4ebce04ad6d/bmw-z4-e89.pdf"
+    },
+    {
+      "id": "k45-bmw-2seriesgrancoupe",
+      "brand": "بی ام و",
+      "name": "سری 2 گرن کوپه",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-bmw-3sedan",
+      "brand": "بی ام و",
+      "name": "سری 3 سدان",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-bmw-iseries",
+      "brand": "بی ام و",
+      "name": "سری i",
+      "timingKnown": false
+    },
+    {
+      "id": "by-am-v-sry2-krvk-atagh-f23",
+      "brand": "بی ام و",
+      "name": "سری2 کروک اتاق F23",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری2 کروک اتاق F23 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/d09269a8-861a-4cc3-a3b3-b9332193ad53/bmw-2-series-convertible-f23.pdf"
+    },
+    {
+      "id": "by-am-v-sry3-sdan-atagh-f30",
+      "brand": "بی ام و",
+      "name": "سری3 سدان اتاق F30",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری3 سدان اتاق F30 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/171755d9-9212-43c0-9ec3-453ae6b796a9/bmw-3-series-f30.pdf"
+    },
+    {
+      "id": "by-am-v-sry4-krvk-atagh-f33",
+      "brand": "بی ام و",
+      "name": "سری4 کروک اتاق F33",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری4 کروک اتاق F33 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/d03a15bb-f9bb-48ca-9a64-e0b788cfec17/BMW-4-Series-f33.pdf"
+    },
+    {
+      "id": "by-am-v-sry4-grn-kvph-atagh-f36",
+      "brand": "بی ام و",
+      "name": "سری4 گرن کوپه اتاق F36",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری4 گرن کوپه اتاق F36 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/0f1bf3a7-5883-4efa-8092-f82b71f71f3b/BMW-4-Series-f36.pdf"
+    },
+    {
+      "id": "by-am-v-sry5-gt-atagh-f07",
+      "brand": "بی ام و",
+      "name": "سری5 GT اتاق F07",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری5 GT اتاق F07 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/f4f41a2d-9733-4ec3-8eb4-4e7d906f2c96/bmw-5-series-gt-f07.pdf"
+    },
+    {
+      "id": "by-am-v-sry5-sdan-atagh-f10",
+      "brand": "بی ام و",
+      "name": "سری5 سدان اتاق F10",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری5 سدان اتاق F10 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/3fe69332-87fc-44b3-afd9-82b714e30b97/bmw-5-series-sedan-f10.pdf"
+    },
+    {
+      "id": "by-am-v-sry6-krvk-atagh-f12",
+      "brand": "بی ام و",
+      "name": "سری6 کروک اتاق F12",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری6 کروک اتاق F12 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/4062ef55-541d-4ad4-ab76-7ecabe5eccde/bmw-6-series-convertible-f12.pdf"
+    },
+    {
+      "id": "by-am-v-sry6-kvph-atagh-f13",
+      "brand": "بی ام و",
+      "name": "سری6 کوپه اتاق F13",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری6 کوپه اتاق F13 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/17afe2e0-084f-4069-8a33-c6b68d5f0cbd/bmw-6-series-coupe-f13.pdf"
+    },
+    {
+      "id": "by-am-v-sry6-grn-kvph-atagh-f06",
+      "brand": "بی ام و",
+      "name": "سری6 گرن کوپه اتاق F06",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی ب ام و سری6 گرن کوپه اتاق F06 — راهنما (انگلیسی)",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/8f6a5b1e-2ba7-4fc9-a794-31f4f50a1f13/bmw-6-series-gran-coupe-f06.pdf"
+    },
+    {
+      "id": "k45-mercedesbenz-eqesedan",
+      "brand": "مرسدس بنز",
+      "name": "EQE Sedan",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-mercedesbenz-eqesuv",
+      "brand": "مرسدس بنز",
+      "name": "EQE SUV",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-mercedesbenz-aclasssedan",
+      "brand": "مرسدس بنز",
+      "name": "کلاس A سدان",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-mercedesbenz-cclass",
+      "brand": "مرسدس بنز",
+      "name": "کلاس C",
+      "timingKnown": false
+    },
+    {
+      "id": "mrsds-bnz-klas-e-atagh-w213",
+      "brand": "مرسدس بنز",
+      "name": "کلاس E اتاق w213",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی بنز کلاس E اتاق w213 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/dc6cb5b5-7bcc-4bff-966e-a59247249f04/benz-e-class-w213.pdf"
+    },
+    {
+      "id": "k45-mercedesbenz-eqaclass",
+      "brand": "مرسدس بنز",
+      "name": "کلاس EQA",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-mercedesbenz-eqbclass",
+      "brand": "مرسدس بنز",
+      "name": "کلاس EQB",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-mercedesbenz-glbclass",
+      "brand": "مرسدس بنز",
+      "name": "کلاس GLB",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-mercedesbenz-glcclasscoupe",
+      "brand": "مرسدس بنز",
+      "name": "کلاس GLC کوپه",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-byd-dolphin",
+      "brand": "بی وای دی",
+      "name": "دلفین",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-byd-destroyer",
+      "brand": "بی وای دی",
+      "name": "دیسترویر 05 DMi",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-byd-songplusdmi",
+      "brand": "بی وای دی",
+      "name": "سانگ پلاس DMi",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-byd-sealion",
+      "brand": "بی وای دی",
+      "name": "سی لاین 06 DMi",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-byd-seal",
+      "brand": "بی وای دی",
+      "name": "سیل 06 DMi",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-byd-seagull",
+      "brand": "بی وای دی",
+      "name": "سیگال",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-byd-han",
+      "brand": "بی وای دی",
+      "name": "هان DMi",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-byd-qinl",
+      "brand": "بی وای دی",
+      "name": "چین ال DMi",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-byd-qinplus",
+      "brand": "بی وای دی",
+      "name": "چین پلاس DMi",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-honda-crv",
+      "brand": "هوندا",
+      "name": "CR-V",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 2356,
+        "powerHp": 185,
+        "torqueNm": 245,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1578,
+        "source": "https://www.khodrobank.com/cars/هوندا/332/هوندا-CR-V"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-honda-crvehev",
+      "brand": "هوندا",
+      "name": "CR-V eHEV",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-honda-ens1",
+      "brand": "هوندا",
+      "name": "eNS1",
+      "timingKnown": false,
+      "specs": {
+        "powerHp": 201,
+        "transmission": "تکسرعته",
+        "fuel": "برقی",
+        "body": "کراس اوور",
+        "weightKg": 1679,
+        "source": "https://www.khodrobank.com/cars/هوندا/653/هوندا-ENS1"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-honda-hrvehev",
+      "brand": "هوندا",
+      "name": "HR-V eHEV",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-honda-zrvehev",
+      "brand": "هوندا",
+      "name": "ZR-V eHEV",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-honda-accordephev",
+      "brand": "هوندا",
+      "name": "آکورد e PHEV",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-honda-civic",
+      "brand": "هوندا",
+      "name": "سیویک",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1798,
+        "powerHp": 139,
+        "torqueNm": 177,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1242,
+        "source": "https://www.khodrobank.com/cars/هوندا/244/هوندا-سیویک"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-honda-civictyper",
+      "brand": "هوندا",
+      "name": "سیویک تایپ R",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-honda-vesel",
+      "brand": "هوندا",
+      "name": "وزل",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1498,
+        "powerHp": 124,
+        "torqueNm": 145,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1296,
+        "source": "https://www.khodrobank.com/cars/هوندا/620/هوندا-وزل"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-volkswagen-id4crozz",
+      "brand": "فولکس واگن",
+      "name": "ID.4 Crozz",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-volkswagen-idunyx",
+      "brand": "فولکس واگن",
+      "name": "آی دی یونیکس",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-volkswagen-tayronl",
+      "brand": "فولکس واگن",
+      "name": "تایرون L",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-volkswagen-teramont",
+      "brand": "فولکس واگن",
+      "name": "ترامونت",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-volkswagen-troc",
+      "brand": "فولکس واگن",
+      "name": "تی راک",
+      "timingKnown": false
+    },
+    {
+      "id": "volkswagen-tygvan",
+      "brand": "فولکس واگن",
+      "name": "تیگوان",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی فولکس واگن تیگوان — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/FF04FECC-30EA-407D-A7C9-BDC1D9A2275F/vw-tiguan.pdf",
+      "specs": {
+        "engineCc": 1984,
+        "powerHp": 180,
+        "torqueNm": 320,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1645,
+        "source": "https://www.khodrobank.com/cars/فولکس-واگن/387/فولگس-واگن-تیگوان"
+      },
+      "specsNote": "مشخصات فنی: مطابق تیگوان"
+    },
+    {
+      "id": "k45-volkswagen-tiguanprol",
+      "brand": "فولکس واگن",
+      "name": "تیگوان PRO L",
+      "timingKnown": false
+    },
+    {
+      "id": "volkswagen-mhsvlat-mamvt",
+      "brand": "فولکس واگن",
+      "name": "محصولات ماموت",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی فولکس واگن محصولات ماموت — سرویس و گارانتی",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/02E32289-2D1D-4646-9F68-52CFE28E2A92/vw-mamot.pdf"
+    },
+    {
+      "id": "volkswagen-pasat",
+      "brand": "فولکس واگن",
+      "name": "پاسات",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی فولکس واگن پاسات — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/3A41F07D-A6DB-41BE-B2AF-EA8B13BCE285/vw-passat.pdf",
+      "specs": {
+        "engineCc": 1798,
+        "powerHp": 180,
+        "torqueNm": 249,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1480,
+        "source": "https://www.khodrobank.com/cars/فولکس-واگن/388/فولکس-واگن-پاسات"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-volkswagen-golf",
+      "brand": "فولکس واگن",
+      "name": "گلف",
+      "timingKnown": false
+    },
+    {
+      "id": "volkswagen-glf-gti",
+      "brand": "فولکس واگن",
+      "name": "گلف GTi",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی فولکس واگن گلف GTi — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/AFF51658-CABB-413F-AE91-3CC60F17F0B7/vw-golf.pdf",
+      "specs": {
+        "engineCc": 1984,
+        "powerHp": 230,
+        "torqueNm": 350,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 1470,
+        "source": "https://www.khodrobank.com/cars/فولکس-واگن/416/فولکس-واگن-گلف-GTI"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "mazda-3-jdyd",
+      "brand": "مزدا",
+      "name": "۳ جدید",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی مزدا 3 جدید — راهنما - اپدیت 98",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/e6bc2c41-8056-4f66-8df8-d81da8ec770b/Mazda-3new-98.pdf"
+    },
+    {
+      "id": "k45-mazda-3",
+      "brand": "مزدا",
+      "name": "3 وارداتی",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-mazda-cx30",
+      "brand": "مزدا",
+      "name": "CX-30",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-mazda-cx50",
+      "brand": "مزدا",
+      "name": "CX-50",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-mazda-ez6",
+      "brand": "مزدا",
+      "name": "EZ6",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-mazda-ez60",
+      "brand": "مزدا",
+      "name": "EZ60",
+      "timingKnown": false
+    },
+    {
+      "id": "mazda-kara-1700",
+      "brand": "مزدا",
+      "name": "کارا ۱۷۰۰",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی مزدا کارا 1700 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/c54f6fb8-a346-44c2-8544-1841841545dd/mazda-cara-1700.pdf"
+    },
+    {
+      "id": "mazda-kara-2000",
+      "brand": "مزدا",
+      "name": "کارا ۲۰۰۰",
+      "timingKnown": false,
+      "manualTitle": "دفترچه رسمی مزدا کارا 2000 — راهنما",
+      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/b3fc0a25-8e4b-4a3b-95aa-d493fcee6e0f/mazda-cara-2000-98.pdf"
+    },
+    {
+      "id": "k45-audi-a3l",
+      "brand": "آئودی",
+      "name": "A3L",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-audi-q4etron",
+      "brand": "آئودی",
+      "name": "Q4 e-tron",
+      "timingKnown": false,
+      "specs": {
+        "powerHp": 313,
+        "transmission": "تکسرعته",
+        "fuel": "برقی",
+        "body": "کراس اوور",
+        "weightKg": 2255,
+        "source": "https://www.khodrobank.com/cars/آئودی/641/آئودی-Q4-e-tron"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-audi-q5etron40",
+      "brand": "آئودی",
+      "name": "Q5 e-tron 40",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-amg-tooca",
+      "brand": "آرتابان",
+      "name": "توکا",
+      "timingKnown": false
+    },
+    {
       "id": "amico-araz-v-asna",
       "brand": "آمیکو",
       "name": "آراز و آسنا",
@@ -2622,6 +3684,108 @@
       "specsNote": "مشخصات فنی: مطابق آسنا اتوماتیک"
     },
     {
+      "id": "k45-avatr-07",
+      "brand": "آواتر",
+      "name": "07",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-avatr-11ev",
+      "brand": "آواتر",
+      "name": "11EV",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-avatr-12",
+      "brand": "آواتر",
+      "name": "12",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-im-ls7",
+      "brand": "آی ام",
+      "name": "LS7",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-skywell-hti",
+      "brand": "اسکای ول",
+      "name": "نبکا هیبرید HTi",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-skoda-octaviapro",
+      "brand": "اشکودا",
+      "name": "اکتاویا پرو",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-skoda-superb",
+      "brand": "اشکودا",
+      "name": "سوپرب",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-skoda-karoq",
+      "brand": "اشکودا",
+      "name": "کاروک",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-oshan-e2pro",
+      "brand": "اوشان",
+      "name": "E2 پرو",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-oshan-uni-z",
+      "brand": "اوشان",
+      "name": "UNI-Z",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-aventra-u75plus",
+      "brand": "اونترا",
+      "name": "U75 Plus",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-opel-mokka",
+      "brand": "اوپل",
+      "name": "موکا",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-opel-corsa",
+      "brand": "اوپل",
+      "name": "کورسا",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-xtrim-lx",
+      "brand": "اکستریم",
+      "name": "LX SX",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-xtrim-txl",
+      "brand": "اکستریم",
+      "name": "TXL TX",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-xtrim-vx",
+      "brand": "اکستریم",
+      "name": "VX QX",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-eres-hm5",
+      "brand": "ایرس",
+      "name": "HM5",
+      "timingKnown": false
+    },
+    {
       "id": "isuzu-dy-mks",
       "brand": "ایسوزو",
       "name": "دی مکس",
@@ -2639,6 +3803,48 @@
         "source": "https://www.khodrobank.com/cars/ایسوزو/530/ایسوزو-دی-مکس"
       },
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-infinite-explorer",
+      "brand": "اینفینیت",
+      "name": "اکسپلورر",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-envoy-hybrid",
+      "brand": "اینوی",
+      "name": "هیبرید",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-xpeng-g6ev",
+      "brand": "ایکس پنگ",
+      "name": "G6 EV",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-xpeng-g9",
+      "brand": "ایکس پنگ",
+      "name": "G9",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-xpeng-m03",
+      "brand": "ایکس پنگ",
+      "name": "مونا M03",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-baic-bj30",
+      "brand": "بایک",
+      "name": "BJ30e",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-baic-bj40l",
+      "brand": "بایک",
+      "name": "BJ40L",
+      "timingKnown": false
     },
     {
       "id": "baic-x25",
@@ -2785,124 +3991,248 @@
       "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/bfbe5245-7dee-4fce-a844-6e3d5ff56dc2/besturn-b50f.pdf"
     },
     {
-      "id": "by-am-v-x1-atagh-e84",
-      "brand": "بی ام و",
-      "name": "X1 اتاق E84",
-      "timingKnown": false,
-      "manualTitle": "دفترچه رسمی ب ام و X1 اتاق E84 — راهنما (انگلیسی)",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/43c668d0-caf4-4235-982c-f028c5cad5c4/bmw-x1-e84.pdf"
+      "id": "k45-bestune-t77",
+      "brand": "بستیون",
+      "name": "T77",
+      "timingKnown": false
     },
     {
-      "id": "by-am-v-x3-atagh-f25",
-      "brand": "بی ام و",
-      "name": "X3 اتاق F25",
-      "timingKnown": false,
-      "manualTitle": "دفترچه رسمی ب ام و X3 اتاق F25 — راهنما (انگلیسی)",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/373b5118-cc06-4453-8749-5f3bc6eb1d9a/bmw-x3-f25.pdf"
+      "id": "k45-bestune-nat",
+      "brand": "بستیون",
+      "name": "نات",
+      "timingKnown": false
     },
     {
-      "id": "by-am-v-x4-atagh-f26",
-      "brand": "بی ام و",
-      "name": "X4 اتاق F26",
-      "timingKnown": false,
-      "manualTitle": "دفترچه رسمی ب ام و X4 اتاق F26 — راهنما (انگلیسی)",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/76fca22f-2cf9-4b3c-9cec-f571b01d755d/bmw-x4-f26.pdf"
+      "id": "k45-bac-x3pro",
+      "brand": "بک",
+      "name": "X3 Pro",
+      "timingKnown": false
     },
     {
-      "id": "by-am-v-x5-atagh-e70",
-      "brand": "بی ام و",
-      "name": "X5 اتاق E70",
-      "timingKnown": false,
-      "manualTitle": "دفترچه رسمی ب ام و X5 اتاق E70 — راهنما (انگلیسی)",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/08a656fa-a0b3-4890-964c-d4300404bb5a/bmw-x5-e70.pdf"
+      "id": "k45-baw-212t01",
+      "brand": "بی ای دبلیو",
+      "name": "212",
+      "timingKnown": false
     },
     {
-      "id": "by-am-v-x6-atagh-e71",
-      "brand": "بی ام و",
-      "name": "X6 اتاق E71",
-      "timingKnown": false,
-      "manualTitle": "دفترچه رسمی ب ام و X6 اتاق E71 — راهنما (انگلیسی)",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/bed1b241-d402-4706-8147-4f9b4d19c39b/bmw-x6-e71.pdf"
+      "id": "k45-beijing-u5",
+      "brand": "بیجینگ",
+      "name": "U5 پلاس",
+      "timingKnown": false
     },
     {
-      "id": "by-am-v-z4-atagh-e89",
-      "brand": "بی ام و",
-      "name": "Z4 اتاق E89",
-      "timingKnown": false,
-      "manualTitle": "دفترچه رسمی ب ام و Z4 اتاق E89 — راهنما (انگلیسی)",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/3aa40970-7c69-44b8-a622-e4ebce04ad6d/bmw-z4-e89.pdf"
+      "id": "k45-beijing-x55",
+      "brand": "بیجینگ",
+      "name": "X55",
+      "timingKnown": false
     },
     {
-      "id": "by-am-v-sry2-krvk-atagh-f23",
-      "brand": "بی ام و",
-      "name": "سری2 کروک اتاق F23",
+      "id": "k45-tank-300",
+      "brand": "تانک",
+      "name": "300",
       "timingKnown": false,
-      "manualTitle": "دفترچه رسمی ب ام و سری2 کروک اتاق F23 — راهنما (انگلیسی)",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/d09269a8-861a-4cc3-a3b3-b9332193ad53/bmw-2-series-convertible-f23.pdf"
+      "specs": {
+        "engineCc": 1967,
+        "powerHp": 227,
+        "torqueNm": 387,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "شاسی بلند",
+        "weightKg": 2155,
+        "source": "https://www.khodrobank.com/cars/تانک/643/تانک-300"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
     {
-      "id": "by-am-v-sry3-sdan-atagh-f30",
-      "brand": "بی ام و",
-      "name": "سری3 سدان اتاق F30",
-      "timingKnown": false,
-      "manualTitle": "دفترچه رسمی ب ام و سری3 سدان اتاق F30 — راهنما (انگلیسی)",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/171755d9-9212-43c0-9ec3-453ae6b796a9/bmw-3-series-f30.pdf"
+      "id": "k45-tank-300assembled",
+      "brand": "تانک",
+      "name": "300 مونتاژ",
+      "timingKnown": false
     },
     {
-      "id": "by-am-v-sry4-krvk-atagh-f33",
-      "brand": "بی ام و",
-      "name": "سری4 کروک اتاق F33",
-      "timingKnown": false,
-      "manualTitle": "دفترچه رسمی ب ام و سری4 کروک اتاق F33 — راهنما (انگلیسی)",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/d03a15bb-f9bb-48ca-9a64-e0b788cfec17/BMW-4-Series-f33.pdf"
+      "id": "k45-tank-500",
+      "brand": "تانک",
+      "name": "500",
+      "timingKnown": false
     },
     {
-      "id": "by-am-v-sry4-grn-kvph-atagh-f36",
-      "brand": "بی ام و",
-      "name": "سری4 گرن کوپه اتاق F36",
-      "timingKnown": false,
-      "manualTitle": "دفترچه رسمی ب ام و سری4 گرن کوپه اتاق F36 — راهنما (انگلیسی)",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/0f1bf3a7-5883-4efa-8092-f82b71f71f3b/BMW-4-Series-f36.pdf"
+      "id": "k45-tank-500assembled",
+      "brand": "تانک",
+      "name": "500 مونتاژ",
+      "timingKnown": false
     },
     {
-      "id": "by-am-v-sry5-gt-atagh-f07",
-      "brand": "بی ام و",
-      "name": "سری5 GT اتاق F07",
-      "timingKnown": false,
-      "manualTitle": "دفترچه رسمی ب ام و سری5 GT اتاق F07 — راهنما (انگلیسی)",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/f4f41a2d-9733-4ec3-8eb4-4e7d906f2c96/bmw-5-series-gt-f07.pdf"
+      "id": "k45-tank-700",
+      "brand": "تانک",
+      "name": "700",
+      "timingKnown": false
     },
     {
-      "id": "by-am-v-sry5-sdan-atagh-f10",
-      "brand": "بی ام و",
-      "name": "سری5 سدان اتاق F10",
+      "id": "k45-tigard-l7plus",
+      "brand": "تیگارد",
+      "name": "L7 پلاس",
       "timingKnown": false,
-      "manualTitle": "دفترچه رسمی ب ام و سری5 سدان اتاق F10 — راهنما (انگلیسی)",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/3fe69332-87fc-44b3-afd9-82b714e30b97/bmw-5-series-sedan-f10.pdf"
+      "specs": {
+        "engineCc": 2400,
+        "powerHp": 150,
+        "torqueNm": 230,
+        "transmission": "دستی",
+        "fuel": "بنزین",
+        "body": "وانت",
+        "source": "https://www.khodrobank.com/cars/تیگارد/635/تیگارد-L7-پلاس"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
     {
-      "id": "by-am-v-sry6-krvk-atagh-f12",
-      "brand": "بی ام و",
-      "name": "سری6 کروک اتاق F12",
+      "id": "k45-tigard-x35",
+      "brand": "تیگارد",
+      "name": "X35",
       "timingKnown": false,
-      "manualTitle": "دفترچه رسمی ب ام و سری6 کروک اتاق F12 — راهنما (انگلیسی)",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/4062ef55-541d-4ad4-ab76-7ecabe5eccde/bmw-6-series-convertible-f12.pdf"
+      "specs": {
+        "engineCc": 1499,
+        "powerHp": 147,
+        "torqueNm": 210,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1340,
+        "source": "https://www.khodrobank.com/cars/تیگارد/510/تیگارد-X35"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
     {
-      "id": "by-am-v-sry6-kvph-atagh-f13",
-      "brand": "بی ام و",
-      "name": "سری6 کوپه اتاق F13",
-      "timingKnown": false,
-      "manualTitle": "دفترچه رسمی ب ام و سری6 کوپه اتاق F13 — راهنما (انگلیسی)",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/17afe2e0-084f-4069-8a33-c6b68d5f0cbd/bmw-6-series-coupe-f13.pdf"
+      "id": "k45-tigard-tissans05",
+      "brand": "تیگارد",
+      "name": "تیسان S05",
+      "timingKnown": false
     },
     {
-      "id": "by-am-v-sry6-grn-kvph-atagh-f06",
-      "brand": "بی ام و",
-      "name": "سری6 گرن کوپه اتاق F06",
+      "id": "k45-jetta-vs5",
+      "brand": "جتا",
+      "name": "VS5",
       "timingKnown": false,
-      "manualTitle": "دفترچه رسمی ب ام و سری6 گرن کوپه اتاق F06 — راهنما (انگلیسی)",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/8f6a5b1e-2ba7-4fc9-a794-31f4f50a1f13/bmw-6-series-gran-coupe-f06.pdf"
+      "specs": {
+        "engineCc": 1395,
+        "powerHp": 150,
+        "torqueNm": 250,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1310,
+        "source": "https://www.khodrobank.com/cars/جتا/577/جتا-VS5"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-jetta-vs7",
+      "brand": "جتا",
+      "name": "VS7",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1395,
+        "powerHp": 148,
+        "torqueNm": 250,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1425,
+        "source": "https://www.khodrobank.com/cars/جتا/576/جتا-VS7"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-genesis-g80",
+      "brand": "جنسیس",
+      "name": "G80",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-genesis-gv70",
+      "brand": "جنسیس",
+      "name": "GV70",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-jac-j4",
+      "brand": "جک",
+      "name": "J4",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1499,
+        "powerHp": 104,
+        "torqueNm": 137,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1160,
+        "source": "https://www.khodrobank.com/cars/جک/418/جک-J4"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-jac-s3",
+      "brand": "جک",
+      "name": "S3",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1590,
+        "powerHp": 107,
+        "torqueNm": 155,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1250,
+        "source": "https://www.khodrobank.com/cars/جک/383/جک-S3"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-gac-es9",
+      "brand": "جی ای سی",
+      "name": "ES9",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-gac-gs3emzoom",
+      "brand": "جی ای سی",
+      "name": "GS3 Emzoom",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-gac-gs8",
+      "brand": "جی ای سی",
+      "name": "GS8",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-gac-m8",
+      "brand": "جی ای سی",
+      "name": "M8",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-gac-empow",
+      "brand": "جی ای سی",
+      "name": "امپو",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-gac-empowhybrid",
+      "brand": "جی ای سی",
+      "name": "امپو هیبرید",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-gac-emkoo",
+      "brand": "جی ای سی",
+      "name": "امکو",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-gac-emkoohybrid",
+      "brand": "جی ای سی",
+      "name": "امکو هیبرید",
+      "timingKnown": false
     },
     {
       "id": "geely-gc6-jdyd",
@@ -2924,6 +4254,35 @@
       "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: GC6"
     },
     {
+      "id": "k45-geely-azkarra",
+      "brand": "جیلی",
+      "name": "آزکارا",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1477,
+        "powerHp": 190,
+        "torqueNm": 300,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1745,
+        "source": "https://www.khodrobank.com/cars/جیلی/592/جیلی-آزکارا"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-dongfeng-e2plus",
+      "brand": "دانگ فنگ",
+      "name": "e2 پلاس نامی باکس",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-dongfeng-e70",
+      "brand": "دانگ فنگ",
+      "name": "E70",
+      "timingKnown": false
+    },
+    {
       "id": "dongfeng-h30-kras",
       "brand": "دانگ فنگ",
       "name": "H30 کراس",
@@ -2939,6 +4298,51 @@
         "body": "هاچ بک",
         "weightKg": 1254,
         "source": "https://www.khodrobank.com/cars/دانگ-فنگ/350/H30-کراس"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-dongfeng-inroads",
+      "brand": "دانگ فنگ",
+      "name": "اینرودز",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-dongfeng-shinemax",
+      "brand": "دانگ فنگ",
+      "name": "شاین مکس",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1476,
+        "powerHp": 190,
+        "torqueNm": 300,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "فست بک",
+        "weightKg": 1486,
+        "source": "https://www.khodrobank.com/cars/دانگ-فنگ/582/شاین-مکس"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-dacia-dusterhybrid",
+      "brand": "داچیا",
+      "name": "داستر هیبرید",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-dayun-y7",
+      "brand": "دایون",
+      "name": "Y7",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 2378,
+        "powerHp": 215,
+        "torqueNm": 320,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "شاسی بلند",
+        "source": "https://www.khodrobank.com/cars/دایون/586/دایون-Y7"
       },
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
@@ -2960,6 +4364,52 @@
         "source": "https://www.khodrobank.com/cars/دیگنیتی/462/دیگنیتی"
       },
       "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: دیگنیتی"
+    },
+    {
+      "id": "k45-dignity-prestige",
+      "brand": "دیگنیتی",
+      "name": "پرستیژ",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1967,
+        "powerHp": 228,
+        "torqueNm": 355,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1800,
+        "source": "https://www.khodrobank.com/cars/دیگنیتی/503/دیگنیتی-پرستیژ"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-roewe-erx5",
+      "brand": "روئوه",
+      "name": "eRX5",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-respect-prime",
+      "brand": "ریسپکت",
+      "name": "پرایم",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1498,
+        "powerHp": 156,
+        "torqueNm": 210,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1408,
+        "source": "https://www.khodrobank.com/cars/ریسپکت/514/ریسپکت-پرایم"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-zamyad-extendex",
+      "brand": "زامیاد",
+      "name": "اکستند EX",
+      "timingKnown": false
     },
     {
       "id": "zamyad-rych",
@@ -3052,6 +4502,69 @@
       "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: کارون"
     },
     {
+      "id": "k45-bahman-g9",
+      "brand": "زد ایکس اتو",
+      "name": "G9",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-zotye-dl5",
+      "brand": "زوتی",
+      "name": "DL5",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1499,
+        "powerHp": 144,
+        "torqueNm": 215,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1420,
+        "source": "https://www.khodrobank.com/cars/زوتی/572/زوتی-DL5"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-seat-atecaassembled",
+      "brand": "سئات",
+      "name": "آتکا مونتاژ",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-ssangyong-torres",
+      "brand": "سانگ یانگ",
+      "name": "تورس",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1497,
+        "powerHp": 163,
+        "torqueNm": 280,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1610,
+        "source": "https://www.khodrobank.com/cars/سانگ-یانگ/568/تورس"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-ssangyong-tivoli",
+      "brand": "سانگ یانگ",
+      "name": "تیوولی",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1597,
+        "powerHp": 128,
+        "torqueNm": 160,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1300,
+        "source": "https://www.khodrobank.com/cars/سانگ-یانگ/324/سانگ-یانگ-تیوولی"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
       "id": "ssangyong-tyvvly-ramk-khvdrv",
       "brand": "سانگ یانگ",
       "name": "تیوولی رامک خودرو",
@@ -3071,6 +4584,12 @@
       "specsNote": "مشخصات فنی: مطابق تیوولی"
     },
     {
+      "id": "k45-ssangyong-rexton",
+      "brand": "سانگ یانگ",
+      "name": "رکستون",
+      "timingKnown": false
+    },
+    {
       "id": "ssangyong-mvsv-mrtb-khvdrv",
       "brand": "سانگ یانگ",
       "name": "موسو مرتب خودرو",
@@ -3088,6 +4607,18 @@
         "source": "https://www.khodrobank.com/cars/سانگ-یانگ/438/سانگ-یانگ-موسو"
       },
       "specsNote": "مشخصات فنی: مطابق موسو"
+    },
+    {
+      "id": "k45-ssangyong-mussograndkhan",
+      "brand": "سانگ یانگ",
+      "name": "موسو گرند خان",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-ssangyong-newactyon",
+      "brand": "سانگ یانگ",
+      "name": "نیو اکتیون",
+      "timingKnown": false
     },
     {
       "id": "ssangyong-nyvaktyvn-ramk-khvdrv",
@@ -3114,12 +4645,87 @@
       "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/c85784ce-fc55-4b04-bedc-7e139f1a05e8/ssangyong-chairman.pdf"
     },
     {
+      "id": "k45-ssangyong-korando",
+      "brand": "سانگ یانگ",
+      "name": "کوراندو",
+      "timingKnown": false
+    },
+    {
       "id": "ssangyong-kvrandv-saypa",
       "brand": "سانگ یانگ",
       "name": "کوراندو سایپا",
       "timingKnown": false,
       "manualTitle": "دفترچه رسمی سانگ یانگ کوراندو سایپا — راهنما",
       "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/bee07337-beb4-427f-af4f-0e861f5e16e5/ssangyong-Korando-saipa.pdf"
+    },
+    {
+      "id": "k45-suzuki-baleno",
+      "brand": "سوزوکی",
+      "name": "بالنو",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1462,
+        "powerHp": 105,
+        "torqueNm": 138,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "هاچ بک",
+        "weightKg": 985,
+        "source": "https://www.khodrobank.com/cars/سوزوکی/615/سوزوکی-بالنو"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-suzuki-jimny3door",
+      "brand": "سوزوکی",
+      "name": "جیمنی 3 در",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-suzuki-jimny5door",
+      "brand": "سوزوکی",
+      "name": "جیمنی 5 در",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1500,
+        "powerHp": 101,
+        "torqueNm": 130,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "شاسی بلند",
+        "weightKg": 1200,
+        "source": "https://www.khodrobank.com/cars/سوزوکی/638/سوزوکی-جیمنی-5-در"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-suzuki-swift",
+      "brand": "سوزوکی",
+      "name": "سوییفت",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-suzuki-ciaz",
+      "brand": "سوزوکی",
+      "name": "سیاز",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1462,
+        "powerHp": 103,
+        "torqueNm": 138,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1130,
+        "source": "https://www.khodrobank.com/cars/سوزوکی/610/سوزوکی-سیاز"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-suzuki-fronxhybrid",
+      "brand": "سوزوکی",
+      "name": "فرانکس هیبرید",
+      "timingKnown": false
     },
     {
       "id": "suzuki-vytara-2400-jdyd",
@@ -3157,6 +4763,12 @@
       "specsNote": "مشخصات فنی: مطابق کیزاشی فول"
     },
     {
+      "id": "k45-suzuki-grandvitara",
+      "brand": "سوزوکی",
+      "name": "گراند ویتارا وارداتی",
+      "timingKnown": false
+    },
+    {
       "id": "citroen-c3",
       "brand": "سیتروئن",
       "name": "C3",
@@ -3173,6 +4785,12 @@
         "source": "https://www.khodrobank.com/cars/سیتروئن/417/سیتروئن-C3"
       },
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-citroen-c3xr",
+      "brand": "سیتروئن",
+      "name": "C3-XR",
+      "timingKnown": false
     },
     {
       "id": "citroen-c5",
@@ -3220,6 +4838,80 @@
       "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: زانتیا SX2000"
     },
     {
+      "id": "k45-cheval-6hev",
+      "brand": "شوال",
+      "name": "6HEV",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-farda-511",
+      "brand": "فردا",
+      "name": "511",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1480,
+        "powerHp": 106,
+        "torqueNm": 135,
+        "transmission": "دوکلاچه",
+        "body": "سدان",
+        "weightKg": 1115,
+        "source": "https://www.khodrobank.com/cars/فردا/476/فردا-511"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-farda-sx5",
+      "brand": "فردا",
+      "name": "SX5",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1590,
+        "powerHp": 123,
+        "torqueNm": 154,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1345,
+        "source": "https://www.khodrobank.com/cars/فردا/465/فردا-SX5"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-farda-t5",
+      "brand": "فردا",
+      "name": "T5",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1468,
+        "powerHp": 156,
+        "torqueNm": 230,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1575,
+        "source": "https://www.khodrobank.com/cars/فردا/486/فردا-T5"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-farda-t5plus",
+      "brand": "فردا",
+      "name": "T5 پلاس",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-farda-m4",
+      "brand": "فردا",
+      "name": "سوبا M4",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-foton-tunland",
+      "brand": "فوتون",
+      "name": "تونلند",
+      "timingKnown": false
+    },
+    {
       "id": "foton-tvnlnd-yvrv5",
       "brand": "فوتون",
       "name": "تونلند یورو5",
@@ -3236,69 +4928,86 @@
       "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/22fc0d52-a9e3-4636-a95b-c716e33f91a5/foton-view-cs2.pdf"
     },
     {
-      "id": "volkswagen-tygvan",
-      "brand": "فولکس واگن",
-      "name": "تیگوان",
+      "id": "k45-fownix-f9",
+      "brand": "فونیکس",
+      "name": "F9",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-fownix-fx",
+      "brand": "فونیکس",
+      "name": "FX",
       "timingKnown": false,
-      "manualTitle": "دفترچه رسمی فولکس واگن تیگوان — راهنما",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/FF04FECC-30EA-407D-A7C9-BDC1D9A2275F/vw-tiguan.pdf",
       "specs": {
-        "engineCc": 1984,
-        "powerHp": 180,
-        "torqueNm": 320,
+        "engineCc": 1598,
+        "powerHp": 197,
+        "torqueNm": 290,
         "transmission": "دوکلاچه",
         "fuel": "بنزین",
         "body": "کراس اوور",
-        "weightKg": 1645,
-        "source": "https://www.khodrobank.com/cars/فولکس-واگن/387/فولگس-واگن-تیگوان"
-      },
-      "specsNote": "مشخصات فنی: مطابق تیگوان"
-    },
-    {
-      "id": "volkswagen-mhsvlat-mamvt",
-      "brand": "فولکس واگن",
-      "name": "محصولات ماموت",
-      "timingKnown": false,
-      "manualTitle": "دفترچه رسمی فولکس واگن محصولات ماموت — سرویس و گارانتی",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/02E32289-2D1D-4646-9F68-52CFE28E2A92/vw-mamot.pdf"
-    },
-    {
-      "id": "volkswagen-pasat",
-      "brand": "فولکس واگن",
-      "name": "پاسات",
-      "timingKnown": false,
-      "manualTitle": "دفترچه رسمی فولکس واگن پاسات — راهنما",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/3A41F07D-A6DB-41BE-B2AF-EA8B13BCE285/vw-passat.pdf",
-      "specs": {
-        "engineCc": 1798,
-        "powerHp": 180,
-        "torqueNm": 249,
-        "transmission": "دوکلاچه",
-        "fuel": "بنزین",
-        "body": "سدان",
-        "weightKg": 1480,
-        "source": "https://www.khodrobank.com/cars/فولکس-واگن/388/فولکس-واگن-پاسات"
+        "weightKg": 1444,
+        "source": "https://www.khodrobank.com/cars/فونیکس/532/فونیکس-FX"
       },
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
     {
-      "id": "volkswagen-glf-gti",
-      "brand": "فولکس واگن",
-      "name": "گلف GTi",
+      "id": "k45-fownix-fxev",
+      "brand": "فونیکس",
+      "name": "FX EV",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-fownix-arrizo6gt",
+      "brand": "فونیکس",
+      "name": "آریزو 6 جی تی Z6",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-fownix-arrizo6pro",
+      "brand": "فونیکس",
+      "name": "آریزو 6 پرو",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-fownix-arizo8",
+      "brand": "فونیکس",
+      "name": "آریزو 8 Z8",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-fownix-arrizo8hybrid",
+      "brand": "فونیکس",
+      "name": "آریزو 8 هیبرید Z8",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-fownix-tiggo7pro",
+      "brand": "فونیکس",
+      "name": "تیگو 7 پرو",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-fownix-tiggo7promax",
+      "brand": "فونیکس",
+      "name": "تیگو 7 پرو مکس",
       "timingKnown": false,
-      "manualTitle": "دفترچه رسمی فولکس واگن گلف GTi — راهنما",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/AFF51658-CABB-413F-AE91-3CC60F17F0B7/vw-golf.pdf",
       "specs": {
-        "engineCc": 1984,
-        "powerHp": 230,
-        "torqueNm": 350,
+        "engineCc": 1598,
+        "powerHp": 197,
+        "torqueNm": 290,
         "transmission": "دوکلاچه",
         "fuel": "بنزین",
-        "body": "هاچ بک",
-        "weightKg": 1470,
-        "source": "https://www.khodrobank.com/cars/فولکس-واگن/416/فولکس-واگن-گلف-GTI"
+        "body": "کراس اوور",
+        "weightKg": 1545,
+        "source": "https://www.khodrobank.com/cars/فونیکس/597/تیگو-7-پرو-مکس"
       },
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-fownix-tiggo7prohybrid",
+      "brand": "فونیکس",
+      "name": "تیگو 7 پرو هیبرید",
+      "timingKnown": false
     },
     {
       "id": "fenix-tygv-8-prv",
@@ -3320,6 +5029,18 @@
       "specsNote": "مشخصات فنی: مطابق تیگو ۸ پرو مکس"
     },
     {
+      "id": "k45-fownix-f8promax",
+      "brand": "فونیکس",
+      "name": "تیگو 8 پرو مکس F8 Max",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-fownix-f8pro",
+      "brand": "فونیکس",
+      "name": "تیگو 8 پرو هیبرید F8 Hybrid",
+      "timingKnown": false
+    },
+    {
       "id": "fiat-sy-yna",
       "brand": "فیات",
       "name": "سی ینا",
@@ -3337,6 +5058,12 @@
         "source": "https://www.khodrobank.com/cars/فیات/17/فیات-سی-ینا"
       },
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-fidelity-elite",
+      "brand": "فیدلیتی",
+      "name": "الیت",
+      "timingKnown": false
     },
     {
       "id": "fidelity-praym",
@@ -3358,6 +5085,58 @@
       "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: فیدلیتی"
     },
     {
+      "id": "k45-fidelity-prestige",
+      "brand": "فیدلیتی",
+      "name": "پرستیژ",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1598,
+        "powerHp": 197,
+        "torqueNm": 290,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1619,
+        "source": "https://www.khodrobank.com/cars/فیدلیتی/509/فیدلیتی-پرستیژ"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-lamari-echo",
+      "brand": "لاماری",
+      "name": "اکو",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-lamari-eama",
+      "brand": "لاماری",
+      "name": "ایما",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1481,
+        "powerHp": 195,
+        "torqueNm": 285,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1550,
+        "source": "https://www.khodrobank.com/cars/لاماری/504/لاماری-ایما"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-lamari-neo",
+      "brand": "لاماری",
+      "name": "نئو",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-lamaco-flo",
+      "brand": "لاماکو",
+      "name": "فلو",
+      "timingKnown": false
+    },
+    {
       "id": "landmark-v7",
       "brand": "لندمارک",
       "name": "V7",
@@ -3375,6 +5154,30 @@
         "source": "https://www.khodrobank.com/cars/لندمارک/280/لندمارک"
       },
       "specsNote": "مشخصات فنی: نزدیک‌ترین تیپ: لندمارک"
+    },
+    {
+      "id": "k45-lucano-l7",
+      "brand": "لوکانو",
+      "name": "L7",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-lucano-l8",
+      "brand": "لوکانو",
+      "name": "L8",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-lexus-es",
+      "brand": "لکسوس",
+      "name": "ES",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-lexus-lx",
+      "brand": "لکسوس",
+      "name": "LX",
+      "timingKnown": false
     },
     {
       "id": "lifan-520",
@@ -3509,36 +5312,74 @@
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
     {
-      "id": "mrsds-bnz-klas-e-atagh-w213",
-      "brand": "مرسدس بنز",
-      "name": "کلاس E اتاق w213",
-      "timingKnown": false,
-      "manualTitle": "دفترچه رسمی بنز کلاس E اتاق w213 — راهنما",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/dc6cb5b5-7bcc-4bff-966e-a59247249f04/benz-e-class-w213.pdf"
+      "id": "k45-leapmotor-t03",
+      "brand": "لیپ موتور",
+      "name": "T03",
+      "timingKnown": false
     },
     {
-      "id": "mazda-3-jdyd",
-      "brand": "مزدا",
-      "name": "۳ جدید",
+      "id": "k45-mars-c300",
+      "brand": "مارس",
+      "name": "C300",
       "timingKnown": false,
-      "manualTitle": "دفترچه رسمی مزدا 3 جدید — راهنما - اپدیت 98",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/e6bc2c41-8056-4f66-8df8-d81da8ec770b/Mazda-3new-98.pdf"
+      "specs": {
+        "engineCc": 1476,
+        "powerHp": 190,
+        "torqueNm": 300,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1600,
+        "source": "https://www.khodrobank.com/cars/مارس/656/مارس-C300"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
     {
-      "id": "mazda-kara-1700",
-      "brand": "مزدا",
-      "name": "کارا ۱۷۰۰",
-      "timingKnown": false,
-      "manualTitle": "دفترچه رسمی مزدا کارا 1700 — راهنما",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/c54f6fb8-a346-44c2-8544-1841841545dd/mazda-cara-1700.pdf"
+      "id": "k45-maxmotor-kalut",
+      "brand": "مکث",
+      "name": "کلوت",
+      "timingKnown": false
     },
     {
-      "id": "mazda-kara-2000",
-      "brand": "مزدا",
-      "name": "کارا ۲۰۰۰",
+      "id": "k45-maxus-starh",
+      "brand": "مکسوس",
+      "name": "استار H",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-mitsubishi-outlander",
+      "brand": "میتسوبیشی",
+      "name": "اوتلندر",
       "timingKnown": false,
-      "manualTitle": "دفترچه رسمی مزدا کارا 2000 — راهنما",
-      "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/b3fc0a25-8e4b-4a3b-95aa-d493fcee6e0f/mazda-cara-2000-98.pdf"
+      "specs": {
+        "engineCc": 2360,
+        "powerHp": 166,
+        "torqueNm": 219,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1451,
+        "source": "https://www.khodrobank.com/cars/میتسوبیشی/295/میتسوبیشی-اوتلندر"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-mitsubishi-eclipsecross",
+      "brand": "میتسوبیشی",
+      "name": "اکلیپس کراس",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-mini-cooper",
+      "brand": "مینی",
+      "name": "کوپر",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-nevo-a05",
+      "brand": "نوو",
+      "name": "A05",
+      "timingKnown": false
     },
     {
       "id": "haval-h2-bhmn-mvtvr",
@@ -3560,6 +5401,29 @@
       "specsNote": "مشخصات فنی: مطابق H2"
     },
     {
+      "id": "k45-haval-h6",
+      "brand": "هاوال",
+      "name": "H6",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-haval-h9",
+      "brand": "هاوال",
+      "name": "H9",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 2000,
+        "powerHp": 240,
+        "torqueNm": 350,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "شاسی بلند",
+        "weightKg": 2230,
+        "source": "https://www.khodrobank.com/cars/هاوال/430/هاوال-H9"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
       "id": "haval-h9-bhmn-mvtvr",
       "brand": "هاوال",
       "name": "H9 بهمن موتور",
@@ -3579,6 +5443,115 @@
       "specsNote": "مشخصات فنی: مطابق H9"
     },
     {
+      "id": "k45-hongqi-eqm5",
+      "brand": "هونگچی",
+      "name": "E-QM5",
+      "timingKnown": false,
+      "specs": {
+        "powerHp": 190,
+        "torqueNm": 320,
+        "transmission": "تکسرعته",
+        "fuel": "برقی",
+        "body": "سدان",
+        "weightKg": 1900,
+        "source": "https://www.khodrobank.com/cars/هونگچی/590/هونگچی-E-QM5"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-hongqi-h5",
+      "brand": "هونگچی",
+      "name": "H5",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1989,
+        "powerHp": 222,
+        "torqueNm": 340,
+        "transmission": "اتوماتیک",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1635,
+        "source": "https://www.khodrobank.com/cars/هونگچی/588/هونگچی-H5"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-volvo-ex30",
+      "brand": "ولوو",
+      "name": "EX30",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-volvo-s90",
+      "brand": "ولوو",
+      "name": "S90",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-volvo-xc70",
+      "brand": "ولوو",
+      "name": "XC70",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-venucia-d60plus",
+      "brand": "ونوسیا",
+      "name": "D60 پلاس",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1598,
+        "powerHp": 120,
+        "torqueNm": 155,
+        "transmission": "CVT",
+        "fuel": "بنزین",
+        "body": "سدان",
+        "weightKg": 1247,
+        "source": "https://www.khodrobank.com/cars/ونوسیا/624/ونوسیا-D60-پلاس"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-venucia-star",
+      "brand": "ونوسیا",
+      "name": "استار",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1480,
+        "powerHp": 188,
+        "torqueNm": 260,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1567,
+        "source": "https://www.khodrobank.com/cars/ونوسیا/622/ونوسیا-استار"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-venucia-vonline",
+      "brand": "ونوسیا",
+      "name": "وی آنلاین",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-venucia-vonlineddi",
+      "brand": "ونوسیا",
+      "name": "وی آنلاین DDi",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-voyah-free",
+      "brand": "وویا",
+      "name": "فری",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-parsnoa-n335",
+      "brand": "پارس نوآ",
+      "name": "N335 تیپ 3",
+      "timingKnown": false
+    },
+    {
       "id": "changan-cs35",
       "brand": "چانگان",
       "name": "CS35",
@@ -3594,6 +5567,69 @@
         "body": "کراس اوور",
         "weightKg": 1290,
         "source": "https://www.khodrobank.com/cars/چانگان/301/چانگان-CS35"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-changan-cs35plus",
+      "brand": "چانگان",
+      "name": "CS35 پلاس",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1392,
+        "powerHp": 157,
+        "torqueNm": 254,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1390,
+        "source": "https://www.khodrobank.com/cars/چانگان/521/چانگان-CS35-پلاس"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-changan-cs35plusassembled",
+      "brand": "چانگان",
+      "name": "CS35 پلاس مونتاژ",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-changan-cs55plus",
+      "brand": "چانگان",
+      "name": "CS55 پلاس",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1499,
+        "powerHp": 188,
+        "torqueNm": 300,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1445,
+        "source": "https://www.khodrobank.com/cars/چانگان/549/چانگان-CS55-پلاس"
+      },
+      "specsNote": "مشخصات فنی: مطابق نام تیپ"
+    },
+    {
+      "id": "k45-changan-cs55assembled",
+      "brand": "چانگان",
+      "name": "CS55 پلاس مونتاژ",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-changan-uni-t",
+      "brand": "چانگان",
+      "name": "UNI-T",
+      "timingKnown": false,
+      "specs": {
+        "engineCc": 1494,
+        "powerHp": 188,
+        "torqueNm": 300,
+        "transmission": "دوکلاچه",
+        "fuel": "بنزین",
+        "body": "کراس اوور",
+        "weightKg": 1465,
+        "source": "https://www.khodrobank.com/cars/چانگان/520/چانگان-UNI-T"
       },
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
@@ -3617,6 +5653,30 @@
       "specsNote": "مشخصات فنی: مطابق نام تیپ"
     },
     {
+      "id": "k45-changan-eadoev460",
+      "brand": "چانگان",
+      "name": "ایدو EV460",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-capra-bsinglecab",
+      "brand": "کاپرا",
+      "name": "B تک کابین",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-capra-bdoublecab",
+      "brand": "کاپرا",
+      "name": "B دو کابین",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-capra-u2cab",
+      "brand": "کاپرا",
+      "name": "U دو کابین",
+      "timingKnown": false
+    },
+    {
       "id": "capra-sry-avl",
       "brand": "کاپرا",
       "name": "سری اول",
@@ -3631,6 +5691,60 @@
       "timingKnown": false,
       "manualTitle": "دفترچه رسمی کاپرا سری دوم — راهنما",
       "manualUrl": "https://cdn-sth1.bama.ir/uploads/BamaImages/News/1c6869dc-73d8-49c8-9ce8-b392ef283c95/capra-2.pdf"
+    },
+    {
+      "id": "k45-kmc-a5",
+      "brand": "کی ام سی",
+      "name": "A5",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-kmc-ej7",
+      "brand": "کی ام سی",
+      "name": "EJ7 E50A",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-kmc-j7",
+      "brand": "کی ام سی",
+      "name": "J7",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-kmc-sr3",
+      "brand": "کی ام سی",
+      "name": "SR3",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-kmc-sr6",
+      "brand": "کی ام سی",
+      "name": "SR6",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-kmc-t8",
+      "brand": "کی ام سی",
+      "name": "T8",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-kmc-t9",
+      "brand": "کی ام سی",
+      "name": "T9",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-kmc-x5",
+      "brand": "کی ام سی",
+      "name": "X5",
+      "timingKnown": false
+    },
+    {
+      "id": "k45-kmc-eagle",
+      "brand": "کی ام سی",
+      "name": "ایگل",
+      "timingKnown": false
     },
     {
       "id": "greatwall-haval-h6-azym-khvdrv",

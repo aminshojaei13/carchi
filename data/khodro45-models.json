@@ -1,0 +1,4339 @@
+{
+  "source": "https://khodro45.com/pricing/",
+  "fetched": "2026-10-25",
+  "count": 262,
+  "models": [
+    {
+      "id": "k45-audi-a3l",
+      "brand": "آئودی",
+      "name": "A3L",
+      "slug": "audi-a3l",
+      "trims": [
+        "1.5 لیتر توربو پریمیوم"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 8200000000,
+      "priceMax": 12000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-audi-q4etron",
+      "brand": "آئودی",
+      "name": "Q4 e-tron",
+      "slug": "audi-q4etron",
+      "trims": [
+        "40"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 9550000000,
+      "priceMax": 15000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-audi-q5etron40",
+      "brand": "آئودی",
+      "name": "Q5 e-tron 40",
+      "slug": "audi-q5etron40",
+      "trims": [
+        "تیپ 1",
+        "تیپ 2",
+        "تیپ 3",
+        "تیپ 4",
+        "تیپ 5",
+        "تیپ 6"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "priceMin": 10826000000,
+      "priceMax": 18000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-amg-tooca",
+      "brand": "آرتابان",
+      "name": "توکا",
+      "slug": "amg-tooca",
+      "trims": [
+        "ساده"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 4180000000,
+      "priceMax": 6200000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-avatr-07",
+      "brand": "آواتر",
+      "name": "07",
+      "slug": "avatr-07",
+      "trims": [
+        "اولترا EREV"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 25500000000,
+      "priceMax": 25500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-avatr-11ev",
+      "brand": "آواتر",
+      "name": "11EV",
+      "slug": "avatr-11ev",
+      "trims": [
+        "425 کیلووات"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 23000000000,
+      "priceMax": 26000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-avatr-12",
+      "brand": "آواتر",
+      "name": "12",
+      "slug": "avatr-12",
+      "trims": [
+        "اولترا EREV"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 8920000000,
+      "priceMax": 30000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-im-ls7",
+      "brand": "آی ام",
+      "name": "LS7",
+      "slug": "im-ls7",
+      "trims": [
+        "لاکچری"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 11417000000,
+      "priceMax": 11417000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-skywell-hti",
+      "brand": "اسکای ول",
+      "name": "نبکا هیبرید HTi",
+      "slug": "skywell-hti",
+      "trims": [
+        "1.5 لیتر"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 3303000000,
+      "priceMax": 5100000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-skoda-octaviapro",
+      "brand": "اشکودا",
+      "name": "اکتاویا پرو",
+      "slug": "skoda-octaviapro",
+      "trims": [
+        "لاکچری",
+        "پریمیوم"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 4700000000,
+      "priceMax": 7900000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-skoda-superb",
+      "brand": "اشکودا",
+      "name": "سوپرب",
+      "slug": "skoda-superb",
+      "trims": [
+        "1.4 لیتر توربو"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 6900000000,
+      "priceMax": 8300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-skoda-karoq",
+      "brand": "اشکودا",
+      "name": "کاروک",
+      "slug": "skoda-karoq",
+      "trims": [
+        "1.4 لیتر توربو"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 4750000000,
+      "priceMax": 7300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mg-4ev",
+      "brand": "ام جی",
+      "name": "4EV",
+      "slug": "mg-4ev",
+      "trims": [
+        "150 کیلووات"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 5900000000,
+      "priceMax": 6750000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mg-5",
+      "brand": "ام جی",
+      "name": "5",
+      "slug": "mg-5",
+      "trims": [
+        "1.5 لیتر"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 5150000000,
+      "priceMax": 5750000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mg-gt",
+      "brand": "ام جی",
+      "name": "GT",
+      "slug": "mg-gt",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 6200000000,
+      "priceMax": 6750000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mvm-x33cross",
+      "brand": "ام وی ام",
+      "name": "X33 کراس",
+      "slug": "mvm-x33cross",
+      "trims": [
+        "اتوماتیک",
+        "دنده ای"
+      ],
+      "years": [
+        1403,
+        1404,
+        1405
+      ],
+      "priceMin": 2922000000,
+      "priceMax": 4500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mvm-x5",
+      "brand": "ام وی ام",
+      "name": "X5",
+      "slug": "mvm-x5",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        1405
+      ],
+      "priceMin": 3900000000,
+      "priceMax": 5900000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mvm-x55pro",
+      "brand": "ام وی ام",
+      "name": "X55 پرو",
+      "slug": "mvm-x55pro",
+      "trims": [
+        "IE",
+        "Li"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 5200000000,
+      "priceMax": 5400000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mvm-x77",
+      "brand": "ام وی ام",
+      "name": "X77",
+      "slug": "mvm-x77",
+      "trims": [
+        "الیت"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 4116500000,
+      "priceMax": 6600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mvm-arrizo5ev",
+      "brand": "ام وی ام",
+      "name": "آریزو 5ev",
+      "slug": "mvm-arrizo5ev",
+      "trims": [
+        "48 کیلووات"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 3600000000,
+      "priceMax": 3600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-oshan-e2pro",
+      "brand": "اوشان",
+      "name": "E2 پرو",
+      "slug": "oshan-e2pro",
+      "trims": [
+        "160 کیلووات"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 2880000000,
+      "priceMax": 2880000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-oshan-uni-z",
+      "brand": "اوشان",
+      "name": "UNI-Z",
+      "slug": "oshan-uni-z",
+      "trims": [
+        "هیبرید"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 3980000000,
+      "priceMax": 10000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-aventra-u75plus",
+      "brand": "اونترا",
+      "name": "U75 Plus",
+      "slug": "aventra-u75plus",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 3790000000,
+      "priceMax": 6800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-opel-mokka",
+      "brand": "اوپل",
+      "name": "موکا",
+      "slug": "opel-mokka",
+      "trims": [
+        "1.2 لیتر توربو"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 5600000000,
+      "priceMax": 8500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-opel-corsa",
+      "brand": "اوپل",
+      "name": "کورسا",
+      "slug": "opel-corsa",
+      "trims": [
+        "1.2 لیتر توربو"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 2850000000,
+      "priceMax": 6500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-xtrim-lx",
+      "brand": "اکستریم",
+      "name": "LX SX",
+      "slug": "xtrim-lx",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 6013000000,
+      "priceMax": 8600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-xtrim-txl",
+      "brand": "اکستریم",
+      "name": "TXL TX",
+      "slug": "xtrim-txl",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 7594000000,
+      "priceMax": 11600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-xtrim-vx",
+      "brand": "اکستریم",
+      "name": "VX QX",
+      "slug": "xtrim-vx",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 9238000000,
+      "priceMax": 15000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-reera-ef7p",
+      "brand": "ایران خودرو",
+      "name": "ری را EF7P",
+      "slug": "reera-ef7p",
+      "trims": [
+        "1.7 لیتر توربو"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 2276000000,
+      "priceMax": 5200000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-eres-hm5",
+      "brand": "ایرس",
+      "name": "HM5",
+      "slug": "eres-hm5",
+      "trims": [
+        "1.5 لیتر توربو EREV"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 7449000000,
+      "priceMax": 14000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-infinite-explorer",
+      "brand": "اینفینیت",
+      "name": "اکسپلورر",
+      "slug": "infinite-explorer",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        2023
+      ],
+      "priceMin": 5400000000,
+      "priceMax": 5400000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-envoy-hybrid",
+      "brand": "اینوی",
+      "name": "هیبرید",
+      "slug": "envoy-hybrid",
+      "trims": [
+        "1.5 لیتر"
+      ],
+      "years": [
+        1405
+      ],
+      "priceMin": 2476000000,
+      "priceMax": 4500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-xpeng-g6ev",
+      "brand": "ایکس پنگ",
+      "name": "G6 EV",
+      "slug": "xpeng-g6ev",
+      "trims": [
+        "218 کیلووات"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 5520000000,
+      "priceMax": 5520000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-xpeng-g9",
+      "brand": "ایکس پنگ",
+      "name": "G9",
+      "slug": "xpeng-g9",
+      "trims": [
+        "تک موتوره",
+        "دو موتوره"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 7950000000,
+      "priceMax": 8550000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-xpeng-m03",
+      "brand": "ایکس پنگ",
+      "name": "مونا M03",
+      "slug": "xpeng-m03",
+      "trims": [
+        "160 کیلووات"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 3550000000,
+      "priceMax": 3550000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-baic-bj30",
+      "brand": "بایک",
+      "name": "BJ30e",
+      "slug": "baic-bj30",
+      "trims": [
+        "هیبرید"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 3963000000,
+      "priceMax": 11000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-baic-bj40l",
+      "brand": "بایک",
+      "name": "BJ40L",
+      "slug": "baic-bj40l",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 12000000000,
+      "priceMax": 12000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-bestune-t77",
+      "brand": "بستیون",
+      "name": "T77",
+      "slug": "bestune-t77",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2023
+      ],
+      "priceMin": 5500000000,
+      "priceMax": 5500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-bestune-nat",
+      "brand": "بستیون",
+      "name": "نات",
+      "slug": "bestune-nat",
+      "trims": [
+        "120 کیلووات"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 1236000000,
+      "priceMax": 4000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-bac-x3pro",
+      "brand": "بک",
+      "name": "X3 Pro",
+      "slug": "bac-x3pro",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 2135000000,
+      "priceMax": 4350000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-bmw-ix1",
+      "brand": "بی ام و",
+      "name": "iX1",
+      "slug": "bmw-ix1",
+      "trims": [
+        "eDrive 25L"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 18000000000,
+      "priceMax": 18000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-bmw-ix3",
+      "brand": "بی ام و",
+      "name": "iX3",
+      "slug": "bmw-ix3",
+      "trims": [
+        "Leading"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 12000000000,
+      "priceMax": 24000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-bmw-x1",
+      "brand": "بی ام و",
+      "name": "X1",
+      "slug": "bmw-x1",
+      "trims": [
+        "sDrive 20Li"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 15500000000,
+      "priceMax": 16500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-bmw-x2",
+      "brand": "بی ام و",
+      "name": "X2",
+      "slug": "bmw-x2",
+      "trims": [
+        "sDrive 18i",
+        "sDrive 25i"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "priceMin": 19500000000,
+      "priceMax": 26000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-bmw-2seriesgrancoupe",
+      "brand": "بی ام و",
+      "name": "سری 2 گرن کوپه",
+      "slug": "bmw-2seriesgrancoupe",
+      "trims": [
+        "225L",
+        "225i"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 12250000000,
+      "priceMax": 19500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-bmw-3sedan",
+      "brand": "بی ام و",
+      "name": "سری 3 سدان",
+      "slug": "bmw-3sedan",
+      "trims": [
+        "325i"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "priceMin": 22500000000,
+      "priceMax": 24500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-bmw-iseries",
+      "brand": "بی ام و",
+      "name": "سری i",
+      "slug": "bmw-iseries",
+      "trims": [
+        "i3 eDrive 35L"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 20000000000,
+      "priceMax": 20000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-baw-212t01",
+      "brand": "بی ای دبلیو",
+      "name": "212",
+      "slug": "baw-212t01",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        1405
+      ],
+      "priceMin": 4990000000,
+      "priceMax": 4990000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-byd-dolphin",
+      "brand": "بی وای دی",
+      "name": "دلفین",
+      "slug": "byd-dolphin",
+      "trims": [
+        "Fashion"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 3400000000,
+      "priceMax": 3400000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-byd-destroyer",
+      "brand": "بی وای دی",
+      "name": "دیسترویر 05 DMi",
+      "slug": "byd-destroyer",
+      "trims": [
+        "لاکچری"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 5600000000,
+      "priceMax": 5600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-byd-songplusdmi",
+      "brand": "بی وای دی",
+      "name": "سانگ پلاس DMi",
+      "slug": "byd-songplusdmi",
+      "trims": [
+        "1.5 لیتر"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 4095000000,
+      "priceMax": 12100000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-byd-sealion",
+      "brand": "بی وای دی",
+      "name": "سی لاین 06 DMi",
+      "slug": "byd-sealion",
+      "trims": [
+        "پایلوت پلاس 170"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 7850000000,
+      "priceMax": 15000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-byd-seal",
+      "brand": "بی وای دی",
+      "name": "سیل 06 DMi",
+      "slug": "byd-seal",
+      "trims": [
+        "120km"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": null,
+      "priceMax": null,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-byd-seagull",
+      "brand": "بی وای دی",
+      "name": "سیگال",
+      "slug": "byd-seagull",
+      "trims": [
+        "Fly"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 2600000000,
+      "priceMax": 6200000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-byd-han",
+      "brand": "بی وای دی",
+      "name": "هان DMi",
+      "slug": "byd-han",
+      "trims": [
+        "125km"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": null,
+      "priceMax": null,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-byd-qinplus",
+      "brand": "بی وای دی",
+      "name": "چین پلاس DMi",
+      "slug": "byd-qinplus",
+      "trims": [
+        "55km"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 6200000000,
+      "priceMax": 6200000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-byd-qinl",
+      "brand": "بی وای دی",
+      "name": "چین ال DMi",
+      "slug": "byd-qinl",
+      "trims": [
+        "80km"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 4200000000,
+      "priceMax": 10500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-beijing-u5",
+      "brand": "بیجینگ",
+      "name": "U5 پلاس",
+      "slug": "beijing-u5",
+      "trims": [
+        "1.5 لیتر"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 1795000000,
+      "priceMax": 4600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-beijing-x55",
+      "brand": "بیجینگ",
+      "name": "X55",
+      "slug": "beijing-x55",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 6950000000,
+      "priceMax": 7050000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-tank-300",
+      "brand": "تانک",
+      "name": "300",
+      "slug": "tank-300",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 13700000000,
+      "priceMax": 13700000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-tank-300assembled",
+      "brand": "تانک",
+      "name": "300 مونتاژ",
+      "slug": "tank-300assembled",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 6295000000,
+      "priceMax": 13400000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-tank-500",
+      "brand": "تانک",
+      "name": "500",
+      "slug": "tank-500",
+      "trims": [
+        "هیبرید"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 10980000000,
+      "priceMax": 22000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-tank-500assembled",
+      "brand": "تانک",
+      "name": "500 مونتاژ",
+      "slug": "tank-500assembled",
+      "trims": [
+        "هیبرید"
+      ],
+      "years": [
+        1405
+      ],
+      "priceMin": 21200000000,
+      "priceMax": 21200000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-tank-700",
+      "brand": "تانک",
+      "name": "700",
+      "slug": "tank-700",
+      "trims": [
+        "3.0 لیتر توربو"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 28000000000,
+      "priceMax": 28000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-bz3",
+      "brand": "تویوتا",
+      "name": "bZ3",
+      "slug": "toyota-bz3",
+      "trims": [
+        "الیت پرو"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 2986000000,
+      "priceMax": 9300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-bz3x",
+      "brand": "تویوتا",
+      "name": "bZ3X",
+      "slug": "toyota-bz3x",
+      "trims": [
+        "520 پرو"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 5500000000,
+      "priceMax": 9800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-bz4x",
+      "brand": "تویوتا",
+      "name": "bZ4X",
+      "slug": "toyota-bz4x",
+      "trims": [
+        "615 مکس AWD",
+        "615 مکس FWD",
+        "615 پرو"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 4500000000,
+      "priceMax": 13000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-bz5",
+      "brand": "تویوتا",
+      "name": "bZ5",
+      "slug": "toyota-bz5",
+      "trims": [
+        "پرو پلاس"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 10600000000,
+      "priceMax": 16200000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-avalon",
+      "brand": "تویوتا",
+      "name": "آوالون هیبرید",
+      "slug": "toyota-avalon",
+      "trims": [
+        "2.5 لیتر"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 19300000000,
+      "priceMax": 19300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-rav4hev",
+      "brand": "تویوتا",
+      "name": "راوفور هیبرید",
+      "slug": "toyota-rav4hev",
+      "trims": [
+        "تک دیفرانسیل",
+        "دو دیفرانسیل"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 15000000000,
+      "priceMax": 17000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-frontlander",
+      "brand": "تویوتا",
+      "name": "فرانت لندر",
+      "slug": "toyota-frontlander",
+      "trims": [
+        "2.0 لیتر هیبرید"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "priceMin": 5392000000,
+      "priceMax": 11300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-4runner",
+      "brand": "تویوتا",
+      "name": "فوررانر",
+      "slug": "toyota-4runner",
+      "trims": [
+        "2.4 لیتر لیمیتد"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 27700000000,
+      "priceMax": 27700000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-4runnerhybrid",
+      "brand": "تویوتا",
+      "name": "فوررانر هیبرید",
+      "slug": "toyota-4runnerhybrid",
+      "trims": [
+        "2.4 لیتر پلاتینیوم"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 29200000000,
+      "priceMax": 29200000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-landcruiser4door",
+      "brand": "تویوتا",
+      "name": "لندکروز چهار در",
+      "slug": "toyota-landcruiser4door",
+      "trims": [
+        "6 سیلندر 3.5 توربو VX-R"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "priceMin": 63300000000,
+      "priceMax": 68300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-levin",
+      "brand": "تویوتا",
+      "name": "لوین",
+      "slug": "toyota-levin",
+      "trims": [
+        "1.2 لیتر توربو"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 7800000000,
+      "priceMax": 7800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-levinhybrid",
+      "brand": "تویوتا",
+      "name": "لوین هیبرید",
+      "slug": "toyota-levinhybrid",
+      "trims": [
+        "1.8 لیتر اسپرت ادیشن",
+        "1.8 لیتر ساده"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 5587000000,
+      "priceMax": 9100000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-highlanderhybrid",
+      "brand": "تویوتا",
+      "name": "هایلندر هیبرید",
+      "slug": "toyota-highlanderhybrid",
+      "trims": [
+        "2.5 لیتر دو دیفرانسیل"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 26300000000,
+      "priceMax": 29300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-wildlander",
+      "brand": "تویوتا",
+      "name": "وایلدلندر",
+      "slug": "toyota-wildlander",
+      "trims": [
+        "2.0 لیتر دو دیفرانسیل لاکچری پلاس",
+        "2.0 لیتر دو دیفرانسیل پریمیوم"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 3244000000,
+      "priceMax": 13400000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-venza",
+      "brand": "تویوتا",
+      "name": "ونزا",
+      "slug": "toyota-venza",
+      "trims": [
+        "2.0 لیتر لاکچری",
+        "2.0 لیتر لاکچری پلاس",
+        "2.0 لیتر پریمیوم"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 13300000000,
+      "priceMax": 16000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-prado4door",
+      "brand": "تویوتا",
+      "name": "پرادو چهار در",
+      "slug": "toyota-prado4door",
+      "trims": [
+        "2.4 لیتر توربو"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 42300000000,
+      "priceMax": 46300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-corollacross",
+      "brand": "تویوتا",
+      "name": "کرولا کراس",
+      "slug": "toyota-corollacross",
+      "trims": [
+        "2.0 لیتر"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 4497000000,
+      "priceMax": 8550000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-corollacrosshybrid",
+      "brand": "تویوتا",
+      "name": "کرولا کراس هیبرید",
+      "slug": "toyota-corollacrosshybrid",
+      "trims": [
+        "2.0 لیتر"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "priceMin": 5900000000,
+      "priceMax": 10150000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-corollahybrid",
+      "brand": "تویوتا",
+      "name": "کرولا هیبرید",
+      "slug": "toyota-corollahybrid",
+      "trims": [
+        "1.8 لیتر الیت"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "priceMin": 5310500000,
+      "priceMax": 9250000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-camry",
+      "brand": "تویوتا",
+      "name": "کمری",
+      "slug": "toyota-camry",
+      "trims": [
+        "2.0 لیتر"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 13800000000,
+      "priceMax": 13800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-toyota-yarissedan",
+      "brand": "تویوتا",
+      "name": "یاریس صندوق دار",
+      "slug": "toyota-yarissedan",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 3250000000,
+      "priceMax": 6300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-tigard-l7plus",
+      "brand": "تیگارد",
+      "name": "L7 پلاس",
+      "slug": "tigard-l7plus",
+      "trims": [
+        "2.4 لیتر"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 3270000000,
+      "priceMax": 3270000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-tigard-x35",
+      "brand": "تیگارد",
+      "name": "X35",
+      "slug": "tigard-x35",
+      "trims": [
+        "اتوماتیک",
+        "پلاس"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 3810000000,
+      "priceMax": 4170000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-tigard-tissans05",
+      "brand": "تیگارد",
+      "name": "تیسان S05",
+      "slug": "tigard-tissans05",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 2520000000,
+      "priceMax": 4700000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-jetta-vs5",
+      "brand": "جتا",
+      "name": "VS5",
+      "slug": "jetta-vs5",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 5800000000,
+      "priceMax": 5800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-jetta-vs7",
+      "brand": "جتا",
+      "name": "VS7",
+      "slug": "jetta-vs7",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 6200000000,
+      "priceMax": 6200000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-genesis-g80",
+      "brand": "جنسیس",
+      "name": "G80",
+      "slug": "genesis-g80",
+      "trims": [
+        "2.5 لیتر توربو"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 48000000000,
+      "priceMax": 48000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-genesis-gv70",
+      "brand": "جنسیس",
+      "name": "GV70",
+      "slug": "genesis-gv70",
+      "trims": [
+        "2.5 لیتر توربو"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 38000000000,
+      "priceMax": 38000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-jac-j4",
+      "brand": "جک",
+      "name": "J4",
+      "slug": "jac-j4",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 1534000000,
+      "priceMax": 3350000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-jac-s3",
+      "brand": "جک",
+      "name": "S3",
+      "slug": "jac-s3",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 3650000000,
+      "priceMax": 3650000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-gac-es9",
+      "brand": "جی ای سی",
+      "name": "ES9",
+      "slug": "gac-es9",
+      "trims": [
+        "پریمیوم"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 8490000000,
+      "priceMax": 14500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-gac-gs3emzoom",
+      "brand": "جی ای سی",
+      "name": "GS3 Emzoom",
+      "slug": "gac-gs3emzoom",
+      "trims": [
+        "1.5 لیتر توربو",
+        "GLS",
+        "GS"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "priceMin": 4700000000,
+      "priceMax": 6223000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-gac-gs8",
+      "brand": "جی ای سی",
+      "name": "GS8",
+      "slug": "gac-gs8",
+      "trims": [
+        "تک دیفرانسیل GL",
+        "دو دیفرانسیل GL"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 8958500000,
+      "priceMax": 13000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-gac-m8",
+      "brand": "جی ای سی",
+      "name": "M8",
+      "slug": "gac-m8",
+      "trims": [
+        "GL"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 9990000000,
+      "priceMax": 9990000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-gac-empow",
+      "brand": "جی ای سی",
+      "name": "امپو",
+      "slug": "gac-empow",
+      "trims": [
+        "1.5 لیتر توربو GL",
+        "1.5 لیتر توربو GS"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 5887000000,
+      "priceMax": 6924000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-gac-empowhybrid",
+      "brand": "جی ای سی",
+      "name": "امپو هیبرید",
+      "slug": "gac-empowhybrid",
+      "trims": [
+        "2.0 لیتر فلگشیپ",
+        "2.0 لیتر پرو"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 3200000000,
+      "priceMax": 6500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-gac-emkoo",
+      "brand": "جی ای سی",
+      "name": "امکو",
+      "slug": "gac-emkoo",
+      "trims": [
+        "1.5 لیتر توربو GL",
+        "1.5 لیتر توربو GS"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 6440000000,
+      "priceMax": 7140500000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-gac-emkoohybrid",
+      "brand": "جی ای سی",
+      "name": "امکو هیبرید",
+      "slug": "gac-emkoohybrid",
+      "trims": [
+        "2.0 لیتر فلگشیپ",
+        "2.0 لیتر پرو"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 3500000000,
+      "priceMax": 6800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-geely-azkarra",
+      "brand": "جیلی",
+      "name": "آزکارا",
+      "slug": "geely-azkarra",
+      "trims": [
+        "هیبرید"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 6800000000,
+      "priceMax": 6800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-dongfeng-e2plus",
+      "brand": "دانگ فنگ",
+      "name": "e2 پلاس نامی باکس",
+      "slug": "dongfeng-e2plus",
+      "trims": [
+        "70 کیلووات"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 3680000000,
+      "priceMax": 3680000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-dongfeng-e70",
+      "brand": "دانگ فنگ",
+      "name": "E70",
+      "slug": "dongfeng-e70",
+      "trims": [
+        "110 کیلووات"
+      ],
+      "years": [
+        2023
+      ],
+      "priceMin": 1011500000,
+      "priceMax": 2850000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-dongfeng-inroads",
+      "brand": "دانگ فنگ",
+      "name": "اینرودز",
+      "slug": "dongfeng-inroads",
+      "trims": [
+        "دنده ای"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 2250000000,
+      "priceMax": 2637000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-dongfeng-shinemax",
+      "brand": "دانگ فنگ",
+      "name": "شاین مکس",
+      "slug": "dongfeng-shinemax",
+      "trims": [
+        "هیبرید"
+      ],
+      "years": [
+        2023
+      ],
+      "priceMin": 5350000000,
+      "priceMax": 5350000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-dacia-dusterhybrid",
+      "brand": "داچیا",
+      "name": "داستر هیبرید",
+      "slug": "dacia-dusterhybrid",
+      "trims": [
+        "جرنی"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 8800000000,
+      "priceMax": 8800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-dayun-y7",
+      "brand": "دایون",
+      "name": "Y7",
+      "slug": "dayun-y7",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 6100000000,
+      "priceMax": 6100000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-dignity-prestige",
+      "brand": "دیگنیتی",
+      "name": "پرستیژ",
+      "slug": "dignity-prestige",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 7850000000,
+      "priceMax": 7850000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-renault-arkanaxm3",
+      "brand": "رنو",
+      "name": "آرکانا XM3",
+      "slug": "renault-arkanaxm3",
+      "trims": [
+        "1.6 لیتر"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 3490000000,
+      "priceMax": 8000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-renault-grandkoleos",
+      "brand": "رنو",
+      "name": "گرند کولیوس",
+      "slug": "renault-grandkoleos",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 14600000000,
+      "priceMax": 14600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-roewe-erx5",
+      "brand": "روئوه",
+      "name": "eRX5",
+      "slug": "roewe-erx5",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2023
+      ],
+      "priceMin": 2164000000,
+      "priceMax": 6800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-respect-prime",
+      "brand": "ریسپکت",
+      "name": "پرایم",
+      "slug": "respect-prime",
+      "trims": [
+        "تیپ 2"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 3827000000,
+      "priceMax": 6150000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-zamyad-extendex",
+      "brand": "زامیاد",
+      "name": "اکستند EX",
+      "slug": "zamyad-extendex",
+      "trims": [
+        "بنزینی",
+        "دوگانه سوز"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 1799000000,
+      "priceMax": 2400000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-bahman-g9",
+      "brand": "زد ایکس اتو",
+      "name": "G9",
+      "slug": "bahman-g9",
+      "trims": [
+        "2.0 لیتر اتوماتیک"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 9600000000,
+      "priceMax": 9600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-zotye-dl5",
+      "brand": "زوتی",
+      "name": "DL5",
+      "slug": "zotye-dl5",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 4500000000,
+      "priceMax": 4500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-seat-atecaassembled",
+      "brand": "سئات",
+      "name": "آتکا مونتاژ",
+      "slug": "seat-atecaassembled",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        1402
+      ],
+      "priceMin": 8900000000,
+      "priceMax": 9290000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-ssangyong-torres",
+      "brand": "سانگ یانگ",
+      "name": "تورس",
+      "slug": "ssangyong-torres",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 8155500000,
+      "priceMax": 8155500000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-ssangyong-tivoli",
+      "brand": "سانگ یانگ",
+      "name": "تیوولی",
+      "slug": "ssangyong-tivoli",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 5450000000,
+      "priceMax": 5450000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-ssangyong-rexton",
+      "brand": "سانگ یانگ",
+      "name": "رکستون",
+      "slug": "ssangyong-rexton",
+      "trims": [
+        "G4"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 11700000000,
+      "priceMax": 11700000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-ssangyong-mussograndkhan",
+      "brand": "سانگ یانگ",
+      "name": "موسو گرند خان",
+      "slug": "ssangyong-mussograndkhan",
+      "trims": [
+        "Q300 بنزینی",
+        "Q300 دیزلی",
+        "ساهارا",
+        "سیگنچر"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 4290000000,
+      "priceMax": 12230000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-ssangyong-newactyon",
+      "brand": "سانگ یانگ",
+      "name": "نیو اکتیون",
+      "slug": "ssangyong-newactyon",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 9659000000,
+      "priceMax": 9659000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-ssangyong-korando",
+      "brand": "سانگ یانگ",
+      "name": "کوراندو",
+      "slug": "ssangyong-korando",
+      "trims": [
+        "1.5 لیتر توربو 2WD",
+        "1.5 لیتر توربو AWD"
+      ],
+      "years": [
+        2023,
+        2026
+      ],
+      "priceMin": 5950000000,
+      "priceMax": 7230000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-atlas-at",
+      "brand": "سایپا",
+      "name": "اطلس اتوماتیک",
+      "slug": "atlas-at",
+      "trims": [
+        "E پلاس"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 1200000000,
+      "priceMax": 2460000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-atlas-g",
+      "brand": "سایپا",
+      "name": "اطلس G",
+      "slug": "atlas-g",
+      "trims": [
+        "دنده ای"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 890000000,
+      "priceMax": 2030000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-atlas-gl",
+      "brand": "سایپا",
+      "name": "اطلس GL",
+      "slug": "atlas-gl",
+      "trims": [
+        "دنده ای"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 840000000,
+      "priceMax": 1910000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-atlas-s",
+      "brand": "سایپا",
+      "name": "اطلس S",
+      "slug": "atlas-s",
+      "trims": [
+        "دنده ای"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 803500000,
+      "priceMax": 1820000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-sahand-g",
+      "brand": "سایپا",
+      "name": "سهند G",
+      "slug": "sahand-g",
+      "trims": [
+        "بنزینی",
+        "دوگانه سوز"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 909000000,
+      "priceMax": 1990000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-sahand-plusat",
+      "brand": "سایپا",
+      "name": "سهند پلاس اتوماتیک E",
+      "slug": "sahand-plusat",
+      "trims": [
+        "تیپ 3"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 1080900000,
+      "priceMax": 2380000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-sahand-s",
+      "brand": "سایپا",
+      "name": "سهند S",
+      "slug": "sahand-s",
+      "trims": [
+        "بنزینی",
+        "دوگانه سوز"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 838000000,
+      "priceMax": 1870000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-suzuki-baleno",
+      "brand": "سوزوکی",
+      "name": "بالنو",
+      "slug": "suzuki-baleno",
+      "trims": [
+        "1.5 لیتر"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 2800000000,
+      "priceMax": 5950000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-suzuki-jimny3door",
+      "brand": "سوزوکی",
+      "name": "جیمنی 3 در",
+      "slug": "suzuki-jimny3door",
+      "trims": [
+        "اتوماتیک",
+        "دنده ای"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 3960000000,
+      "priceMax": 8150000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-suzuki-jimny5door",
+      "brand": "سوزوکی",
+      "name": "جیمنی 5 در",
+      "slug": "suzuki-jimny5door",
+      "trims": [
+        "1.5 لیتر"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 4600000000,
+      "priceMax": 8450000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-suzuki-swift",
+      "brand": "سوزوکی",
+      "name": "سوییفت",
+      "slug": "suzuki-swift",
+      "trims": [
+        "1.2 لیتر"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 2990000000,
+      "priceMax": 5850000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-suzuki-ciaz",
+      "brand": "سوزوکی",
+      "name": "سیاز",
+      "slug": "suzuki-ciaz",
+      "trims": [
+        "1.5 لیتر"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 1720000000,
+      "priceMax": 5250000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-suzuki-fronxhybrid",
+      "brand": "سوزوکی",
+      "name": "فرانکس هیبرید",
+      "slug": "suzuki-fronxhybrid",
+      "trims": [
+        "1.5 لیتر"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 2000000000,
+      "priceMax": 6450000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-suzuki-grandvitara",
+      "brand": "سوزوکی",
+      "name": "گراند ویتارا وارداتی",
+      "slug": "suzuki-grandvitara",
+      "trims": [
+        "هیبرید"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "priceMin": 2340000000,
+      "priceMax": 8250000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-citroen-c3xr",
+      "brand": "سیتروئن",
+      "name": "C3-XR",
+      "slug": "citroen-c3xr",
+      "trims": [
+        "تیپ V1"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 3274000000,
+      "priceMax": 5150000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-cheval-6hev",
+      "brand": "شوال",
+      "name": "6HEV",
+      "slug": "cheval-6hev",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 4885000000,
+      "priceMax": 9400000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-farda-511",
+      "brand": "فردا",
+      "name": "511",
+      "slug": "farda-511",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 2850000000,
+      "priceMax": 2850000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-farda-sx5",
+      "brand": "فردا",
+      "name": "SX5",
+      "slug": "farda-sx5",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 4550000000,
+      "priceMax": 4550000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-farda-t5",
+      "brand": "فردا",
+      "name": "T5",
+      "slug": "farda-t5",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 5350000000,
+      "priceMax": 5350000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-farda-t5plus",
+      "brand": "فردا",
+      "name": "T5 پلاس",
+      "slug": "farda-t5plus",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 6350000000,
+      "priceMax": 6350000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-farda-m4",
+      "brand": "فردا",
+      "name": "سوبا M4",
+      "slug": "farda-m4",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1403,
+        1404
+      ],
+      "priceMin": 6500000000,
+      "priceMax": 7000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-foton-tunland",
+      "brand": "فوتون",
+      "name": "تونلند",
+      "slug": "foton-tunland",
+      "trims": [
+        "G7"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 2970000000,
+      "priceMax": 8800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-volkswagen-id4crozz",
+      "brand": "فولکس واگن",
+      "name": "ID.4 Crozz",
+      "slug": "volkswagen-id4crozz",
+      "trims": [
+        "PRO",
+        "PURE",
+        "PURE PLUS"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 4590000000,
+      "priceMax": 12200000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-volkswagen-idunyx",
+      "brand": "فولکس واگن",
+      "name": "آی دی یونیکس",
+      "slug": "volkswagen-idunyx",
+      "trims": [
+        "اولترا",
+        "پیور"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 4990000000,
+      "priceMax": 14500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-volkswagen-tayronl",
+      "brand": "فولکس واگن",
+      "name": "تایرون L",
+      "slug": "volkswagen-tayronl",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 5540000000,
+      "priceMax": 11500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-volkswagen-teramont",
+      "brand": "فولکس واگن",
+      "name": "ترامونت",
+      "slug": "volkswagen-teramont",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 24000000000,
+      "priceMax": 24000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-volkswagen-troc",
+      "brand": "فولکس واگن",
+      "name": "تی راک",
+      "slug": "volkswagen-troc",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 4440000000,
+      "priceMax": 10000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-volkswagen-tiguanprol",
+      "brand": "فولکس واگن",
+      "name": "تیگوان PRO L",
+      "slug": "volkswagen-tiguanprol",
+      "trims": [
+        "R-LINE 2WD",
+        "R-LINE 4WD"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 3840000000,
+      "priceMax": 16000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-volkswagen-golf",
+      "brand": "فولکس واگن",
+      "name": "گلف",
+      "slug": "volkswagen-golf",
+      "trims": [
+        "GTI"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 22000000000,
+      "priceMax": 22000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-fownix-f9",
+      "brand": "فونیکس",
+      "name": "F9",
+      "slug": "fownix-f9",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        1405
+      ],
+      "priceMin": 6208000000,
+      "priceMax": 12100000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-fownix-fx",
+      "brand": "فونیکس",
+      "name": "FX",
+      "slug": "fownix-fx",
+      "trims": [
+        "پریمیوم تک دیفرانسیل",
+        "پریمیوم دو دیفرانسیل"
+      ],
+      "years": [
+        1403,
+        1404,
+        1405
+      ],
+      "priceMin": 4940000000,
+      "priceMax": 7600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-fownix-fxev",
+      "brand": "فونیکس",
+      "name": "FX EV",
+      "slug": "fownix-fxev",
+      "trims": [
+        "150 کیلووات"
+      ],
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "priceMin": 4944500000,
+      "priceMax": 6500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-fownix-arrizo6pro",
+      "brand": "فونیکس",
+      "name": "آریزو 6 پرو",
+      "slug": "fownix-arrizo6pro",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 5600000000,
+      "priceMax": 5600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-fownix-arrizo6gt",
+      "brand": "فونیکس",
+      "name": "آریزو 6 جی تی Z6",
+      "slug": "fownix-arrizo6gt",
+      "trims": [
+        "اکسلنت"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 4195000000,
+      "priceMax": 6400000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-fownix-arrizo8hybrid",
+      "brand": "فونیکس",
+      "name": "آریزو 8 هیبرید Z8",
+      "slug": "fownix-arrizo8hybrid",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 8500000000,
+      "priceMax": 8500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-fownix-arizo8",
+      "brand": "فونیکس",
+      "name": "آریزو 8 Z8",
+      "slug": "fownix-arizo8",
+      "trims": [
+        "اکسلنت"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 6024500000,
+      "priceMax": 8600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-fownix-tiggo7pro",
+      "brand": "فونیکس",
+      "name": "تیگو 7 پرو",
+      "slug": "fownix-tiggo7pro",
+      "trims": [
+        "پریمیوم"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 6600000000,
+      "priceMax": 6600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-fownix-tiggo7prohybrid",
+      "brand": "فونیکس",
+      "name": "تیگو 7 پرو هیبرید",
+      "slug": "fownix-tiggo7prohybrid",
+      "trims": [
+        "e پلاس"
+      ],
+      "years": [
+        1403,
+        1404,
+        1405
+      ],
+      "priceMin": 5560000000,
+      "priceMax": 7400000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-fownix-tiggo7promax",
+      "brand": "فونیکس",
+      "name": "تیگو 7 پرو مکس",
+      "slug": "fownix-tiggo7promax",
+      "trims": [
+        "تک دیفرانسیل",
+        "دو دیفرانسیل"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 7200000000,
+      "priceMax": 7900000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-fownix-f8pro",
+      "brand": "فونیکس",
+      "name": "تیگو 8 پرو هیبرید F8 Hybrid",
+      "slug": "fownix-f8pro",
+      "trims": [
+        "e پلاس"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 6065000000,
+      "priceMax": 9600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-fownix-f8promax",
+      "brand": "فونیکس",
+      "name": "تیگو 8 پرو مکس F8 Max",
+      "slug": "fownix-f8promax",
+      "trims": [
+        "IE"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 6919000000,
+      "priceMax": 10100000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-fidelity-elite",
+      "brand": "فیدلیتی",
+      "name": "الیت",
+      "slug": "fidelity-elite",
+      "trims": [
+        "5 نفره",
+        "7 نفره"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 6458000000,
+      "priceMax": 8000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-fidelity-prestige",
+      "brand": "فیدلیتی",
+      "name": "پرستیژ",
+      "slug": "fidelity-prestige",
+      "trims": [
+        "هفت نفره",
+        "پنج نفره"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 9900000000,
+      "priceMax": 10200000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-lamari-echo",
+      "brand": "لاماری",
+      "name": "اکو",
+      "slug": "lamari-echo",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 3300000000,
+      "priceMax": 5550000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-lamari-eama",
+      "brand": "لاماری",
+      "name": "ایما",
+      "slug": "lamari-eama",
+      "trims": [
+        "1.5 لیتر اتوماتیک",
+        "هیبرید"
+      ],
+      "years": [
+        1404,
+        1405,
+        2023,
+        2024,
+        2025
+      ],
+      "priceMin": 2798000000,
+      "priceMax": 8600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-lamari-neo",
+      "brand": "لاماری",
+      "name": "نئو",
+      "slug": "lamari-neo",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 2350000000,
+      "priceMax": 5600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-lamaco-flo",
+      "brand": "لاماکو",
+      "name": "فلو",
+      "slug": "lamaco-flo",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 1890000000,
+      "priceMax": 4400000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-lucano-l7",
+      "brand": "لوکانو",
+      "name": "L7",
+      "slug": "lucano-l7",
+      "trims": [
+        "1.6 لیتر توربو"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 6210000000,
+      "priceMax": 9200000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-lucano-l8",
+      "brand": "لوکانو",
+      "name": "L8",
+      "slug": "lucano-l8",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 8410000000,
+      "priceMax": 13500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-lexus-es",
+      "brand": "لکسوس",
+      "name": "ES",
+      "slug": "lexus-es",
+      "trims": [
+        "300h"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 32000000000,
+      "priceMax": 32000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-lexus-lx",
+      "brand": "لکسوس",
+      "name": "LX",
+      "slug": "lexus-lx",
+      "trims": [
+        "600"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 95000000000,
+      "priceMax": 110000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-leapmotor-t03",
+      "brand": "لیپ موتور",
+      "name": "T03",
+      "slug": "leapmotor-t03",
+      "trims": [
+        "80 کیلووات"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 2450000000,
+      "priceMax": 3500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mars-c300",
+      "brand": "مارس",
+      "name": "C300",
+      "slug": "mars-c300",
+      "trims": [
+        "ساده",
+        "پرو"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 6000000000,
+      "priceMax": 6300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mercedesbenz-eqesedan",
+      "brand": "مرسدس بنز",
+      "name": "EQE Sedan",
+      "slug": "mercedesbenz-eqesedan",
+      "trims": [
+        "500"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 30000000000,
+      "priceMax": 30000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mercedesbenz-eqesuv",
+      "brand": "مرسدس بنز",
+      "name": "EQE SUV",
+      "slug": "mercedesbenz-eqesuv",
+      "trims": [
+        "500"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 14200000000,
+      "priceMax": 32000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mercedesbenz-aclasssedan",
+      "brand": "مرسدس بنز",
+      "name": "کلاس A سدان",
+      "slug": "mercedesbenz-aclasssedan",
+      "trims": [
+        "A180L",
+        "A200",
+        "A200L"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 13300000000,
+      "priceMax": 24500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mercedesbenz-cclass",
+      "brand": "مرسدس بنز",
+      "name": "کلاس C",
+      "slug": "mercedesbenz-cclass",
+      "trims": [
+        "C200L"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 20000000000,
+      "priceMax": 20000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mercedesbenz-eqaclass",
+      "brand": "مرسدس بنز",
+      "name": "کلاس EQA",
+      "slug": "mercedesbenz-eqaclass",
+      "trims": [
+        "260"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 7500000000,
+      "priceMax": 16500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mercedesbenz-eqbclass",
+      "brand": "مرسدس بنز",
+      "name": "کلاس EQB",
+      "slug": "mercedesbenz-eqbclass",
+      "trims": [
+        "260"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 8600000000,
+      "priceMax": 19000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mercedesbenz-glbclass",
+      "brand": "مرسدس بنز",
+      "name": "کلاس GLB",
+      "slug": "mercedesbenz-glbclass",
+      "trims": [
+        "200"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 21000000000,
+      "priceMax": 21000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mercedesbenz-glcclasscoupe",
+      "brand": "مرسدس بنز",
+      "name": "کلاس GLC کوپه",
+      "slug": "mercedesbenz-glcclasscoupe",
+      "trims": [
+        "200 فورماتیک"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 27000000000,
+      "priceMax": 27000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mazda-3",
+      "brand": "مزدا",
+      "name": "3 وارداتی",
+      "slug": "mazda-3",
+      "trims": [
+        "2.0 لیتر پریمیوم"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 3537000000,
+      "priceMax": 12000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mazda-cx30",
+      "brand": "مزدا",
+      "name": "CX-30",
+      "slug": "mazda-cx30",
+      "trims": [
+        "2.0 لیتر"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 4273000000,
+      "priceMax": 12500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mazda-cx50",
+      "brand": "مزدا",
+      "name": "CX-50",
+      "slug": "mazda-cx50",
+      "trims": [
+        "2.5 لیتر"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 3690000000,
+      "priceMax": 15400000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mazda-ez6",
+      "brand": "مزدا",
+      "name": "EZ6",
+      "slug": "mazda-ez6",
+      "trims": [
+        "مکس",
+        "مکس اسپرت",
+        "مکس اسپرت لاکچری"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 6152000000,
+      "priceMax": 15900000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mazda-ez60",
+      "brand": "مزدا",
+      "name": "EZ60",
+      "slug": "mazda-ez60",
+      "trims": [
+        "1.5 لیتر EREV"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 8800000000,
+      "priceMax": 18000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-maxmotor-kalut",
+      "brand": "مکث",
+      "name": "کلوت",
+      "slug": "maxmotor-kalut",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1403
+      ],
+      "priceMin": 5200000000,
+      "priceMax": 5200000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-maxus-starh",
+      "brand": "مکسوس",
+      "name": "استار H",
+      "slug": "maxus-starh",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 4298000000,
+      "priceMax": 9100000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mitsubishi-outlander",
+      "brand": "میتسوبیشی",
+      "name": "اوتلندر",
+      "slug": "mitsubishi-outlander",
+      "trims": [
+        "2.5 لیتر AWD",
+        "تک دیفرانسیل",
+        "دو دیفرانسیل H لاین",
+        "دو دیفرانسیل M لاین"
+      ],
+      "years": [
+        2023,
+        2026
+      ],
+      "priceMin": 11800000000,
+      "priceMax": 20000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mitsubishi-eclipsecross",
+      "brand": "میتسوبیشی",
+      "name": "اکلیپس کراس",
+      "slug": "mitsubishi-eclipsecross",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2025,
+        2026
+      ],
+      "priceMin": 5692000000,
+      "priceMax": 12000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-mini-cooper",
+      "brand": "مینی",
+      "name": "کوپر",
+      "slug": "mini-cooper",
+      "trims": [
+        "5 در"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 12000000000,
+      "priceMax": 12000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-nevo-a05",
+      "brand": "نوو",
+      "name": "A05",
+      "slug": "nevo-a05",
+      "trims": [
+        "1.5 لیتر"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 2590000000,
+      "priceMax": 6800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-nissan-n6",
+      "brand": "نیسان",
+      "name": "N6",
+      "slug": "nissan-n6",
+      "trims": [
+        "180 مکس"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 5780000000,
+      "priceMax": 5780000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-nissan-n7",
+      "brand": "نیسان",
+      "name": "N7",
+      "slug": "nissan-n7",
+      "trims": [
+        "625 مکس"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 6160000000,
+      "priceMax": 6160000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-nissan-altima",
+      "brand": "نیسان",
+      "name": "آلتیما",
+      "slug": "nissan-altima",
+      "trims": [
+        "2.0 لیتر",
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 6680000000,
+      "priceMax": 15300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-nissan-xtrailepower",
+      "brand": "نیسان",
+      "name": "ایکس تریل e-POWER",
+      "slug": "nissan-xtrailepower",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 13900000000,
+      "priceMax": 14700000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-nissan-terra",
+      "brand": "نیسان",
+      "name": "ترا",
+      "slug": "nissan-terra",
+      "trims": [
+        "ساده"
+      ],
+      "years": [
+        1403
+      ],
+      "priceMin": 10300000000,
+      "priceMax": 10300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-nissan-terrapickup",
+      "brand": "نیسان",
+      "name": "ترا پیکاپ",
+      "slug": "nissan-terrapickup",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 4900000000,
+      "priceMax": 8650000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-nissan-sunny",
+      "brand": "نیسان",
+      "name": "سانی",
+      "slug": "nissan-sunny",
+      "trims": [
+        "1.5 لیتر"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 5150000000,
+      "priceMax": 5150000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-nissan-slphy",
+      "brand": "نیسان",
+      "name": "سیلفی",
+      "slug": "nissan-slphy",
+      "trims": [
+        "1.6 لیتر Enjoy"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 7800000000,
+      "priceMax": 7800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-nissan-sylphyepower",
+      "brand": "نیسان",
+      "name": "سیلفی e-POWER",
+      "slug": "nissan-sylphyepower",
+      "trims": [
+        "مکس ادیشن",
+        "پلاس"
+      ],
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "priceMin": 8200000000,
+      "priceMax": 9700000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-nissan-navara",
+      "brand": "نیسان",
+      "name": "ناوارا",
+      "slug": "nissan-navara",
+      "trims": [
+        "2.5 لیتر ساده",
+        "2.5 لیتر سوپرشارژ"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 4190000000,
+      "priceMax": 10800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-nissan-patrol",
+      "brand": "نیسان",
+      "name": "پاترول وارداتی",
+      "slug": "nissan-patrol",
+      "trims": [
+        "پلاتینیوم"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 65300000000,
+      "priceMax": 65300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-nissan-kicks",
+      "brand": "نیسان",
+      "name": "کیکس",
+      "slug": "nissan-kicks",
+      "trims": [
+        "1.5 لیتر"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 6500000000,
+      "priceMax": 6800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-haval-h6",
+      "brand": "هاوال",
+      "name": "H6",
+      "slug": "haval-h6",
+      "trims": [
+        "هیبرید"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 2503000000,
+      "priceMax": 8800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-haval-h9",
+      "brand": "هاوال",
+      "name": "H9",
+      "slug": "haval-h9",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 8860000000,
+      "priceMax": 16000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-haima-x7",
+      "brand": "هایما",
+      "name": "7X",
+      "slug": "haima-x7",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 3774000000,
+      "priceMax": 6700000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-haima-8s",
+      "brand": "هایما",
+      "name": "8S",
+      "slug": "haima-8s",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 3435000000,
+      "priceMax": 7600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-haima-s5pro",
+      "brand": "هایما",
+      "name": "S5 پرو",
+      "slug": "haima-s5pro",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 1962000000,
+      "priceMax": 5600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-honda-crv",
+      "brand": "هوندا",
+      "name": "CR-V",
+      "slug": "honda-crv",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 11800000000,
+      "priceMax": 11800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-honda-crvehev",
+      "brand": "هوندا",
+      "name": "CR-V eHEV",
+      "slug": "honda-crvehev",
+      "trims": [
+        "2.0 لیتر"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 18800000000,
+      "priceMax": 18800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-honda-ens1",
+      "brand": "هوندا",
+      "name": "eNS1",
+      "slug": "honda-ens1",
+      "trims": [
+        "150 کیلووات"
+      ],
+      "years": [
+        2023
+      ],
+      "priceMin": 9100000000,
+      "priceMax": 9100000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-honda-hrvehev",
+      "brand": "هوندا",
+      "name": "HR-V eHEV",
+      "slug": "honda-hrvehev",
+      "trims": [
+        "1.5 لیتر",
+        "2.0 لیتر"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 9000000000,
+      "priceMax": 10000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-honda-zrvehev",
+      "brand": "هوندا",
+      "name": "ZR-V eHEV",
+      "slug": "honda-zrvehev",
+      "trims": [
+        "2.0 لیتر"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 13300000000,
+      "priceMax": 13300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-honda-accordephev",
+      "brand": "هوندا",
+      "name": "آکورد e PHEV",
+      "slug": "honda-accordephev",
+      "trims": [
+        "2.0 لیتر"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 9900000000,
+      "priceMax": 14000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-honda-civic",
+      "brand": "هوندا",
+      "name": "سیویک",
+      "slug": "honda-civic",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 10500000000,
+      "priceMax": 10500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-honda-civictyper",
+      "brand": "هوندا",
+      "name": "سیویک تایپ R",
+      "slug": "honda-civictyper",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 19500000000,
+      "priceMax": 20300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-honda-vesel",
+      "brand": "هوندا",
+      "name": "وزل",
+      "slug": "honda-vesel",
+      "trims": [
+        "1.5 لیتر"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 9100000000,
+      "priceMax": 9300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-hongqi-eqm5",
+      "brand": "هونگچی",
+      "name": "E-QM5",
+      "slug": "hongqi-eqm5",
+      "trims": [
+        "140 کیلووات"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 6800000000,
+      "priceMax": 6800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-hongqi-h5",
+      "brand": "هونگچی",
+      "name": "H5",
+      "slug": "hongqi-h5",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 4195000000,
+      "priceMax": 9800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-hyundai-tucsonl",
+      "brand": "هیوندای",
+      "name": "توسان L",
+      "slug": "hyundai-tucsonl",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 9291000000,
+      "priceMax": 11800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-hyundai-sonata",
+      "brand": "هیوندای",
+      "name": "سوناتا",
+      "slug": "hyundai-sonata",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 9271000000,
+      "priceMax": 13000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-hyundai-palisade",
+      "brand": "هیوندای",
+      "name": "پالیسید",
+      "slug": "hyundai-palisade",
+      "trims": [
+        "2.5 لیتر توربو"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 35000000000,
+      "priceMax": 35000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-hyundai-kona",
+      "brand": "هیوندای",
+      "name": "کونا",
+      "slug": "hyundai-kona",
+      "trims": [
+        "2.0 لیتر"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 4592000000,
+      "priceMax": 10500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-volvo-ex30",
+      "brand": "ولوو",
+      "name": "EX30",
+      "slug": "volvo-ex30",
+      "trims": [
+        "تک دیفرانسیل",
+        "دو دیفرانسیل"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 5392000000,
+      "priceMax": 11500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-volvo-s90",
+      "brand": "ولوو",
+      "name": "S90",
+      "slug": "volvo-s90",
+      "trims": [
+        "T8"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 25500000000,
+      "priceMax": 29000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-volvo-xc70",
+      "brand": "ولوو",
+      "name": "XC70",
+      "slug": "volvo-xc70",
+      "trims": [
+        "هیبرید"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 15900000000,
+      "priceMax": 21500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-venucia-d60plus",
+      "brand": "ونوسیا",
+      "name": "D60 پلاس",
+      "slug": "venucia-d60plus",
+      "trims": [
+        "1.6 لیتر"
+      ],
+      "years": [
+        2023
+      ],
+      "priceMin": 4000000000,
+      "priceMax": 4000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-venucia-star",
+      "brand": "ونوسیا",
+      "name": "استار",
+      "slug": "venucia-star",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2023
+      ],
+      "priceMin": 5900000000,
+      "priceMax": 5900000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-venucia-vonline",
+      "brand": "ونوسیا",
+      "name": "وی آنلاین",
+      "slug": "venucia-vonline",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2023
+      ],
+      "priceMin": 5700000000,
+      "priceMax": 5700000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-venucia-vonlineddi",
+      "brand": "ونوسیا",
+      "name": "وی آنلاین DDi",
+      "slug": "venucia-vonlineddi",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 7300000000,
+      "priceMax": 7700000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-voyah-free",
+      "brand": "وویا",
+      "name": "فری",
+      "slug": "voyah-free",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2023,
+        2025,
+        2026
+      ],
+      "priceMin": 11200000000,
+      "priceMax": 15500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-parsnoa-n335",
+      "brand": "پارس نوآ",
+      "name": "N335 تیپ 3",
+      "slug": "parsnoa-n335",
+      "trims": [
+        "1.6 لیتر"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 1253300000,
+      "priceMax": 2750000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-changan-cs35plus",
+      "brand": "چانگان",
+      "name": "CS35 پلاس",
+      "slug": "changan-cs35plus",
+      "trims": [
+        "تیپ 3"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 6550000000,
+      "priceMax": 6550000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-changan-cs35plusassembled",
+      "brand": "چانگان",
+      "name": "CS35 پلاس مونتاژ",
+      "slug": "changan-cs35plusassembled",
+      "trims": [
+        "1.4 لیتر توربو"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 1944000000,
+      "priceMax": 6350000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-changan-cs55plus",
+      "brand": "چانگان",
+      "name": "CS55 پلاس",
+      "slug": "changan-cs55plus",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 5621000000,
+      "priceMax": 8500000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-changan-cs55assembled",
+      "brand": "چانگان",
+      "name": "CS55 پلاس مونتاژ",
+      "slug": "changan-cs55assembled",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 2107000000,
+      "priceMax": 8000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-changan-uni-t",
+      "brand": "چانگان",
+      "name": "UNI-T",
+      "slug": "changan-uni-t",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        2026
+      ],
+      "priceMin": 6980000000,
+      "priceMax": 10000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-changan-eadoev460",
+      "brand": "چانگان",
+      "name": "ایدو EV460",
+      "slug": "changan-eadoev460",
+      "trims": [
+        "120 کیلووات"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 1553000000,
+      "priceMax": 4100000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-chery-arrizo5tfl",
+      "brand": "چری",
+      "name": "آریزو 5T اسپرت FL",
+      "slug": "chery-arrizo5tfl",
+      "trims": [
+        "IE"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 4900000000,
+      "priceMax": 4900000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-capra-bsinglecab",
+      "brand": "کاپرا",
+      "name": "B تک کابین",
+      "slug": "capra-bsinglecab",
+      "trims": [
+        "2.0 لیتر دنده ای"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 1463800000,
+      "priceMax": 3600000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-capra-bdoublecab",
+      "brand": "کاپرا",
+      "name": "B دو کابین",
+      "slug": "capra-bdoublecab",
+      "trims": [
+        "2.0 لیتر دنده ای"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 1592200000,
+      "priceMax": 3800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-capra-u2cab",
+      "brand": "کاپرا",
+      "name": "U دو کابین",
+      "slug": "capra-u2cab",
+      "trims": [
+        "2.4 لیتر اتوماتیک",
+        "2.4 لیتر دنده ای"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 1826300000,
+      "priceMax": 4800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-kmc-a5",
+      "brand": "کی ام سی",
+      "name": "A5",
+      "slug": "kmc-a5",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 1950000000,
+      "priceMax": 5250000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-kmc-ej7",
+      "brand": "کی ام سی",
+      "name": "EJ7 E50A",
+      "slug": "kmc-ej7",
+      "trims": [
+        "پلاس"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 6250000000,
+      "priceMax": 6250000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-kmc-j7",
+      "brand": "کی ام سی",
+      "name": "J7",
+      "slug": "kmc-j7",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 3640000000,
+      "priceMax": 7100000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-kmc-sr3",
+      "brand": "کی ام سی",
+      "name": "SR3",
+      "slug": "kmc-sr3",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 2611000000,
+      "priceMax": 4700000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-kmc-sr6",
+      "brand": "کی ام سی",
+      "name": "SR6",
+      "slug": "kmc-sr6",
+      "trims": [
+        "1.5 لیتر توربو"
+      ],
+      "years": [
+        1404
+      ],
+      "priceMin": 5350000000,
+      "priceMax": 7300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-kmc-t8",
+      "brand": "کی ام سی",
+      "name": "T8",
+      "slug": "kmc-t8",
+      "trims": [
+        "دنده ای"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 5800000000,
+      "priceMax": 6850000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-kmc-t9",
+      "brand": "کی ام سی",
+      "name": "T9",
+      "slug": "kmc-t9",
+      "trims": [
+        "2.0 لیتر توربو"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 6500000000,
+      "priceMax": 10000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-kmc-x5",
+      "brand": "کی ام سی",
+      "name": "X5",
+      "slug": "kmc-x5",
+      "trims": [
+        "اتوماتیک"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 3410000000,
+      "priceMax": 6800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-kmc-eagle",
+      "brand": "کی ام سی",
+      "name": "ایگل",
+      "slug": "kmc-eagle",
+      "trims": [
+        "1.5 لیتر"
+      ],
+      "years": [
+        1404,
+        1405
+      ],
+      "priceMin": 1768000000,
+      "priceMax": 3300000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-kia-ev5",
+      "brand": "کیا",
+      "name": "EV5",
+      "slug": "kia-ev5",
+      "trims": [
+        "تیپ 530",
+        "تیپ 720"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 9200000000,
+      "priceMax": 13000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-kia-k3",
+      "brand": "کیا",
+      "name": "K3",
+      "slug": "kia-k3",
+      "trims": [
+        "1.5 لیتر"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 4500000000,
+      "priceMax": 8000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-kia-k5",
+      "brand": "کیا",
+      "name": "K5",
+      "slug": "kia-k5",
+      "trims": [
+        "1.5 لیتر توربو",
+        "2.0 لیتر"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 7250000000,
+      "priceMax": 14000000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-kia-stonic",
+      "brand": "کیا",
+      "name": "استونیک",
+      "slug": "kia-stonic",
+      "trims": [
+        "1.4 لیتر"
+      ],
+      "years": [
+        2025
+      ],
+      "priceMin": 6800000000,
+      "priceMax": 6800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-kia-seltos",
+      "brand": "کیا",
+      "name": "سلتوس",
+      "slug": "kia-seltos",
+      "trims": [
+        "1.4 لیتر توربو",
+        "1.5 لیتر"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "priceMin": 6512000000,
+      "priceMax": 7800000000,
+      "source": "https://khodro45.com/pricing/"
+    },
+    {
+      "id": "k45-kia-sonet",
+      "brand": "کیا",
+      "name": "سونت",
+      "slug": "kia-sonet",
+      "trims": [
+        "1.5 لیتر"
+      ],
+      "years": [
+        2024
+      ],
+      "priceMin": 6200000000,
+      "priceMax": 6200000000,
+      "source": "https://khodro45.com/pricing/"
+    }
+  ],
+  "skipped": [
+    {
+      "brand": "آریسان",
+      "model": "2",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "ام وی ام",
+      "model": "X22 پرو",
+      "reason": "already in catalog"
+    },
+    {
+      "brand": "پراید",
+      "model": "151",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "پژو",
+      "model": "207",
+      "reason": "already in catalog"
+    },
+    {
+      "brand": "تارا",
+      "model": "V4 اتوماتیک",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "تارا",
+      "model": "V2",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "تارا",
+      "model": "V1 پلاس",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "تارا",
+      "model": "V1",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "تویوتا",
+      "model": "هایس",
+      "reason": "already in catalog"
+    },
+    {
+      "brand": "تویوتا",
+      "model": "کمری هیبرید",
+      "reason": "already in catalog"
+    },
+    {
+      "brand": "تویوتا",
+      "model": "کرولا",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "تویوتا",
+      "model": "راوفور",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "تویوتا",
+      "model": "C-HR هیبرید",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "دنا",
+      "model": "پلاس EF7P",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "دنا",
+      "model": "پلاس",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "دیگنیتی",
+      "model": "پرایم",
+      "reason": "already in catalog"
+    },
+    {
+      "brand": "رانا",
+      "model": "پلاس",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "رنو",
+      "model": "کولیوس",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "زامیاد",
+      "model": "وانت نیسان",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "زامیاد",
+      "model": "کارون",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "زامیاد",
+      "model": "پادرا پلاس",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "ساینا",
+      "model": "S",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "ساینا",
+      "model": "GX",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "سمند",
+      "model": "سورن",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "شاهین",
+      "model": "پلاس اتوماتیک",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "شاهین",
+      "model": "GL",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "شاهین",
+      "model": "G",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "فیدلیتی",
+      "model": "پرایم",
+      "reason": "already in catalog"
+    },
+    {
+      "brand": "کوییک",
+      "model": "SR",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "کوییک",
+      "model": "S",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "کوییک",
+      "model": "GXR",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "کوییک",
+      "model": "GX",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "کیا",
+      "model": "سورنتو",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "کیا",
+      "model": "سراتو",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "کیا",
+      "model": "اسپورتیج",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "مرسدس بنز",
+      "model": "کلاس E",
+      "reason": "trim of existing model"
+    },
+    {
+      "brand": "نیسان",
+      "model": "قشقایی",
+      "reason": "already in catalog"
+    },
+    {
+      "brand": "نیسان",
+      "model": "ایکس تریل",
+      "reason": "already in catalog"
+    },
+    {
+      "brand": "هایما",
+      "model": "S7",
+      "reason": "already in catalog"
+    },
+    {
+      "brand": "هایما",
+      "model": "S5",
+      "reason": "already in catalog"
+    },
+    {
+      "brand": "هیوندای",
+      "model": "النترا",
+      "reason": "trim of existing model"
+    }
+  ]
+}
