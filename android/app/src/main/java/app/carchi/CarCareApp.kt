@@ -154,6 +154,9 @@ fun CarCareApp() {
                     else -> ModalBottomSheet(
                         onDismissRequest = { sheet = null },
                         containerColor = androidx.compose.ui.graphics.Color.White,
+                        sheetState = androidx.compose.material3.rememberModalBottomSheetState(
+                            skipPartiallyExpanded = true,
+                        ),
                     ) {
                         when (current) {
                             is Sheet.Km -> KmSheet(

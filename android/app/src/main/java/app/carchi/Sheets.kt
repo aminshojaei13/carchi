@@ -4,7 +4,11 @@ import android.Manifest
 import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
@@ -12,6 +16,8 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
@@ -26,6 +32,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
@@ -262,7 +269,6 @@ fun AddRecordSheet(
     onSave: (RecordDraft) -> Unit,
 ) {
     val today = remember { todayJalali() }
-    val otherLabel = "سایر (عنوان آزاد)"
     var partId by remember { mutableStateOf(initialPartId) }
     var title by remember { mutableStateOf("") }
     var km by remember { mutableStateOf(currentKm.toString()) }
@@ -272,35 +278,43 @@ fun AddRecordSheet(
     var date by remember { mutableStateOf(today) }
     var error by remember { mutableStateOf<String?>(null) }
 
-    val selectedName = parts.firstOrNull { it.id == partId }?.name ?: otherLabel
-
     fun setDate(year: Int = date.year, month: Int = date.month, day: Int = date.day) {
         date = JalaliDate(year, month, day.coerceAtMost(daysInJalaliMonth(year, month)))
         error = null
     }
 
     SheetColumn {
-        Text("ثبت سرویس", fontSize = 19.sp, fontWeight = FontWeight.Bold)
-        Spacer(Modifier.height(4.dp))
+        Text("ثبت سرویس", fontSize = 20.sp, fontWeight = FontWeight.Bold, color = Ink)
+        Spacer(Modifier.height(3.dp))
         Text(
-            "این رکورد در تاریخچه با تگ «دستی» می‌ماند؛ وضعیت قطعه فقط وقتی به‌روز می‌شود که گزینه آخرین سرویس روشن باشد.",
-            fontSize = 12.sp,
+            "تاریخ شمسی، هزینه و یادداشت را خودت ثبت کن.",
+            fontSize = 10.5.sp,
             color = Muted,
         )
-        Spacer(Modifier.height(14.dp))
+        Spacer(Modifier.height(15.dp))
 
-        PickerField(
-            label = "قطعه",
-            value = selectedName,
-            options = parts.map { it.name } + otherLabel,
-            onSelect = { label ->
-                partId = parts.firstOrNull { it.name == label }?.id
-                error = null
-            },
-        )
+        Text("قطعه", fontSize = 10.5.sp, fontWeight = FontWeight.Bold, color = Color(0xFF344054))
+        Spacer(Modifier.height(6.dp))
+        Row(
+            Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+        ) {
+            CarchiChip(
+                text = "سایر",
+                selected = partId == null,
+                onClick = { partId = null; error = null },
+            )
+            parts.sortedByDescending { part -> partId != null && part.id == partId }.forEach { part ->
+                CarchiChip(
+                    text = part.name,
+                    selected = partId == part.id,
+                    onClick = { partId = part.id; error = null },
+                )
+            }
+        }
 
         if (partId == null) {
-            Spacer(Modifier.height(12.dp))
+            Spacer(Modifier.height(10.dp))
             SearchField(
                 value = title,
                 onValueChange = { title = it; error = null },
@@ -309,8 +323,8 @@ fun AddRecordSheet(
             )
         }
 
-        Spacer(Modifier.height(12.dp))
-        Text("تاریخ", fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = Ink)
+        Spacer(Modifier.height(13.dp))
+        Text("تاریخ", fontSize = 10.5.sp, fontWeight = FontWeight.Bold, color = Color(0xFF344054))
         Spacer(Modifier.height(6.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             PickerField(
@@ -345,14 +359,14 @@ fun AddRecordSheet(
             onValueChange = { km = it; error = null },
             label = "کیلومتر در زمان سرویس",
         )
-        Spacer(Modifier.height(12.dp))
+        Spacer(Modifier.height(10.dp))
         NumberField(
             value = cost,
             onValueChange = { cost = it },
             label = "هزینه (اختیاری)",
             placeholder = "تومان",
         )
-        Spacer(Modifier.height(12.dp))
+        Spacer(Modifier.height(10.dp))
         SearchField(
             value = note,
             onValueChange = { note = it },
@@ -360,24 +374,56 @@ fun AddRecordSheet(
             placeholder = "مثلاً روغن ۵W-30 از تعمیرگاه خیابان ولیعصر",
         )
 
+        Spacer(Modifier.height(10.dp))
+        Surface(
+            color = Color(0xFFFBFCFE),
+            shape = RoundedCornerShape(14.dp),
+            border = BorderStroke(1.dp, Color(0xFFC9D2E3)),
+            modifier = Modifier.fillMaxWidth(),
+        ) {
+            Row(Modifier.padding(horizontal = 11.dp, vertical = 9.dp), verticalAlignment = Alignment.CenterVertically) {
+                Box(
+                    Modifier.size(30.dp).background(Color(0xFFEEF2F8), RoundedCornerShape(10.dp)),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    CarchiIcon(CIcon.Note, Modifier.size(15.dp), color = Color(0xFF667085), strokeWidth = 2f)
+                }
+                Spacer(Modifier.width(9.dp))
+                Column(Modifier.weight(1f)) {
+                    Text("افزودن عکس سرویس", fontSize = 9.5.sp, fontWeight = FontWeight.Bold, color = Ink)
+                    Text("فاکتور یا وضعیت قطعه را نگه دار", fontSize = 8.sp, color = Muted)
+                }
+                Tag("فاز ۲", fg = AmberInk, bg = AmberSoft)
+            }
+        }
+
         if (partId != null) {
-            Spacer(Modifier.height(6.dp))
-            SwitchRow(
-                title = "این آخرین سرویس این قطعه است",
-                subtitle = "وضعیت و موعد بعدی از همین رکورد حساب می‌شود.",
-                checked = markAsLast,
-                onCheckedChange = { markAsLast = it },
-            )
+            Spacer(Modifier.height(10.dp))
+            Surface(
+                color = Color(0xFFF9FAFC),
+                shape = RoundedCornerShape(14.dp),
+                border = BorderStroke(1.dp, Line),
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Column(Modifier.padding(horizontal = 11.dp, vertical = 5.dp)) {
+                    SwitchRow(
+                        title = "این آخرین سرویس این قطعه است",
+                        subtitle = "وضعیت و موعد بعدی از همین رکورد حساب می‌شود.",
+                        checked = markAsLast,
+                        onCheckedChange = { markAsLast = it },
+                    )
+                }
+            }
         }
 
         error?.let {
             Spacer(Modifier.height(8.dp))
-            Text(it, color = OverColor, fontSize = 13.sp)
+            Text(it, color = OverColor, fontSize = 12.sp)
         }
 
-        Spacer(Modifier.height(16.dp))
+        Spacer(Modifier.height(14.dp))
         PrimaryButton(
-            text = "ذخیره رکورد",
+            text = "ذخیره سرویس",
             onClick = {
                 val parsedKm = parseNumber(km)
                 val dateMs = jalaliToMillis(date.year, date.month, date.day)
