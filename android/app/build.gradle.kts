@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -5,9 +7,35 @@ plugins {
     id("org.jetbrains.kotlin.plugin.serialization")
 }
 
-val releaseKeystore = System.getenv("CARCHI_KEYSTORE_PATH")
-    ?.let { path -> file(path) }
-    ?.takeIf { it.exists() }
+// Version configuration
+val versionMajor = (project.findProperty("VERSION_MAJOR") as? String)?.toInt() ?: 1
+val versionMinor = (project.findProperty("VERSION_MINOR") as? String)?.toInt() ?: 0
+val versionPatch = (project.findProperty("VERSION_PATCH") as? String)?.toInt() ?: 0
+val customVersionCode = (project.findProperty("VERSION_CODE") as? String)?.toInt()
+val customVersionName = project.findProperty("VERSION_NAME") as? String
+
+// Standard Version Code calculation: MAJOR * 10000 + MINOR * 100 + PATCH (e.g., 1.0.0 -> 10000)
+val appVersionCode = customVersionCode ?: (versionMajor * 10000 + versionMinor * 100 + versionPatch)
+val appVersionName = customVersionName ?: "$versionMajor.$versionMinor.$versionPatch"
+
+// Load signing credentials from local.properties (or system environment)
+val localProperties = Properties().apply {
+    val localPropertiesFile = rootProject.file("local.properties")
+    if (localPropertiesFile.exists()) {
+        localPropertiesFile.inputStream().use { load(it) }
+    }
+}
+
+val releaseStoreFilePath = localProperties.getProperty("RELEASE_STORE_FILE")
+    ?: System.getenv("CARCHI_KEYSTORE_PATH")
+val releaseStorePassword = localProperties.getProperty("RELEASE_STORE_PASSWORD")
+    ?: System.getenv("CARCHI_KEYSTORE_PASSWORD")
+val releaseKeyAlias = localProperties.getProperty("RELEASE_KEY_ALIAS")
+    ?: System.getenv("CARCHI_KEY_ALIAS")
+val releaseKeyPassword = localProperties.getProperty("RELEASE_KEY_PASSWORD")
+    ?: System.getenv("CARCHI_KEY_PASSWORD")
+
+val releaseKeystoreFile = releaseStoreFilePath?.let { rootProject.file(it) }?.takeIf { it.exists() }
 
 android {
     namespace = "app.carchi"
@@ -17,26 +45,32 @@ android {
         applicationId = "app.carchi"
         minSdk = 26
         targetSdk = 36
-        versionCode = 5
-        versionName = "0.5.0"
+        versionCode = appVersionCode
+        versionName = appVersionName
     }
 
     signingConfigs {
-        if (releaseKeystore != null) {
+        if (releaseKeystoreFile != null && !releaseStorePassword.isNullOrEmpty() && !releaseKeyAlias.isNullOrEmpty() && !releaseKeyPassword.isNullOrEmpty()) {
             create("release") {
-                storeFile = releaseKeystore
-                storePassword = System.getenv("CARCHI_KEYSTORE_PASSWORD")
-                keyAlias = System.getenv("CARCHI_KEY_ALIAS")
-                keyPassword = System.getenv("CARCHI_KEY_PASSWORD")
+                storeFile = releaseKeystoreFile
+                storePassword = releaseStorePassword
+                keyAlias = releaseKeyAlias
+                keyPassword = releaseKeyPassword
             }
         }
     }
 
     buildTypes {
         release {
-            isMinifyEnabled = false
-            if (releaseKeystore != null) {
-                signingConfig = signingConfigs.getByName("release")
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+            val releaseSigningConfig = signingConfigs.findByName("release")
+            if (releaseSigningConfig != null) {
+                signingConfig = releaseSigningConfig
             }
         }
     }

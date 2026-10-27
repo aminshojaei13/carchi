@@ -374,7 +374,7 @@ fun AddRecordSheet(
             placeholder = "مثلاً روغن ۵W-30 از تعمیرگاه خیابان ولیعصر",
         )
 
-        Spacer(Modifier.height(10.dp))
+        /*Spacer(Modifier.height(10.dp))
         Surface(
             color = Color(0xFFFBFCFE),
             shape = RoundedCornerShape(14.dp),
@@ -395,7 +395,7 @@ fun AddRecordSheet(
                 }
                 Tag("فاز ۲", fg = AmberInk, bg = AmberSoft)
             }
-        }
+        }*/
 
         if (partId != null) {
             Spacer(Modifier.height(10.dp))
