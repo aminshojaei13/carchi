@@ -15,4 +15,11 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "Carchi"
-include(":app")
+include(
+    ":app",
+    ":core:domain",
+    ":core:data",
+    ":core:ui",
+    ":core:presentation",
+)
+
